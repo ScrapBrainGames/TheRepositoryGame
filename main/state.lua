@@ -1,6 +1,6 @@
 local M = {
-    previous = hash("empty"),
-    current = hash("empty"),
+    previous = hash("tutorialA"),
+    current = hash("tutorialA"),
     start = vmath.vector3(),
     tilemap = msg.url(),
 }

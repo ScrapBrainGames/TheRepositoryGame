@@ -12,7 +12,7 @@ end
 
 function init(self)
 	msg.post(".", "acquire_input_focus")
-	load_level(self, hash("empty"))
+	load_level(self, hash("tutorialA"))
 end
 
 function on_message(self, message_id, message, sender)

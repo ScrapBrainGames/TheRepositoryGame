@@ -1,16 +1,16 @@
 local M = {}
 
 local map = {
-    empty = {
-        [1] = "tutorial",
-        [2] = "empty",
+    tutorialA = {
+        [1] = "tutorialB",
+        [2] = "tutorialA",
     },
     tutorial = {
-        [1] = "empty",
+        [1] = "tutorialA",
         [2] = "title",
     },
     title = {
-        [1] = "tutorial",
+        [1] = "tutorialB",
         [2] = "square",
     },
     square = {

@@ -23,7 +23,11 @@ local map = {
     },
     pots = {
         [1] = "graveyardB",
-        [2] = "town",
+        [2] = "mine",
+    },
+    mine = {
+        [1] = "pots",
+        [2] = "oasis"
     },
     town = {
         [1] = "pots",
@@ -41,9 +45,7 @@ local map = {
         [1] = "graveyard",
         [2] = "mine",
     },
-    mine = {
-        [1] = "tomb",
-    },
+
 }
 
 -- Convert the map to hashes

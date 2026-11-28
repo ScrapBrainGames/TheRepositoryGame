@@ -10,8 +10,8 @@ instances {
   id: "exit1"
   prototype: "/levels/pieces/gate.go"
   position {
-    x: 799.0
-    y: 272.0
+    x: 367.0
+    y: 608.0
   }
   component_properties {
     id: "gate"
@@ -26,16 +26,16 @@ instances {
   id: "enter1"
   prototype: "/levels/pieces/enter.go"
   position {
-    x: 718.0
-    y: 274.0
+    x: 368.0
+    y: 528.0
   }
 }
 instances {
   id: "enter2"
   prototype: "/levels/pieces/enter.go"
   position {
-    x: 368.0
-    y: 16.0
+    x: 720.0
+    y: 271.0
   }
   component_properties {
     id: "script"
@@ -50,8 +50,8 @@ instances {
   id: "exit2"
   prototype: "/levels/pieces/gate.go"
   position {
-    x: 369.0
-    y: -64.0
+    x: 800.0
+    y: 273.0
   }
   component_properties {
     id: "gate"
@@ -74,32 +74,32 @@ instances {
   id: "pot1"
   prototype: "/levels/pieces/pot.go"
   position {
-    x: 572.0
-    y: 440.0
+    x: 584.0
+    y: 492.0
   }
 }
 instances {
   id: "pot2"
   prototype: "/levels/pieces/pot.go"
   position {
-    x: 429.0
-    y: 372.0
+    x: 300.0
+    y: 321.0
   }
 }
 instances {
   id: "pot3"
   prototype: "/levels/pieces/pot.go"
   position {
-    x: 287.0
-    y: 438.0
+    x: 252.0
+    y: 494.0
   }
 }
 instances {
   id: "pot4"
   prototype: "/levels/pieces/pot.go"
   position {
-    x: 149.0
-    y: 271.0
+    x: 142.0
+    y: 227.0
   }
 }
 instances {
@@ -122,32 +122,32 @@ instances {
   id: "pot7"
   prototype: "/levels/pieces/pot.go"
   position {
-    x: 257.0
-    y: 136.0
+    x: 125.0
+    y: 99.0
   }
 }
 instances {
   id: "pot8"
   prototype: "/levels/pieces/pot.go"
   position {
-    x: 95.0
-    y: 441.0
+    x: 52.0
+    y: 403.0
   }
 }
 instances {
   id: "pot9"
   prototype: "/levels/pieces/pot.go"
   position {
-    x: 107.0
-    y: 101.0
+    x: 59.0
+    y: 43.0
   }
 }
 instances {
   id: "monologue"
   prototype: "/levels/pieces/monologue.go"
   position {
-    x: 262.0
-    y: 260.0
+    x: 424.0
+    y: 239.0
   }
   component_properties {
     id: "monologue"
@@ -156,6 +156,110 @@ instances {
       value: "pots"
       type: PROPERTY_TYPE_TEXT
     }
+  }
+}
+instances {
+  id: "pot10"
+  prototype: "/levels/pieces/pot.go"
+  position {
+    x: 528.0
+    y: 429.0
+  }
+}
+instances {
+  id: "pot11"
+  prototype: "/levels/pieces/pot.go"
+  position {
+    x: 577.0
+    y: 54.0
+  }
+}
+instances {
+  id: "pot12"
+  prototype: "/levels/pieces/pot.go"
+  position {
+    x: 202.0
+    y: 49.0
+  }
+}
+instances {
+  id: "pot13"
+  prototype: "/levels/pieces/pot.go"
+  position {
+    x: 60.0
+    y: 483.0
+  }
+}
+instances {
+  id: "pot14"
+  prototype: "/levels/pieces/pot.go"
+  position {
+    x: 137.0
+    y: 432.0
+  }
+}
+instances {
+  id: "pot15"
+  prototype: "/levels/pieces/pot.go"
+  position {
+    x: 467.0
+    y: 491.0
+  }
+}
+instances {
+  id: "pot16"
+  prototype: "/levels/pieces/pot.go"
+  position {
+    x: 53.0
+    y: 152.0
+  }
+}
+instances {
+  id: "pot17"
+  prototype: "/levels/pieces/pot.go"
+  position {
+    x: 77.0
+    y: 307.0
+  }
+}
+instances {
+  id: "pot18"
+  prototype: "/levels/pieces/pot.go"
+  position {
+    x: 665.0
+    y: 437.0
+  }
+}
+instances {
+  id: "pot19"
+  prototype: "/levels/pieces/pot.go"
+  position {
+    x: 585.0
+    y: 203.0
+  }
+}
+instances {
+  id: "barrel"
+  prototype: "/levels/pieces/barrel.go"
+  position {
+    x: 136.0
+    y: 26.0
+  }
+}
+instances {
+  id: "barrel1"
+  prototype: "/levels/pieces/barrel.go"
+  position {
+    x: 575.0
+    y: 125.0
+  }
+}
+instances {
+  id: "barrel2"
+  prototype: "/levels/pieces/barrel.go"
+  position {
+    x: 692.0
+    y: 498.0
   }
 }
 scale_along_z: 0
@@ -198,8 +302,21 @@ embedded_instances {
 }
 embedded_instances {
   id: "objects"
+  children: "barrel"
+  children: "barrel1"
+  children: "barrel2"
   children: "pot"
   children: "pot1"
+  children: "pot10"
+  children: "pot11"
+  children: "pot12"
+  children: "pot13"
+  children: "pot14"
+  children: "pot15"
+  children: "pot16"
+  children: "pot17"
+  children: "pot18"
+  children: "pot19"
   children: "pot2"
   children: "pot3"
   children: "pot4"

@@ -8,36 +8,36 @@ M.empty = {
     -- Kills
 }
 
-M.default = {
+M.sixgun = {
     -- Interludes
     intro = [[Six shots, should be enough for this job.]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
     -- Kills
-    mook = [[Who was that guy?]],
+    mook = [[What a waste...]],
     empty = [[Sorry shorty, I'm not one for going halvsies.]],
-    default = [[Default killed Default]],
-    sixgun = [[Default killed Sixgun]],
-    shotgun = [[Default killed Shotgun]],
-    singlegun = [[Default killed Singlegun]],
-    dynamite = [[Default killed Dynamite.]],
+    default = [[Rest easy, wanderer.]],
+    sixgun = [[It was just a test. It was just a test...]],
+    shotgun = [[Close your eyes, it's over now.]],
+    singlegun = [[Goodbye, stranger.]],
+    dynamite = [[Shh... peace now.]],
 }
 
-M.sixgun = {
+M.default = {
     -- Interludes
-    intro = [[Your hero, Sixgun.]],
+    intro = [[Hmph.]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
     -- Kills
     mook = [[I'm gettin' awful tired of you lot.]],
     empty = [[What a waste of a bullet.]],
-    default = [[Sixgun killed Default]],
-    sixgun = [[...]],
+    sixgun = [[That's enough outta you.]],
+    default = [[...]],
     shotgun = [[I'da killed you slower if I had the time.]],
     singlegun = [[Hmph. That was almost a fair fight.]],
-    dynamite = [[Quiet down, now.]],
+    dynamite = [[Quiet, you.]],
 }
 
 M.shotgun = {
@@ -79,8 +79,8 @@ M.dynamite = {
     -- Kills
     mook = [[Sorry buddy, but there's gold on the line!]],
     empty = [[lolol git gud]],
-    default = [[testet]],
-    sixgun = [[Shoulda ducked, sucker!]],
+    sixgun = [[testet]],
+    default = [[Shoulda ducked, sucker!]],
     shotgun = [[Not enough boom, buddy!]],
     singlegun = [[All that range and you still couldn't hit the dynamite girl?]],
     dynamite = [[Aw man, did I just kill my twin sister?]],

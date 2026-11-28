@@ -30,8 +30,8 @@ end
 local mook = function(loadout, p_shotgun)
     local char = character(
         {
-            health = 2,
-            handicap = 2,
+            health = 3,
+            handicap = 3,
             aggro = 0.9,
         }
     )
@@ -60,7 +60,7 @@ local characters = {
         reload_movement = 100,
         weapon = weapons.sixgun(),
         aim_delay = 0.25,
-        accuracy = 0.85
+        accuracy = 0.95
     },
     sixgun = {
         aim_movement = 50,

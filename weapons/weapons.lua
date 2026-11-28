@@ -194,7 +194,7 @@ function singlegun:new()
     instance.name = "singlegun"
     instance.speed = 1500
     instance.noise = 0.01
-    instance.damage = 9
+    instance.damage = 10
     return instance
 end
 

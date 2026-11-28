@@ -21,6 +21,7 @@ M.default = {
     sixgun = [[Default killed Sixgun]],
     shotgun = [[Default killed Shotgun]],
     singlegun = [[Default killed Singlegun]],
+    dynamite = [[Default killed Dynamite.]],
 }
 
 M.sixgun = {

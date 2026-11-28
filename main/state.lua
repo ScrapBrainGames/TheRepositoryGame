@@ -71,7 +71,7 @@ end
 
 function M.ending(id)
     local survivor = M.names[id]
-    local victim = M.killed[#M.killed]
+    local victim = M.killed[1]
     msg.post(id, "set_player")
     msg.post("main:/monologue#monologue", "start", { speaker = survivor, context = victim })
     M.killed = {}

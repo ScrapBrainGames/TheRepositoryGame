@@ -1,11 +1,6 @@
 components {
   id: "bullet"
   component: "/weapons/bullet.script"
-  properties {
-    id: "ricochet"
-    value: "-0.5"
-    type: PROPERTY_TYPE_NUMBER
-  }
 }
 embedded_components {
   id: "sprite"

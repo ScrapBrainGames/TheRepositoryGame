@@ -1,11 +1,6 @@
 components {
   id: "bullet"
   component: "/weapons/bullet.script"
-  properties {
-    id: "ricochet"
-    value: "-0.5"
-    type: PROPERTY_TYPE_NUMBER
-  }
 }
 embedded_components {
   id: "sprite"
@@ -43,5 +38,11 @@ embedded_components {
   "  }\n"
   "  data: 10.0\n"
   "}\n"
+  ""
+}
+embedded_components {
+  id: "popper"
+  type: "factory"
+  data: "prototype: \"/effects/pop.go\"\n"
   ""
 }

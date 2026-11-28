@@ -1,9 +1,11 @@
+local random = require "utilities.random"
+
 go.property("direction", vmath.vector3())
 go.property("speed", 1)
 go.property("damage", 1)
 go.property("sender", hash(""))
 
-go.property("ricochet", -0.5)
+local ricochet = -0.5
 
 function init(self)
 	self.timer = 5
@@ -33,7 +35,7 @@ function on_message(self, message_id, message, sender)
 			-- Check for deflection
 			local normal = message.normal
 			local dot = vmath.dot(self.direction, normal)
-			if dot < 0 and dot > self.ricochet then
+			if dot < 0 and dot > ricochet then
 				self.direction = self.direction - 2 * dot * normal
 				local direction = self.direction
 				go.set_rotation(
@@ -44,6 +46,8 @@ function on_message(self, message_id, message, sender)
 					)
 				)
 				self.last = message.other_id
+				-- Ping
+				factory.create("#popper", go.get_position(), nil, { text = random.choose("PING", "ZING", "DING") })
 			else
 				go.delete()
 			end

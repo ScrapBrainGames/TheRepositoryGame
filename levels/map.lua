@@ -5,7 +5,7 @@ local map = {
         [1] = "tutorialB",
         [2] = "tutorialA",
     },
-    tutorial = {
+    tutorialB = {
         [1] = "tutorialA",
         [2] = "title",
     },

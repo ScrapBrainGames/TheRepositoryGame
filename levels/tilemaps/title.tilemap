@@ -1850,7 +1850,7 @@ layers {
   cell {
     x: 21
     y: 15
-    tile: 0
+    tile: 3
   }
   cell {
     x: 22
@@ -2085,21 +2085,6 @@ layers {
   cell {
     x: 22
     y: 17
-    tile: 0
-  }
-  cell {
-    x: 20
-    y: 18
-    tile: 0
-  }
-  cell {
-    x: 21
-    y: 18
-    tile: 3
-  }
-  cell {
-    x: 22
-    y: 18
     tile: 0
   }
 }
@@ -2387,123 +2372,113 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
-    y: 17
-    tile: 1
-  }
-  cell {
-    x: -1
-    y: 17
-    tile: 1
-  }
-  cell {
     x: 0
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 1
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 2
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 3
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 4
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 5
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 6
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 7
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 8
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 9
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 10
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 11
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 12
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 13
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 14
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 15
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 16
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 17
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 18
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 19
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: 23
-    y: 18
+    y: 17
     tile: 1
   }
   cell {
     x: -1
-    y: 18
+    y: 17
     tile: 1
   }
 }

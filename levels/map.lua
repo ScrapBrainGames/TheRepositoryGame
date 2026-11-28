@@ -11,14 +11,18 @@ local map = {
     },
     title = {
         [1] = "tutorialB",
-        [2] = "square",
+        [2] = "graveyardA",
     },
-    square = {
+    graveyardA = {
         [1] = "title",
+        [2] = "graveyardB",
+    },
+    graveyardB = {
+        [1] = "graveyardA",
         [2] = "pots",
     },
     pots = {
-        [1] = "square",
+        [1] = "graveyardB",
         [2] = "town",
     },
     town = {

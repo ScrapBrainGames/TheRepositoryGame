@@ -36,3 +36,6 @@ max_particle_count = 2048
 [sound]
 max_component_count = 128
 
+[tilemap]
+max_tile_count = 4096
+

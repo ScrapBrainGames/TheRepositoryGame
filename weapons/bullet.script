@@ -21,14 +21,13 @@ function update(self, dt)
 end
 
 function on_message(self, message_id, message, sender)
+	if self.disabled then return end
 	if message_id == hash("contact_point_response") then
 		-- Hit a character?
 		if message.other_group == hash("player") then
-			if not self.disabled then
-				self.disabled = true
-				msg.post(message.other_id, "damage", { damage = self.damage, sender = self.sender })
-				go.delete()
-			end
+			self.disabled = true
+			msg.post(message.other_id, "damage", { damage = self.damage, sender = self.sender })
+			go.delete()
 		elseif message.other_id ~= self.last then
 			-- Send damage message for destructibles
 			msg.post(message.other_id, "damage", { damage = self.damage })
@@ -49,6 +48,7 @@ function on_message(self, message_id, message, sender)
 				-- Ping
 				factory.create("#popper", go.get_position(), nil, { text = random.choose("PING", "ZING", "DING") })
 			else
+				self.disabled = true
 				go.delete()
 			end
 		end

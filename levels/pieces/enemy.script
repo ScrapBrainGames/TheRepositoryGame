@@ -1,12 +1,15 @@
 local characters = require "characters.characters"
+local random = require "utilities.random"
 
 go.property("enemy", "")
+go.property("p_mook", 0.5)    -- Probability of spawning a mook here after the main character is gone
+go.property("p_shotgun", 0.1) -- Probability that mook has a shotgun
 
 function init(self)
 	local position = go.get_position()
 	if characters.check(self.enemy) then
 		factory.create("#factory", position, nil, { character = self.enemy })
-	else
-		factory.create("#factory", position, nil, { character = "mook" })
+	elseif random.coin(self.p_mook) then
+		factory.create("#factory", position, nil, { character = "mook", p_shotgun = self.p_shotgun })
 	end
 end

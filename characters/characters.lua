@@ -1,4 +1,5 @@
 local weapons = require "weapons.weapons"
+local random = require "utilities.random"
 
 local M = {}
 
@@ -26,7 +27,7 @@ local character = function(params)
     return char
 end
 
-local mook = function(loadout)
+local mook = function(loadout, p_shotgun)
     local char = character(
         {
             health = 2,
@@ -35,7 +36,7 @@ local mook = function(loadout)
         }
     )
     char.loadout = loadout or {
-        weapon = math.random() < 0.9 and weapons.sixgun() or weapons.shotgun(),
+        weapon = random.coin(p_shotgun) and weapons.shotgun() or weapons.sixgun(),
         body = nil,
         hat = nil,
     }
@@ -98,10 +99,11 @@ local characters = {
 
 local obituaries = {}
 
-function M.initialize(self, name)
+function M.initialize(self)
+    local name = self.character
     local char
     if name == "mook" then
-        char = mook(self.player and M.loadout or nil)
+        char = mook(self.player and M.loadout or nil, self.p_shotgun)
     else
         char = character(characters[name])
     end

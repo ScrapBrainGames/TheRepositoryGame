@@ -164,6 +164,11 @@ instances {
       value: "shotgun"
       type: PROPERTY_TYPE_TEXT
     }
+    properties {
+      id: "p_shotgun"
+      value: "1.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
   }
 }
 instances {

@@ -39,3 +39,9 @@ embedded_components {
   "}\n"
   ""
 }
+embedded_components {
+  id: "popper"
+  type: "factory"
+  data: "prototype: \"/effects/pop.go\"\n"
+  ""
+}

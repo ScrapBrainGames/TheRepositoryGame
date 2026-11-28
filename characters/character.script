@@ -7,6 +7,7 @@ local camera = require "main.camera"
 -- Which character is this?
 go.property("character", "default")
 go.property("player", false)
+go.property("p_shotgun", 0)
 
 -- Sprite sheets
 -- Cleef
@@ -231,7 +232,7 @@ function init(self)
 	self.gun_url = msg.url(nil, self.arm, "gun")
 	self.fx_url = msg.url(nil, self.arm, "blast")
 	-- Initialize per-character parameters like health, speed, and weapon
-	characters.initialize(self, self.character)
+	characters.initialize(self)
 	-- Set camera to follow or AI to control
 	if self.player then
 		set_player(self)

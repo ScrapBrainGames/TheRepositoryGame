@@ -156,6 +156,11 @@ instances {
       value: "default"
       type: PROPERTY_TYPE_TEXT
     }
+    properties {
+      id: "p_shotgun"
+      value: "0.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
   }
 }
 scale_along_z: 0

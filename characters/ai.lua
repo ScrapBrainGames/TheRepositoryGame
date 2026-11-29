@@ -1,3 +1,5 @@
+local random = require "utilities.random"
+
 local M = {}
 
 local barriers = {}
@@ -185,7 +187,7 @@ actions.combat = {
                     end
                 else
                     if sighted then
-                        return math.random() < 0.875 and "wait" or "reload"
+                        return random.coin(0.75) and "wait" or "reload"
                     else
                         return agent.state.weapon.reloading and "wait" or "reload"
                     end

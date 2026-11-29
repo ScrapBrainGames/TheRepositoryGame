@@ -7,6 +7,10 @@ textures {
   name: "portraits"
   texture: "/characters/portraits.tilesource"
 }
+textures {
+  name: "profiles"
+  texture: "/assets/profiles/profiles.atlas"
+}
 nodes {
   position {
     x: 400.0
@@ -14,7 +18,7 @@ nodes {
   }
   size {
     x: 760.0
-    y: 160.0
+    y: 180.0
   }
   type: TYPE_BOX
   id: "box"
@@ -26,29 +30,28 @@ nodes {
 nodes {
   position {
     x: -380.0
-    y: 160.0
   }
   size {
-    x: 160.0
-    y: 160.0
+    x: 272.0
+    y: 216.0
   }
   type: TYPE_BOX
-  texture: "portraits/sixgun"
+  texture: "profiles/default"
   id: "portrait"
   xanchor: XANCHOR_LEFT
   yanchor: YANCHOR_BOTTOM
-  pivot: PIVOT_NW
+  pivot: PIVOT_SW
   adjust_mode: ADJUST_MODE_STRETCH
   parent: "box"
   inherit_alpha: true
 }
 nodes {
   position {
-    x: -211.0
-    y: 148.0
+    x: -122.0
+    y: 161.0
   }
   size {
-    x: 580.0
+    x: 480.0
     y: 140.0
   }
   color {

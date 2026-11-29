@@ -314,7 +314,11 @@ local function die(self)
 		characters.loadout = nil
 	end
 	-- No more arm/weapon
-	go.delete(self.arm, true)
+	if self.weapon.stick and go.exists(self.weapon.stick) then
+		go.set_parent(self.weapon.stick, nil, true)
+		self.weapon.stick = nil
+	end
+	go.delete(self.arm)
 	-- Disable collisions, health bar
 	msg.post("#collisionobject", "disable")
 	msg.post("#health", "disable")
@@ -358,7 +362,7 @@ function on_message(self, message_id, message, sender)
 			ai.react(self.ai)
 		end
 	elseif message_id == hash("set_player") then
-		if not self.player then
+		if not self.player and not self.dead then
 			set_player(self)
 			self.aiming = false
 		end

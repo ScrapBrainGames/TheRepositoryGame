@@ -151,6 +151,7 @@ function late_update(self, dt)
 				direction = direction * sx
 			end
 			go.set_position(target + direction, pointer)
+			go.set_rotation(vmath.quat_rotation_z(math.atan2(dy, dx)), pointer)
 		else
 			go.set_position(pointers.offscreen, pointer)
 		end

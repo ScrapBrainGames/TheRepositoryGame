@@ -40,6 +40,7 @@ function update(self, dt)
 		if self.fuse <= 0 then
 			self.fuse = nil
 			factory.create("#factory")
+			particlefx.stop("#fuse")
 			go.delete()
 		end
 	end

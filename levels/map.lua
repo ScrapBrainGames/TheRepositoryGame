@@ -19,31 +19,38 @@ local map = {
     },
     graveyardB = {
         [1] = "graveyardA",
-        [2] = "pots",
+        [2] = "guitar",
     },
-    pots = {
+    guitar = {
         [1] = "graveyardB",
         [2] = "mine",
     },
     mine = {
-        [1] = "pots",
+        [1] = "graveyardB",
         [2] = "oasis"
     },
-    town = {
+    oasis = {
+        [1] = "mine",
+        [2] = "townA",
+    },
+    townA = {
+        [1] = "oasis",
+        [2] = "townB",
+    },
+    townB = {
+        [1] = "townA",
+        [2] = "pots",
+    },
+    pots = {
+        [1] = "townB",
+        [2] = "townC",
+    },
+    townC = {
         [1] = "pots",
-        [2] = "barrels",
-        [3] = "graveyard",
+        [2] = "ending",
     },
-    barrels = {
-        [1] = "town",
-    },
-    graveyard = {
-        [1] = "town",
-        [2] = "tomb",
-    },
-    tomb = {
-        [1] = "graveyard",
-        [2] = "mine",
+    ending = {
+        [1] = "townC",
     },
 
 }

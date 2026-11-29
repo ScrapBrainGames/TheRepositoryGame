@@ -204,7 +204,9 @@ actions.combat = {
             timer = timer - dt
             if timer <= 0 then
                 agent.state.aiming = false
-                if sighted then
+                if agent.state.weapon.stick then
+                    return "fire"
+                elseif sighted then
                     if clear_shot(agent) then
                         return "fire"
                     else

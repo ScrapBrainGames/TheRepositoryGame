@@ -6,7 +6,7 @@ shared_state = 1
 
 [display]
 width = 800
-height = 800
+height = 608
 high_dpi = 1
 
 [android]

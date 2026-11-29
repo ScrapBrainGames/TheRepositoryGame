@@ -1,0 +1,43 @@
+animations {
+  id: "default"
+  images {
+    image: "/assets/profiles/cleefPFP.png"
+  }
+  playback: PLAYBACK_NONE
+}
+animations {
+  id: "singlegun"
+  images {
+    image: "/assets/profiles/clintPFP.png"
+  }
+  playback: PLAYBACK_NONE
+}
+animations {
+  id: "mook"
+  images {
+    image: "/assets/profiles/mookPFP.png"
+  }
+  playback: PLAYBACK_NONE
+}
+animations {
+  id: "dynamite"
+  images {
+    image: "/assets/profiles/jessiePFP.png"
+  }
+  playback: PLAYBACK_NONE
+}
+animations {
+  id: "shotgun"
+  images {
+    image: "/assets/profiles/snuffyPFP.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+}
+animations {
+  id: "empty"
+  images {
+    image: "/assets/objects/cactus1.png"
+  }
+  playback: PLAYBACK_LOOP_FORWARD
+}
+extrude_borders: 2

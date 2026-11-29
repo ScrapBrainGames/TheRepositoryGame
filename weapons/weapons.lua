@@ -296,7 +296,7 @@ end
 function dynamite:reload()
     if self.reloading then return end
     if self.stick then return end
-    self.reloading = 1
+    self.reloading = 0.5
 end
 
 function dynamite:ready()

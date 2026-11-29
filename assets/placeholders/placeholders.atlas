@@ -22,4 +22,7 @@ images {
 images {
   image: "/assets/placeholders/key_w_32.png"
 }
+images {
+  image: "/assets/placeholders/pointer.png"
+}
 extrude_borders: 2

@@ -5982,26 +5982,6 @@ layers {
     tile: 1
   }
   cell {
-    x: 15
-    y: 2
-    tile: 1
-  }
-  cell {
-    x: 16
-    y: 2
-    tile: 1
-  }
-  cell {
-    x: 17
-    y: 2
-    tile: 1
-  }
-  cell {
-    x: 18
-    y: 2
-    tile: 1
-  }
-  cell {
     x: 21
     y: 2
     tile: 1
@@ -6039,26 +6019,6 @@ layers {
   cell {
     x: 48
     y: 2
-    tile: 1
-  }
-  cell {
-    x: 15
-    y: 3
-    tile: 1
-  }
-  cell {
-    x: 16
-    y: 3
-    tile: 1
-  }
-  cell {
-    x: 17
-    y: 3
-    tile: 1
-  }
-  cell {
-    x: 18
-    y: 3
     tile: 1
   }
   cell {
@@ -6118,26 +6078,6 @@ layers {
   }
   cell {
     x: 8
-    y: 4
-    tile: 1
-  }
-  cell {
-    x: 15
-    y: 4
-    tile: 1
-  }
-  cell {
-    x: 16
-    y: 4
-    tile: 1
-  }
-  cell {
-    x: 17
-    y: 4
-    tile: 1
-  }
-  cell {
-    x: 18
     y: 4
     tile: 1
   }
@@ -6198,26 +6138,6 @@ layers {
   }
   cell {
     x: 8
-    y: 5
-    tile: 1
-  }
-  cell {
-    x: 15
-    y: 5
-    tile: 1
-  }
-  cell {
-    x: 16
-    y: 5
-    tile: 1
-  }
-  cell {
-    x: 17
-    y: 5
-    tile: 1
-  }
-  cell {
-    x: 18
     y: 5
     tile: 1
   }

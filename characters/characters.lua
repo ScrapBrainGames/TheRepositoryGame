@@ -72,10 +72,10 @@ local characters = {
     },
     singlegun = {
         aim_movement = 0,
-        normal_movement = 300,
-        reload_movement = 150,
+        normal_movement = 200,
+        reload_movement = 100,
         weapon = weapons.singlegun(),
-        aim_delay = 0.25,
+        aim_delay = 0.5,
         accuracy = 0.95,
         aggro = 0.1,
     },

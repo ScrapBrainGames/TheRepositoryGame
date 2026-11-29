@@ -51,8 +51,7 @@ local characters = {
     {
         health = 1,
         handicap = 1,
-        --weapon = weapons.empty(),
-        weapon = weapons.dynamite(),
+        weapon = weapons.empty(),
         lesser = true
     },
     default = {

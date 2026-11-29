@@ -28,7 +28,7 @@ default_texture_min_filter = nearest
 default_texture_mag_filter = nearest
 
 [collection_proxy]
-max_count = 12
+max_count = 16
 
 [particle_fx]
 max_particle_count = 2048

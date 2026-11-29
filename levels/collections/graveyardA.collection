@@ -598,22 +598,6 @@ instances {
     }
   }
 }
-instances {
-  id: "mook1"
-  prototype: "/levels/pieces/enemy.go"
-  position {
-    x: 123.0
-    y: 1479.0
-  }
-  component_properties {
-    id: "script"
-    properties {
-      id: "enemy"
-      value: "mook"
-      type: PROPERTY_TYPE_TEXT
-    }
-  }
-}
 scale_along_z: 0
 embedded_instances {
   id: "level"
@@ -652,7 +636,6 @@ embedded_instances {
   children: "exit1"
   children: "exit2"
   children: "mook"
-  children: "mook1"
   children: "node"
   children: "node1"
   children: "node2"

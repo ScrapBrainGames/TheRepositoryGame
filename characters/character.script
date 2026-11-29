@@ -314,7 +314,11 @@ local function die(self)
 		characters.loadout = nil
 	end
 	-- No more arm/weapon
-	go.delete(self.arm, true)
+	if self.weapon.stick then
+		go.set_parent(self.weapon.stick, nil, true)
+		self.weapon.stick = nil
+	end
+	go.delete(self.arm)
 	-- Disable collisions, health bar
 	msg.post("#collisionobject", "disable")
 	msg.post("#health", "disable")

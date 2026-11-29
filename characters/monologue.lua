@@ -65,7 +65,7 @@ M.singlegun = {
     -- Kills
     mook = [[What a waste.]],
     empty = [[Singlegun killed Empty]],
-    default = [[Singlegun killed Default]],
+    default = [[Sorry shorty, but I don't do halvsies.]],
     sixgun = [[At what point are you just wasting bullets?]],
     shotgun = [[What's the point of a scattershot if none of them hit?]],
     singlegun = [[He almost looks like me.]],
@@ -79,7 +79,7 @@ M.dynamite = {
     -- Kills
     mook = [[Sorry buddy, but there's gold on the line!]],
     empty = [[lolol git gud]],
-    sixgun = [[testet]],
+    sixgun = [[Well, at least yet already in a graveyard.]],
     default = [[Shoulda ducked, sucker!]],
     shotgun = [[Not enough boom, buddy!]],
     singlegun = [[All that range and you still couldn't hit the dynamite girl?]],

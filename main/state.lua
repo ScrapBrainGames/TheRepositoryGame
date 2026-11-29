@@ -64,7 +64,7 @@ function M.kill(id, record)
     if record then
         table.insert(M.killed, 1, M.names[id])
     else
-        table.insert(M.killed, #M.killed, M.names[id])
+        table.insert(M.killed, M.names[id])
     end
     M.characters[id] = nil
 end

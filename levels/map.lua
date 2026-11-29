@@ -26,7 +26,7 @@ local map = {
         [2] = "mine",
     },
     mine = {
-        [1] = "graveyardB",
+        [1] = "guitar",
         [2] = "oasis"
     },
     oasis = {

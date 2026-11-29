@@ -178,8 +178,8 @@ instances {
   id: "pot3"
   prototype: "/levels/pieces/pot.go"
   position {
-    x: 311.0
-    y: 86.0
+    x: 318.0
+    y: 120.0
   }
 }
 instances {
@@ -474,8 +474,8 @@ instances {
   id: "barrel"
   prototype: "/levels/pieces/barrel.go"
   position {
-    x: 1570.0
-    y: 1369.0
+    x: 1591.0
+    y: 1362.0
   }
 }
 instances {
@@ -514,16 +514,16 @@ instances {
   id: "pot6"
   prototype: "/levels/pieces/pot.go"
   position {
-    x: 1584.0
-    y: 176.0
+    x: 1595.0
+    y: 187.0
   }
 }
 instances {
   id: "barrel3"
   prototype: "/levels/pieces/barrel.go"
   position {
-    x: 939.0
-    y: 57.0
+    x: 923.0
+    y: 41.0
   }
 }
 instances {

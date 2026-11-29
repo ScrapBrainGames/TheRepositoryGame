@@ -5900,7 +5900,7 @@ layers {
 }
 layers {
   id: "buildings"
-  z: 0.0
+  z: 1.0
   cell {
     x: 21
     y: 0

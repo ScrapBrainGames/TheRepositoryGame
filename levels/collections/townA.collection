@@ -1,0 +1,351 @@
+name: "townA"
+instances {
+  id: "camera"
+  prototype: "/main/camera.go"
+  position {
+    x: 2.0
+    z: 10.0
+  }
+}
+instances {
+  id: "exit1"
+  prototype: "/levels/pieces/gate.go"
+  position {
+    x: -32.0
+    y: 364.0
+  }
+  component_properties {
+    id: "gate"
+    properties {
+      id: "index"
+      value: "1.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
+  }
+}
+instances {
+  id: "enter1"
+  prototype: "/levels/pieces/enter.go"
+  position {
+    x: 68.0
+    y: 368.0
+  }
+}
+instances {
+  id: "enter2"
+  prototype: "/levels/pieces/enter.go"
+  position {
+    x: 1538.0
+    y: 371.0
+  }
+  component_properties {
+    id: "script"
+    properties {
+      id: "index"
+      value: "2.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
+  }
+}
+instances {
+  id: "exit2"
+  prototype: "/levels/pieces/gate.go"
+  position {
+    x: 1637.0
+    y: 369.0
+  }
+  component_properties {
+    id: "gate"
+    properties {
+      id: "index"
+      value: "2.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
+  }
+}
+instances {
+  id: "saloon"
+  prototype: "/levels/pieces/saloon.go"
+  position {
+    x: 1700.0
+    y: 183.0
+  }
+}
+instances {
+  id: "shotgun"
+  prototype: "/levels/pieces/enemy.go"
+  position {
+    x: 745.0
+    y: 193.0
+  }
+  component_properties {
+    id: "script"
+    properties {
+      id: "enemy"
+      value: "shotgun"
+      type: PROPERTY_TYPE_TEXT
+    }
+    properties {
+      id: "p_shotgun"
+      value: "1.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
+  }
+}
+instances {
+  id: "enemy1"
+  prototype: "/levels/pieces/enemy.go"
+  position {
+    x: 363.0
+    y: 580.0
+  }
+  component_properties {
+    id: "script"
+    properties {
+      id: "enemy"
+      value: "mook"
+      type: PROPERTY_TYPE_TEXT
+    }
+  }
+}
+instances {
+  id: "enemy2"
+  prototype: "/levels/pieces/enemy.go"
+  position {
+    x: 868.0
+    y: 698.0
+  }
+  component_properties {
+    id: "script"
+    properties {
+      id: "enemy"
+      value: "mook"
+      type: PROPERTY_TYPE_TEXT
+    }
+  }
+}
+instances {
+  id: "node"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 105.0
+    y: 68.0
+  }
+}
+instances {
+  id: "node1"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 100.0
+    y: 703.0
+  }
+}
+instances {
+  id: "node2"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 349.0
+    y: 706.0
+  }
+}
+instances {
+  id: "node3"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 364.0
+    y: 579.0
+  }
+}
+instances {
+  id: "node4"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 475.0
+    y: 575.0
+  }
+}
+instances {
+  id: "node5"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 473.0
+    y: 294.0
+  }
+}
+instances {
+  id: "node6"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 743.0
+    y: 190.0
+  }
+}
+instances {
+  id: "node7"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 734.0
+    y: 449.0
+  }
+}
+instances {
+  id: "node8"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 738.0
+    y: 706.0
+  }
+}
+instances {
+  id: "node9"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 986.0
+    y: 702.0
+  }
+}
+instances {
+  id: "node10"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 1119.0
+    y: 569.0
+  }
+}
+instances {
+  id: "node11"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 1367.0
+    y: 706.0
+  }
+}
+instances {
+  id: "node12"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 1502.0
+    y: 695.0
+  }
+}
+instances {
+  id: "node13"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 1504.0
+    y: 189.0
+  }
+}
+instances {
+  id: "node14"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 1000.0
+    y: 319.0
+  }
+}
+instances {
+  id: "node15"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 900.0
+    y: 140.0
+  }
+}
+instances {
+  id: "node16"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 1372.0
+    y: 64.0
+  }
+}
+instances {
+  id: "enemy3"
+  prototype: "/levels/pieces/enemy.go"
+  position {
+    x: 1096.0
+    y: 65.0
+  }
+  component_properties {
+    id: "script"
+    properties {
+      id: "enemy"
+      value: "mook"
+      type: PROPERTY_TYPE_TEXT
+    }
+  }
+}
+scale_along_z: 0
+embedded_instances {
+  id: "level"
+  children: "buildings"
+  data: "components {\n"
+  "  id: \"tilemap\"\n"
+  "  component: \"/levels/tilemaps/townA.tilemap\"\n"
+  "  position {\n"
+  "    z: -10.0\n"
+  "  }\n"
+  "}\n"
+  "components {\n"
+  "  id: \"level\"\n"
+  "  component: \"/levels/level.script\"\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"collisionobject\"\n"
+  "  type: \"collisionobject\"\n"
+  "  data: \"collision_shape: \\\"/levels/tilemaps/townA.tilemap\\\"\\n"
+  "type: COLLISION_OBJECT_TYPE_STATIC\\n"
+  "mass: 0.0\\n"
+  "friction: 0.0\\n"
+  "restitution: 0.0\\n"
+  "group: \\\"default\\\"\\n"
+  "mask: \\\"player\\\"\\n"
+  "mask: \\\"bullets\\\"\\n"
+  "mask: \\\"pellets\\\"\\n"
+  "\"\n"
+  "}\n"
+  ""
+  position {
+    x: 2.0
+  }
+}
+embedded_instances {
+  id: "points"
+  children: "enemy1"
+  children: "enemy2"
+  children: "enemy3"
+  children: "enter1"
+  children: "enter2"
+  children: "exit1"
+  children: "exit2"
+  children: "nodes"
+  children: "shotgun"
+  data: ""
+}
+embedded_instances {
+  id: "buildings"
+  children: "saloon"
+  data: ""
+}
+embedded_instances {
+  id: "nodes"
+  children: "node"
+  children: "node1"
+  children: "node10"
+  children: "node11"
+  children: "node12"
+  children: "node13"
+  children: "node14"
+  children: "node15"
+  children: "node16"
+  children: "node2"
+  children: "node3"
+  children: "node4"
+  children: "node5"
+  children: "node6"
+  children: "node7"
+  children: "node8"
+  children: "node9"
+  data: ""
+}

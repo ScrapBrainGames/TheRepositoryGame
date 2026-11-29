@@ -1,4 +1,4 @@
-name: "tomb"
+name: "pots"
 instances {
   id: "camera"
   prototype: "/main/camera.go"
@@ -7,75 +7,68 @@ instances {
   }
 }
 instances {
-  id: "exit"
+  id: "exit1"
   prototype: "/levels/pieces/gate.go"
   position {
-    x: -64.0
-    y: 274.0
+    x: 367.0
+    y: 608.0
+  }
+  component_properties {
+    id: "gate"
+    properties {
+      id: "index"
+      value: "1.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
   }
 }
 instances {
-  id: "enter"
+  id: "enter1"
   prototype: "/levels/pieces/enter.go"
   position {
-    x: 17.0
-    y: 273.0
+    x: 368.0
+    y: 528.0
+  }
+}
+instances {
+  id: "pot"
+  prototype: "/levels/pieces/pot.go"
+  position {
+    x: 100.0
+    y: 39.0
+  }
+}
+instances {
+  id: "pot1"
+  prototype: "/levels/pieces/pot.go"
+  position {
+    x: 44.0
+    y: 87.0
   }
 }
 instances {
   id: "monologue"
   prototype: "/levels/pieces/monologue.go"
   position {
-    x: 517.0
-    y: 335.0
+    x: 424.0
+    y: 239.0
   }
   component_properties {
     id: "monologue"
     properties {
       id: "context"
-      value: "tomb"
+      value: "ending"
       type: PROPERTY_TYPE_TEXT
-    }
-  }
-}
-instances {
-  id: "enter2"
-  prototype: "/levels/pieces/enter.go"
-  position {
-    x: 369.0
-    y: 15.0
-  }
-  component_properties {
-    id: "script"
-    properties {
-      id: "index"
-      value: "2.0"
-      type: PROPERTY_TYPE_NUMBER
-    }
-  }
-}
-instances {
-  id: "exit2"
-  prototype: "/levels/pieces/gate.go"
-  position {
-    x: 365.0
-    y: -64.0
-  }
-  component_properties {
-    id: "gate"
-    properties {
-      id: "index"
-      value: "2.0"
-      type: PROPERTY_TYPE_NUMBER
     }
   }
 }
 scale_along_z: 0
 embedded_instances {
   id: "level"
+  children: "objects"
   data: "components {\n"
   "  id: \"tilemap\"\n"
-  "  component: \"/levels/tilemaps/tomb.tilemap\"\n"
+  "  component: \"/levels/tilemaps/ending.tilemap\"\n"
   "  position {\n"
   "    z: -10.0\n"
   "  }\n"
@@ -87,7 +80,7 @@ embedded_instances {
   "embedded_components {\n"
   "  id: \"collisionobject\"\n"
   "  type: \"collisionobject\"\n"
-  "  data: \"collision_shape: \\\"/levels/tilemaps/tomb.tilemap\\\"\\n"
+  "  data: \"collision_shape: \\\"/levels/tilemaps/ending.tilemap\\\"\\n"
   "type: COLLISION_OBJECT_TYPE_STATIC\\n"
   "mass: 0.0\\n"
   "friction: 0.0\\n"
@@ -100,10 +93,14 @@ embedded_instances {
 }
 embedded_instances {
   id: "points"
-  children: "enter"
-  children: "enter2"
-  children: "exit"
-  children: "exit2"
+  children: "enter1"
+  children: "exit1"
   children: "monologue"
+  data: ""
+}
+embedded_instances {
+  id: "objects"
+  children: "pot"
+  children: "pot1"
   data: ""
 }

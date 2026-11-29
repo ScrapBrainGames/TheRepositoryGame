@@ -3,8 +3,8 @@ instances {
   id: "barrier"
   prototype: "/levels/pieces/barrier.go"
   position {
-    x: 1007.0
-    y: 325.0
+    x: 1848.0
+    y: 660.0
   }
 }
 instances {
@@ -15,27 +15,64 @@ instances {
   }
 }
 instances {
-  id: "station_exit"
+  id: "exit1"
   prototype: "/levels/pieces/gate.go"
   position {
-    x: -63.0
-    y: 172.0
+    x: -64.0
+    y: 434.0
   }
 }
 instances {
-  id: "station_entrance"
+  id: "enter1"
   prototype: "/levels/pieces/enter.go"
   position {
     x: 16.0
-    y: 176.0
+    y: 430.0
+  }
+}
+instances {
+  id: "barrier2"
+  prototype: "/levels/pieces/barrier.go"
+  position {
+    x: 920.0
+    y: 149.0
+  }
+}
+instances {
+  id: "barrier1"
+  prototype: "/levels/pieces/barrier.go"
+  position {
+    x: 177.0
+    y: 132.0
+  }
+}
+instances {
+  id: "singlegun"
+  prototype: "/levels/pieces/enemy.go"
+  position {
+    x: 1632.0
+    y: 516.0
+  }
+  component_properties {
+    id: "script"
+    properties {
+      id: "enemy"
+      value: "singlegun"
+      type: PROPERTY_TYPE_TEXT
+    }
+    properties {
+      id: "p_shotgun"
+      value: "0.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
   }
 }
 instances {
   id: "cart"
   prototype: "/levels/pieces/cart.go"
   position {
-    x: 123.0
-    y: 208.0
+    x: 400.0
+    y: 304.0
   }
   component_properties {
     id: "cart"
@@ -46,55 +83,215 @@ instances {
     }
     properties {
       id: "left_limit"
-      value: "36.0"
+      value: "56.0"
       type: PROPERTY_TYPE_NUMBER
     }
     properties {
       id: "right_limit"
-      value: "1003.0"
+      value: "471.0"
       type: PROPERTY_TYPE_NUMBER
     }
   }
 }
 instances {
-  id: "barrier2"
-  prototype: "/levels/pieces/barrier.go"
+  id: "cart1"
+  prototype: "/levels/pieces/cart.go"
   position {
-    x: 786.0
-    y: 441.0
+    x: 1100.0
+    y: 657.0
+  }
+  component_properties {
+    id: "cart"
+    properties {
+      id: "anchor"
+      value: "/level#collisionobject"
+      type: PROPERTY_TYPE_URL
+    }
+    properties {
+      id: "left_limit"
+      value: "20.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
+    properties {
+      id: "right_limit"
+      value: "667.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
   }
 }
 instances {
-  id: "barrier1"
-  prototype: "/levels/pieces/barrier.go"
+  id: "cart2"
+  prototype: "/levels/pieces/cart.go"
   position {
-    x: 974.0
-    y: 95.0
+    x: 1600.0
+    y: 335.0
+  }
+  component_properties {
+    id: "cart"
+    properties {
+      id: "anchor"
+      value: "/level#collisionobject"
+      type: PROPERTY_TYPE_URL
+    }
+    properties {
+      id: "left_limit"
+      value: "490.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
+    properties {
+      id: "right_limit"
+      value: "295.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
   }
 }
 instances {
-  id: "enemy1"
-  prototype: "/levels/pieces/enemy.go"
+  id: "building"
+  prototype: "/levels/pieces/building.go"
   position {
-    x: 889.0
-    y: 256.0
+    x: 221.0
+    y: 591.0
+  }
+}
+instances {
+  id: "building1"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 858.0
+    y: 715.0
+  }
+}
+instances {
+  id: "building2"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 1765.0
+    y: 136.0
+  }
+}
+instances {
+  id: "building3"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 1847.0
+    y: 497.0
+  }
+}
+instances {
+  id: "boulder"
+  prototype: "/levels/pieces/boulder.go"
+  position {
+    x: 166.0
+    y: 353.0
+  }
+}
+instances {
+  id: "boulder1"
+  prototype: "/levels/pieces/boulder.go"
+  position {
+    x: 442.0
+    y: 757.0
+  }
+}
+instances {
+  id: "boulder2"
+  prototype: "/levels/pieces/boulder.go"
+  position {
+    x: 1469.0
+    y: 785.0
+  }
+}
+instances {
+  id: "boulder3"
+  prototype: "/levels/pieces/boulder.go"
+  position {
+    x: 1247.0
+    y: 88.0
+  }
+}
+instances {
+  id: "boulder4"
+  prototype: "/levels/pieces/boulder.go"
+  position {
+    x: 652.0
+    y: 82.0
+  }
+}
+instances {
+  id: "barrel"
+  prototype: "/levels/pieces/barrel.go"
+  position {
+    x: 288.0
+    y: 82.0
+  }
+}
+instances {
+  id: "barrel1"
+  prototype: "/levels/pieces/barrel.go"
+  position {
+    x: 1934.0
+    y: 47.0
+  }
+}
+instances {
+  id: "barrel2"
+  prototype: "/levels/pieces/barrel.go"
+  position {
+    x: 744.0
+    y: 813.0
+  }
+}
+instances {
+  id: "enter2"
+  prototype: "/levels/pieces/enter.go"
+  position {
+    x: 1936.0
+    y: 849.0
   }
   component_properties {
     id: "script"
     properties {
-      id: "enemy"
-      value: "singlegun"
-      type: PROPERTY_TYPE_TEXT
+      id: "index"
+      value: "2.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
+  }
+}
+instances {
+  id: "exit2"
+  prototype: "/levels/pieces/gate.go"
+  position {
+    x: 1935.0
+    y: 928.0
+  }
+  component_properties {
+    id: "gate"
+    properties {
+      id: "index"
+      value: "2.0"
+      type: PROPERTY_TYPE_NUMBER
     }
   }
 }
 scale_along_z: 0
 embedded_instances {
   id: "level"
+  children: "barrel"
+  children: "barrel1"
+  children: "barrel2"
   children: "barrier"
   children: "barrier1"
   children: "barrier2"
-  children: "cart"
+  children: "boulder"
+  children: "boulder1"
+  children: "boulder2"
+  children: "boulder3"
+  children: "boulder4"
+  children: "building"
+  children: "building1"
+  children: "building2"
+  children: "building3"
+  children: "carts"
   data: "components {\n"
   "  id: \"mine\"\n"
   "  component: \"/levels/tilemaps/mine.tilemap\"\n"
@@ -128,8 +325,17 @@ embedded_instances {
 }
 embedded_instances {
   id: "points"
-  children: "enemy1"
-  children: "station_entrance"
-  children: "station_exit"
+  children: "enter1"
+  children: "enter2"
+  children: "exit1"
+  children: "exit2"
+  children: "singlegun"
+  data: ""
+}
+embedded_instances {
+  id: "carts"
+  children: "cart"
+  children: "cart1"
+  children: "cart2"
   data: ""
 }

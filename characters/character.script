@@ -333,7 +333,7 @@ end
 function on_message(self, message_id, message, sender)
 	if message_id == hash("damage") then
 		if self.hat then
-			self.state.health = self.state.health - 1
+			self.state.health = self.state.health - message.damage * 0.5
 		else
 			self.state.health = self.state.health - message.damage
 		end

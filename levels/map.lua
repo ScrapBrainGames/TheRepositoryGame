@@ -1,45 +1,58 @@
 local M = {}
 
 local map = {
-    empty = {
-        [1] = "tutorial",
-        [2] = "empty",
+    tutorialA = {
+        [1] = "tutorialB",
+        [2] = "tutorialA",
     },
-    tutorial = {
-        [1] = "empty",
+    tutorialB = {
+        [1] = "tutorialA",
         [2] = "title",
     },
     title = {
-        [1] = "tutorial",
-        [2] = "square",
+        [1] = "tutorialB",
+        [2] = "graveyardA",
     },
-    square = {
+    graveyardA = {
         [1] = "title",
-        [2] = "pots",
+        [2] = "graveyardB",
     },
-    pots = {
-        [1] = "square",
-        [2] = "town",
+    graveyardB = {
+        [1] = "graveyardA",
+        [2] = "guitar",
     },
-    town = {
-        [1] = "pots",
-        [2] = "barrels",
-        [3] = "graveyard",
-    },
-    barrels = {
-        [1] = "town",
-    },
-    graveyard = {
-        [1] = "town",
-        [2] = "tomb",
-    },
-    tomb = {
-        [1] = "graveyard",
+    guitar = {
+        [1] = "graveyardB",
         [2] = "mine",
     },
     mine = {
-        [1] = "tomb",
+        [1] = "guitar",
+        [2] = "oasis"
     },
+    oasis = {
+        [1] = "mine",
+        [2] = "townA",
+    },
+    townA = {
+        [1] = "oasis",
+        [2] = "townB",
+    },
+    townB = {
+        [1] = "townA",
+        [2] = "pots",
+    },
+    pots = {
+        [1] = "townB",
+        [2] = "townC",
+    },
+    townC = {
+        [1] = "pots",
+        [2] = "ending",
+    },
+    ending = {
+        [1] = "townC",
+    },
+
 }
 
 -- Convert the map to hashes

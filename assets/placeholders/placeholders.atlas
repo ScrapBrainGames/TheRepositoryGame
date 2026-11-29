@@ -10,4 +10,16 @@ images {
 images {
   image: "/assets/placeholders/circle_32.png"
 }
+images {
+  image: "/assets/placeholders/key_a_32.png"
+}
+images {
+  image: "/assets/placeholders/key_d_32.png"
+}
+images {
+  image: "/assets/placeholders/key_s_32.png"
+}
+images {
+  image: "/assets/placeholders/key_w_32.png"
+}
 extrude_borders: 2

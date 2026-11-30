@@ -22,6 +22,12 @@ go.property("snuffy_hat", resource.tile_source("/characters/snuffy/hat.tilesourc
 -- Jessie
 go.property("jessie_body", resource.tile_source("/characters/jessie/body.tilesource"))
 go.property("jessie_hat", resource.tile_source("/characters/jessie/hat.tilesource"))
+-- Pacer
+go.property("pacer_body", resource.tile_source("/characters/pacer/body.tilesource"))
+go.property("pacer_hat", resource.tile_source("/characters/pacer/hat.tilesource"))
+-- Elvis
+go.property("elvis_body", resource.tile_source("/characters/elvis/body.tilesource"))
+go.property("elvis_hat", resource.tile_source("/characters/elvis/hat.tilesource"))
 -- Mooks
 go.property("white_body", resource.tile_source("/characters/mooks/white_body.tilesource"))
 go.property("white_hat", resource.tile_source("/characters/mooks/white_hat.tilesource"))
@@ -77,17 +83,17 @@ end
 
 local function set_sprite(self)
 	if self.character == "empty" then
-		go.set("#body", "image", self.cleef_body)
-		go.set("#hat", "image", self.cleef_hat)
-		sprite.play_flipbook(self.hand_url, "mookHandSheet") -- placeholder
+		go.set("#body", "image", self.elvis_body)
+		go.set("#hat", "image", self.elvis_hat)
+		sprite.play_flipbook(self.hand_url, "empty")
 	elseif self.character == "default" then
-		go.set("#body", "image", self.clint_body)
-		go.set("#hat", "image", self.clint_hat)
-		sprite.play_flipbook(self.hand_url, "mookHandSheet") -- placeholder
-	elseif self.character == "sixgun" then
 		go.set("#body", "image", self.cleef_body)
 		go.set("#hat", "image", self.cleef_hat)
 		sprite.play_flipbook(self.hand_url, "cleefHandSheet")
+	elseif self.character == "sixgun" then
+		go.set("#body", "image", self.pacer_body)
+		go.set("#hat", "image", self.pacer_hat)
+		sprite.play_flipbook(self.hand_url, "pacerHand")
 	elseif self.character == "singlegun" then
 		go.set("#body", "image", self.clint_body)
 		go.set("#hat", "image", self.clint_hat)

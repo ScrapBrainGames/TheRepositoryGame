@@ -3,8 +3,8 @@ local M = {}
 M.empty = {
     -- Interludes
     tutorialA = [[I'm first! I'm first! Nobody else knows where the gold is!]],
-    tutorialB = [[I'm first! I'm first! Nobody else knows where the gold is!]],
-    tutorialC = [[I'm first! I'm first! Nobody else knows where the gold is!]],
+    tutorialB = [[Oh, what'll I do with the money? Take a bath! An expensive bath!]],
+    tutorialC = [[And then I'll... buy some more gold! And send useless telegrams! The future is mine for the making!]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     -- Kills
@@ -13,10 +13,10 @@ M.empty = {
 M.sixgun = {
     -- Interludes
     tutorialA = [[Six shots, should be enough for this job.]],
-    guitar = [[...]],
-    oasis = [[There's nothing here yet...]],
-    pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
-    ending = [[im in ur base killing ur doods]],
+    guitar = [[Open air burial, economical. Left with a perfectly good guitar, not so econmical.]],
+    oasis = [[Free water, just sitting there. Charge a dollar a drink out here and you'd make a fortune. Maybe on my way back...]],
+    pots = [[Nobody would mind if a few cheap pots got broken.]],
+    ending = [[It's... really all mine? And completely non-taxable!]],
     -- Kills
     mook = [[What a waste...]],
     empty = [[Sorry shorty, I'm not one for going halvsies.]],
@@ -30,10 +30,10 @@ M.sixgun = {
 M.default = {
     -- Interludes
     tutorialA = [[Hmph.]],
-    guitar = [[guitar?]],
-    oasis = [[oasis?]],
-    pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
-    ending = [[im in ur base killing ur doods]],
+    pots = [[Looks like target practice for a fool unsure of his aim. Probably dead already.]],
+    oasis = [[Dog water. Imagining the fool who drinks from an open spring... it makes me sick.]],
+    guitar = [[If you'd bothered with a gun instead of a guitar you might still be breathing.]],
+    ending = [[Well that's a better use of a coffin than most.]],
     -- Kills
     mook = [[I'm gettin' awful tired of you lot.]],
     empty = [[What a waste of a bullet.]],
@@ -47,10 +47,10 @@ M.default = {
 M.shotgun = {
     -- Interludes
     tutorialA = [[Wooo-eee, I'mma itchin' for that gold!]],
-    guitar = [[guitar?]],
-    oasis = [[oasis?]],
-    pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
-    ending = [[im in ur base killing ur doods]],
+    guitar = [[I tell you buddy, I been there.]],
+    oasis = [[Oh lordy, what if some varmint threw the gold in the water? I can't swim... *sniff*]],
+    pots = [[The gold's gotta be in one of these pots! I just know it! ]],
+    ending = [[THE GOLD!!! IT'S MINE, ALL MINE! I CAN'T WAIT TO, uh... have it?]],
     -- Kills
     mook = [[Tough luck, gettin' between me and my gold!]],
     empty = [[I just shot an unarmed man! Wooo-eee!]],
@@ -64,10 +64,10 @@ M.shotgun = {
 M.singlegun = {
     -- Interludes
     tutorialA = [[...]],
-    guitar = [[guitar?]],
-    oasis = [[oasis?]],
-    pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
-    ending = [[im in ur base killing ur doods]],
+    guitar = [[It's like the wind is still playing his song...]],
+    oasis = [[Always an oasis right when you don't need one.]],
+    pots = [[Reminds me of that scam we used to run, bouncing bullets off pottery. Better days....]],
+    ending = [[Now that's a handsome enough haul to justify keeping for yourself.]],
     -- Kills
     mook = [[What a waste.]],
     empty = [[Singlegun killed Empty]],
@@ -81,10 +81,10 @@ M.singlegun = {
 M.dynamite = {
     -- Interludes
     tutorialA = [[Howdy y'all!]],
-    guitar = [[guitar?]],
-    oasis = [[oasis?]],
-    pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
-    ending = [[im in ur base killing ur doods]],
+    guitar = [[Man, he's picked clean!]],
+    oasis = [[Aw man, I'm not even thirsty.]],
+    pots = [[Ooh, I wonder if any of these pots are explosive?]],
+    ending = [[Wooo-eeee! That'll buy enough dynamite to level the Rockies!]],
     -- Kills
     mook = [[Sorry buddy, but there's gold on the line!]],
     empty = [[lolol git gud]],
@@ -98,11 +98,11 @@ M.dynamite = {
 M.mook = {
     -- Interludes
     tutorialA = [[Nothin' this way, boss!]],
-    guitar = [[guitar?]],
-    oasis = [[oasis?]],
+    guitar = [[Left out to the elements. That's no way to treat a body...]],
+    oasis = [[Beautiful... Boss you should come see this place sometime, it's really somethin'.]],
     pots = [[I forget, was the gold in a pot?]],
     --barrels = [[Actually I think the gold was in a barrel. I think?]],
-    ending = [[im in ur base killing ur doods]],
+    ending = [[Boss... it's ours all ours!]],
     -- Kills
     mook = [[Finally killed that deserter, boss!]],
     empty = [[Gottem boss! Oh man, he wasn't even armed. I feel a bit bad about that.]],

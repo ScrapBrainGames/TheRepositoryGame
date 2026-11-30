@@ -48,6 +48,9 @@ embedded_components {
   "  texture: \"/assets/particles/effects.atlas\"\n"
   "}\n"
   ""
+  position {
+    z: 10.0
+  }
   scale {
     x: 2.0
     y: 2.0

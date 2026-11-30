@@ -21,11 +21,17 @@ function init(self)
 	local gain = 100000 / (d + 100000)
 	local pan = v.x / (math.abs(v.x) + math.abs(v.y) + 1)
 	sound.play("#sound", { gain = gain, pan = pan })
+	-- Don't resend damage messages
+	self.sent = {}
 end
 
 function on_message(self, message_id, message, sender)
 	if message_id == hash("trigger_response") then
+		if (self.sent[message.other_id]) then return end
+		self.sent[message.other_id] = true
 		local d = vmath.length_sqr(go.get_position(message.other_id) - go.get_position())
-		msg.post(message.other_id, "damage", { damage = 10000 / d })
+		local dmg = 100000 / d
+		print(dmg)
+		msg.post(message.other_id, "damage", { damage = dmg })
 	end
 end

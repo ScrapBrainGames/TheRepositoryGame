@@ -2,15 +2,23 @@ local M = {}
 
 local map = {
     tutorialA = {
-        [1] = "tutorialD",
+        [1] = "tutorialB",
         [2] = "tutorialA",
     },
-    tutorialD = {
+    tutorialB = {
         [1] = "tutorialA",
+        [2] = "tutorialC",
+    },
+    tutorialC = {
+        [1] = "tutorialB",
+        [2] = "tutorialD",
+    },
+    tutorialD = {
+        [1] = "tutorialC",
         [2] = "title",
     },
     title = {
-        [1] = "tutorialB",
+        [1] = "tutorialD",
         [2] = "graveyardA",
     },
     graveyardA = {

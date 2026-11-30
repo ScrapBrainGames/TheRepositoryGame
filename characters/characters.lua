@@ -82,7 +82,7 @@ local characters = {
     },
     shotgun = {
         aim_movement = 100,
-        normal_movement = 300,
+        normal_movement = 275,
         reload_movement = 200,
         weapon = weapons.shotgun(),
         aim_delay = 0.25,

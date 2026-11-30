@@ -31,19 +31,11 @@ instances {
   }
 }
 instances {
-  id: "barrier2"
-  prototype: "/levels/pieces/barrier.go"
-  position {
-    x: 1011.0
-    y: 128.0
-  }
-}
-instances {
   id: "singlegun"
   prototype: "/levels/pieces/enemy.go"
   position {
-    x: 1471.0
-    y: 394.0
+    x: 1074.0
+    y: 284.0
   }
   component_properties {
     id: "script"
@@ -211,8 +203,8 @@ instances {
   id: "cactusC"
   prototype: "/levels/pieces/cacti/cactusC.go"
   position {
-    x: 1152.0
-    y: 222.0
+    x: 1042.0
+    y: 139.0
   }
 }
 instances {
@@ -243,8 +235,8 @@ instances {
   id: "rockC"
   prototype: "/levels/pieces/rocks/rockC.go"
   position {
-    x: 1227.0
-    y: 182.0
+    x: 1117.0
+    y: 99.0
   }
 }
 instances {
@@ -302,7 +294,6 @@ embedded_instances {
   children: "barrel1"
   children: "barrel2"
   children: "barrier"
-  children: "barrier2"
   children: "building"
   children: "building1"
   children: "building2"

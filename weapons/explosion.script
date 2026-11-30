@@ -1,5 +1,6 @@
 local camera = require "main.camera"
 local state = require "main.state"
+local random = require "utilities.random"
 
 function init(self)
 	-- Particles
@@ -20,7 +21,8 @@ function init(self)
 	-- Boom
 	local gain = 100000 / (d + 100000)
 	local pan = v.x / (math.abs(v.x) + math.abs(v.y) + 1)
-	sound.play("#sound", { gain = gain, pan = pan })
+	local sfx = random.choose("#sound1", "#sound2", "#sound3", "#sound4")
+	sound.play(sfx, { gain = gain, pan = pan })
 	-- Don't resend damage messages
 	self.sent = {}
 end

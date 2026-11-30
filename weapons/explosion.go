@@ -33,9 +33,9 @@ embedded_components {
   ""
 }
 embedded_components {
-  id: "sound"
+  id: "sound4"
   type: "sound"
-  data: "sound: \"/assets/sfx/explosion1.wav\"\n"
+  data: "sound: \"/assets/sfx/explosion4.wav\"\n"
   ""
 }
 embedded_components {
@@ -55,4 +55,22 @@ embedded_components {
     x: 2.0
     y: 2.0
   }
+}
+embedded_components {
+  id: "sound1"
+  type: "sound"
+  data: "sound: \"/assets/sfx/explosion1.wav\"\n"
+  ""
+}
+embedded_components {
+  id: "sound2"
+  type: "sound"
+  data: "sound: \"/assets/sfx/explosion2.wav\"\n"
+  ""
+}
+embedded_components {
+  id: "sound3"
+  type: "sound"
+  data: "sound: \"/assets/sfx/explosion3.wav\"\n"
+  ""
 }

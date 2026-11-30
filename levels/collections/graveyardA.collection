@@ -10,24 +10,24 @@ instances {
   id: "exit1"
   prototype: "/levels/pieces/gate.go"
   position {
-    x: 1696.0
-    y: 1553.0
+    x: 672.0
+    y: 1663.0
   }
 }
 instances {
   id: "enter1"
   prototype: "/levels/pieces/enter.go"
   position {
-    x: 1615.0
-    y: 1553.0
+    x: 672.0
+    y: 1569.0
   }
 }
 instances {
   id: "dynamite"
   prototype: "/levels/pieces/enemy.go"
   position {
-    x: 1398.0
-    y: 75.0
+    x: 268.0
+    y: 554.0
   }
   component_properties {
     id: "script"
@@ -42,8 +42,8 @@ instances {
   id: "enter2"
   prototype: "/levels/pieces/enter.go"
   position {
-    x: 48.0
-    y: 16.0
+    x: 64.0
+    y: 32.0
   }
   component_properties {
     id: "script"
@@ -58,8 +58,8 @@ instances {
   id: "exit2"
   prototype: "/levels/pieces/gate.go"
   position {
-    x: 48.0
-    y: -65.0
+    x: 64.0
+    y: -64.0
   }
   component_properties {
     id: "gate"
@@ -74,88 +74,72 @@ instances {
   id: "node"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 57.0
-    y: 58.0
+    x: 66.0
+    y: 167.0
   }
 }
 instances {
   id: "node1"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 1571.0
-    y: 56.0
+    x: 66.0
+    y: 442.0
   }
 }
 instances {
   id: "node2"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 1473.0
-    y: 1537.0
+    x: 572.0
+    y: 456.0
   }
 }
 instances {
   id: "node3"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 76.0
-    y: 1532.0
+    x: 574.0
+    y: 1056.0
   }
 }
 instances {
   id: "node4"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 86.0
-    y: 725.0
+    x: 163.0
+    y: 1060.0
   }
 }
 instances {
   id: "node5"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 1529.0
-    y: 821.0
+    x: 165.0
+    y: 1439.0
   }
 }
 instances {
   id: "node6"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 833.0
-    y: 848.0
+    x: 661.0
+    y: 1444.0
   }
 }
 instances {
   id: "node7"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 651.0
-    y: 602.0
-  }
-}
-instances {
-  id: "boulder"
-  prototype: "/levels/pieces/rocks/rockA.go"
-  position {
-    x: 652.0
-    y: 110.0
-  }
-}
-instances {
-  id: "boulder1"
-  prototype: "/levels/pieces/rocks/rockA.go"
-  position {
-    x: 739.0
-    y: 400.0
+    x: 679.0
+    y: 63.0
   }
 }
 instances {
   id: "pot"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 809.0
-    y: 684.0
+    x: 81.0
+    y: 927.0
   }
 }
 instances {
@@ -170,8 +154,8 @@ instances {
   id: "pot2"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 842.0
-    y: 250.0
+    x: 693.0
+    y: 103.0
   }
 }
 instances {
@@ -183,307 +167,35 @@ instances {
   }
 }
 instances {
-  id: "tomba1"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 652.0
-    y: 409.0
-  }
-}
-instances {
-  id: "tomba2"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 268.0
-    y: 706.0
-  }
-}
-instances {
-  id: "tomba3"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 490.0
-    y: 106.0
-  }
-}
-instances {
-  id: "tombb4"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 299.0
-    y: 541.0
-  }
-}
-instances {
-  id: "tomba"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 124.0
-    y: 540.0
-  }
-}
-instances {
-  id: "tombb"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 532.0
-    y: 397.0
-  }
-}
-instances {
-  id: "tombb3"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 154.0
-    y: 135.0
-  }
-}
-instances {
-  id: "tombb1"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 322.0
-    y: 265.0
-  }
-}
-instances {
-  id: "tombb2"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 140.0
-    y: 341.0
-  }
-}
-instances {
-  id: "tombb5"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 1031.0
-    y: 903.0
-  }
-}
-instances {
-  id: "tombb6"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 1199.0
-    y: 1033.0
-  }
-}
-instances {
-  id: "tombb7"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 1208.0
-    y: 1231.0
-  }
-}
-instances {
-  id: "tomba4"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 1367.0
-    y: 874.0
-  }
-}
-instances {
-  id: "tombb8"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 1409.0
-    y: 1165.0
-  }
-}
-instances {
-  id: "tomba5"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 1529.0
-    y: 1177.0
-  }
-}
-instances {
-  id: "tomba6"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 1145.0
-    y: 1474.0
-  }
-}
-instances {
-  id: "tomba7"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 943.0
-    y: 1306.0
-  }
-}
-instances {
-  id: "tombb9"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 1070.0
-    y: 1122.0
-  }
-}
-instances {
-  id: "tomba8"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 282.0
-    y: 1435.0
-  }
-}
-instances {
-  id: "tomba9"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 138.0
-    y: 1269.0
-  }
-}
-instances {
-  id: "tombb10"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 345.0
-    y: 1192.0
-  }
-}
-instances {
-  id: "tombb11"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 546.0
-    y: 1126.0
-  }
-}
-instances {
-  id: "tombb12"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 154.0
-    y: 1070.0
-  }
-}
-instances {
-  id: "tomba10"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 1188.0
-    y: 739.0
-  }
-}
-instances {
-  id: "tomba11"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 1044.0
-    y: 573.0
-  }
-}
-instances {
-  id: "tombb13"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 1251.0
-    y: 496.0
-  }
-}
-instances {
-  id: "tombb14"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 1452.0
-    y: 430.0
-  }
-}
-instances {
-  id: "tombb15"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 1060.0
-    y: 374.0
-  }
-}
-instances {
   id: "pot4"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 869.0
-    y: 474.0
+    x: 118.0
+    y: 625.0
   }
 }
 instances {
   id: "pot5"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 1523.0
-    y: 683.0
-  }
-}
-instances {
-  id: "tomba12"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 450.0
-    y: 962.0
-  }
-}
-instances {
-  id: "tombb16"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 657.0
-    y: 885.0
-  }
-}
-instances {
-  id: "tombb17"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 466.0
-    y: 763.0
-  }
-}
-instances {
-  id: "tomba13"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 811.0
-    y: 1153.0
-  }
-}
-instances {
-  id: "tombb18"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 819.0
-    y: 1401.0
-  }
-}
-instances {
-  id: "tombb19"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 628.0
-    y: 1279.0
+    x: 690.0
+    y: 1318.0
   }
 }
 instances {
   id: "barrel"
   prototype: "/levels/pieces/destructibles/barrel.go"
   position {
-    x: 1591.0
-    y: 1362.0
+    x: 543.0
+    y: 1552.0
   }
 }
 instances {
   id: "barrel1"
   prototype: "/levels/pieces/destructibles/barrel.go"
   position {
-    x: 1423.0
-    y: 670.0
+    x: 464.0
+    y: 546.0
   }
 }
 instances {
@@ -495,99 +207,27 @@ instances {
   }
 }
 instances {
-  id: "tombb20"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 1390.0
-    y: 226.0
-  }
-}
-instances {
-  id: "tombb21"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 1161.0
-    y: 128.0
-  }
-}
-instances {
   id: "pot6"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 1595.0
-    y: 187.0
+    x: 617.0
+    y: 1358.0
   }
 }
 instances {
   id: "barrel3"
   prototype: "/levels/pieces/destructibles/barrel.go"
   position {
-    x: 923.0
-    y: 41.0
-  }
-}
-instances {
-  id: "tombb22"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 627.0
-    y: 238.0
-  }
-}
-instances {
-  id: "boulder2"
-  prototype: "/levels/pieces/rocks/rockA.go"
-  position {
-    x: 594.0
-    y: 767.0
-  }
-}
-instances {
-  id: "boulder3"
-  prototype: "/levels/pieces/rocks/rockA.go"
-  position {
-    x: 839.0
-    y: 884.0
-  }
-}
-instances {
-  id: "boulder4"
-  prototype: "/levels/pieces/rocks/rockA.go"
-  position {
-    x: 1525.0
-    y: 964.0
-  }
-}
-instances {
-  id: "boulder5"
-  prototype: "/levels/pieces/rocks/rockA.go"
-  position {
-    x: 1366.0
-    y: 1487.0
-  }
-}
-instances {
-  id: "boulder6"
-  prototype: "/levels/pieces/rocks/rockA.go"
-  position {
-    x: 684.0
-    y: 1548.0
-  }
-}
-instances {
-  id: "tombb23"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 517.0
-    y: 1467.0
+    x: 645.0
+    y: 39.0
   }
 }
 instances {
   id: "mook"
   prototype: "/levels/pieces/enemy.go"
   position {
-    x: 648.0
-    y: 626.0
+    x: 692.0
+    y: 1039.0
   }
   component_properties {
     id: "script"
@@ -596,6 +236,294 @@ instances {
       value: "mook"
       type: PROPERTY_TYPE_TEXT
     }
+  }
+}
+instances {
+  id: "tombA"
+  prototype: "/levels/pieces/tombstones/tombA.go"
+  position {
+    x: 77.0
+    y: 561.0
+  }
+}
+instances {
+  id: "tombB"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 154.0
+    y: 559.0
+  }
+}
+instances {
+  id: "rockA"
+  prototype: "/levels/pieces/rocks/rockA.go"
+  position {
+    x: 517.0
+    y: 512.0
+  }
+}
+instances {
+  id: "rockB"
+  prototype: "/levels/pieces/rocks/rockB.go"
+  position {
+    x: 106.0
+    y: 988.0
+  }
+}
+instances {
+  id: "rockC"
+  prototype: "/levels/pieces/rocks/rockC.go"
+  position {
+    x: 712.0
+    y: 31.0
+  }
+}
+instances {
+  id: "rockD"
+  prototype: "/levels/pieces/rocks/rockD.go"
+  position {
+    x: 705.0
+    y: 944.0
+  }
+}
+instances {
+  id: "tombA1"
+  prototype: "/levels/pieces/tombstones/tombA.go"
+  position {
+    x: 478.0
+    y: 351.0
+  }
+}
+instances {
+  id: "tombB1"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 555.0
+    y: 349.0
+  }
+}
+instances {
+  id: "tombA2"
+  prototype: "/levels/pieces/tombstones/tombA.go"
+  position {
+    x: 245.0
+    y: 1138.0
+  }
+}
+instances {
+  id: "tombB2"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 322.0
+    y: 1136.0
+  }
+}
+instances {
+  id: "tombA3"
+  prototype: "/levels/pieces/tombstones/tombA.go"
+  position {
+    x: 320.0
+    y: 1342.0
+  }
+}
+instances {
+  id: "tombB3"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 239.0
+    y: 1350.0
+  }
+}
+instances {
+  id: "tombB4"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 526.0
+    y: 1350.0
+  }
+}
+instances {
+  id: "tombB5"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 58.0
+    y: 1245.0
+  }
+}
+instances {
+  id: "tombB6"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 481.0
+    y: 964.0
+  }
+}
+instances {
+  id: "tombB7"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 378.0
+    y: 545.0
+  }
+}
+instances {
+  id: "tombB8"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 186.0
+    y: 962.0
+  }
+}
+instances {
+  id: "tombB9"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 341.0
+    y: 349.0
+  }
+}
+instances {
+  id: "tombB10"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 142.0
+    y: 346.0
+  }
+}
+instances {
+  id: "tombB11"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 228.0
+    y: 116.0
+  }
+}
+instances {
+  id: "tombA4"
+  prototype: "/levels/pieces/tombstones/tombA.go"
+  position {
+    x: 398.0
+    y: 114.0
+  }
+}
+instances {
+  id: "tombA5"
+  prototype: "/levels/pieces/tombstones/tombA.go"
+  position {
+    x: 240.0
+    y: 344.0
+  }
+}
+instances {
+  id: "tombA6"
+  prototype: "/levels/pieces/tombstones/tombA.go"
+  position {
+    x: 143.0
+    y: 720.0
+  }
+}
+instances {
+  id: "tombB12"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 229.0
+    y: 724.0
+  }
+}
+instances {
+  id: "tombB13"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 305.0
+    y: 714.0
+  }
+}
+instances {
+  id: "rockA1"
+  prototype: "/levels/pieces/rocks/rockA.go"
+  position {
+    x: 383.0
+    y: 1385.0
+  }
+}
+instances {
+  id: "rockB1"
+  prototype: "/levels/pieces/rocks/rockB.go"
+  position {
+    x: 720.0
+    y: 1393.0
+  }
+}
+instances {
+  id: "rockC1"
+  prototype: "/levels/pieces/rocks/rockC.go"
+  position {
+    x: 25.0
+    y: 528.0
+  }
+}
+instances {
+  id: "rockD1"
+  prototype: "/levels/pieces/rocks/rockD.go"
+  position {
+    x: 512.0
+    y: 913.0
+  }
+}
+instances {
+  id: "tombB14"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 668.0
+    y: 547.0
+  }
+}
+instances {
+  id: "tombB15"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 694.0
+    y: 774.0
+  }
+}
+instances {
+  id: "tombB16"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 521.0
+    y: 1139.0
+  }
+}
+instances {
+  id: "tombB17"
+  prototype: "/levels/pieces/tombstones/tombB.go"
+  position {
+    x: 698.0
+    y: 1134.0
+  }
+}
+instances {
+  id: "barrel4"
+  prototype: "/levels/pieces/destructibles/barrel.go"
+  position {
+    x: 39.0
+    y: 1552.0
+  }
+}
+instances {
+  id: "pot7"
+  prototype: "/levels/pieces/destructibles/pot.go"
+  position {
+    x: 29.0
+    y: 1486.0
+  }
+}
+instances {
+  id: "pot8"
+  prototype: "/levels/pieces/destructibles/pot.go"
+  position {
+    x: 95.0
+    y: 1540.0
   }
 }
 scale_along_z: 0
@@ -649,20 +577,21 @@ embedded_instances {
 embedded_instances {
   id: "objects"
   children: "barrels"
-  children: "boulders"
   children: "pots"
+  children: "rocks"
   children: "tombstones"
   data: ""
 }
 embedded_instances {
-  id: "boulders"
-  children: "boulder"
-  children: "boulder1"
-  children: "boulder2"
-  children: "boulder3"
-  children: "boulder4"
-  children: "boulder5"
-  children: "boulder6"
+  id: "rocks"
+  children: "rockA"
+  children: "rockA1"
+  children: "rockB"
+  children: "rockB1"
+  children: "rockC"
+  children: "rockC1"
+  children: "rockD"
+  children: "rockD1"
   data: ""
 }
 embedded_instances {
@@ -674,48 +603,37 @@ embedded_instances {
   children: "pot4"
   children: "pot5"
   children: "pot6"
+  children: "pot7"
+  children: "pot8"
   data: ""
 }
 embedded_instances {
   id: "tombstones"
-  children: "tomba"
-  children: "tomba1"
-  children: "tomba10"
-  children: "tomba11"
-  children: "tomba12"
-  children: "tomba13"
-  children: "tomba2"
-  children: "tomba3"
-  children: "tomba4"
-  children: "tomba5"
-  children: "tomba6"
-  children: "tomba7"
-  children: "tomba8"
-  children: "tomba9"
-  children: "tombb"
-  children: "tombb1"
-  children: "tombb10"
-  children: "tombb11"
-  children: "tombb12"
-  children: "tombb13"
-  children: "tombb14"
-  children: "tombb15"
-  children: "tombb16"
-  children: "tombb17"
-  children: "tombb18"
-  children: "tombb19"
-  children: "tombb2"
-  children: "tombb20"
-  children: "tombb21"
-  children: "tombb22"
-  children: "tombb23"
-  children: "tombb3"
-  children: "tombb4"
-  children: "tombb5"
-  children: "tombb6"
-  children: "tombb7"
-  children: "tombb8"
-  children: "tombb9"
+  children: "tombA"
+  children: "tombA1"
+  children: "tombA2"
+  children: "tombA3"
+  children: "tombA4"
+  children: "tombA5"
+  children: "tombA6"
+  children: "tombB"
+  children: "tombB1"
+  children: "tombB10"
+  children: "tombB11"
+  children: "tombB12"
+  children: "tombB13"
+  children: "tombB14"
+  children: "tombB15"
+  children: "tombB16"
+  children: "tombB17"
+  children: "tombB2"
+  children: "tombB3"
+  children: "tombB4"
+  children: "tombB5"
+  children: "tombB6"
+  children: "tombB7"
+  children: "tombB8"
+  children: "tombB9"
   data: ""
 }
 embedded_instances {
@@ -724,5 +642,6 @@ embedded_instances {
   children: "barrel1"
   children: "barrel2"
   children: "barrel3"
+  children: "barrel4"
   data: ""
 }

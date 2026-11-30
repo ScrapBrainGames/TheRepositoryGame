@@ -16,6 +16,7 @@ M.sixgun = {
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
+    ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[What a waste...]],
     empty = [[Sorry shorty, I'm not one for going halvsies.]],
@@ -32,6 +33,7 @@ M.default = {
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
+    ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[I'm gettin' awful tired of you lot.]],
     empty = [[What a waste of a bullet.]],
@@ -48,6 +50,7 @@ M.shotgun = {
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
+    ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[Tough luck, gettin' between me and my gold!]],
     empty = [[I just shot an unarmed man! Wooo-eee!]],
@@ -64,6 +67,7 @@ M.singlegun = {
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
+    ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[What a waste.]],
     empty = [[Singlegun killed Empty]],
@@ -78,6 +82,7 @@ M.dynamite = {
     -- Interludes
     tutorialA = [[Howdy y'all!]],
     tomb = [[...]],
+    ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[Sorry buddy, but there's gold on the line!]],
     empty = [[lolol git gud]],
@@ -93,6 +98,7 @@ M.mook = {
     tutorialA = [[Nothin' this way, boss!]],
     pots = [[I forget, was the gold in a pot?]],
     barrels = [[Actually I think the gold was in a barrel. I think?]],
+    ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[Finally killed that deserter, boss!]],
     empty = [[Gottem boss! Oh man, he wasn't even armed. I feel a bit bad about that.]],

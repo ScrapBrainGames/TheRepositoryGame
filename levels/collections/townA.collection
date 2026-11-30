@@ -11,8 +11,8 @@ instances {
   id: "exit1"
   prototype: "/levels/pieces/gate.go"
   position {
-    x: -32.0
-    y: 364.0
+    x: -30.0
+    y: 288.0
   }
   component_properties {
     id: "gate"
@@ -27,16 +27,16 @@ instances {
   id: "enter1"
   prototype: "/levels/pieces/enter.go"
   position {
-    x: 68.0
-    y: 368.0
+    x: 64.0
+    y: 288.0
   }
 }
 instances {
   id: "enter2"
   prototype: "/levels/pieces/enter.go"
   position {
-    x: 1538.0
-    y: 371.0
+    x: 1536.0
+    y: 288.0
   }
   component_properties {
     id: "script"
@@ -51,8 +51,8 @@ instances {
   id: "exit2"
   prototype: "/levels/pieces/gate.go"
   position {
-    x: 1637.0
-    y: 369.0
+    x: 1634.0
+    y: 289.0
   }
   component_properties {
     id: "gate"
@@ -67,16 +67,16 @@ instances {
   id: "saloon"
   prototype: "/levels/pieces/saloon.go"
   position {
-    x: 1700.0
-    y: 183.0
+    x: 1406.0
+    y: 160.0
   }
 }
 instances {
   id: "shotgun"
   prototype: "/levels/pieces/enemy.go"
   position {
-    x: 745.0
-    y: 193.0
+    x: 1214.0
+    y: 155.0
   }
   component_properties {
     id: "script"
@@ -96,8 +96,8 @@ instances {
   id: "enemy1"
   prototype: "/levels/pieces/enemy.go"
   position {
-    x: 363.0
-    y: 580.0
+    x: 328.0
+    y: 424.0
   }
   component_properties {
     id: "script"
@@ -112,8 +112,8 @@ instances {
   id: "enemy2"
   prototype: "/levels/pieces/enemy.go"
   position {
-    x: 868.0
-    y: 698.0
+    x: 665.0
+    y: 51.0
   }
   component_properties {
     id: "script"
@@ -264,8 +264,8 @@ instances {
   id: "enemy3"
   prototype: "/levels/pieces/enemy.go"
   position {
-    x: 1096.0
-    y: 65.0
+    x: 979.0
+    y: 387.0
   }
   component_properties {
     id: "script"
@@ -276,10 +276,148 @@ instances {
     }
   }
 }
+instances {
+  id: "building"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 1192.0
+    y: 324.0
+  }
+}
+instances {
+  id: "building1"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 990.0
+    y: 512.0
+  }
+}
+instances {
+  id: "building2"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 304.0
+    y: 161.0
+  }
+}
+instances {
+  id: "building3"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 191.0
+    y: 415.0
+  }
+}
+instances {
+  id: "building4"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 544.0
+    y: 67.0
+  }
+}
+instances {
+  id: "building5"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 734.0
+    y: 385.0
+  }
+}
+instances {
+  id: "building6"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 968.0
+    y: 255.0
+  }
+}
+instances {
+  id: "building7"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 460.0
+    y: 510.0
+  }
+}
+instances {
+  id: "cactusA"
+  prototype: "/levels/pieces/cacti/cactusA.go"
+  position {
+    x: 135.0
+    y: 26.0
+  }
+}
+instances {
+  id: "cactusB"
+  prototype: "/levels/pieces/cacti/cactusB.go"
+  position {
+    x: 1227.0
+    y: 20.0
+  }
+}
+instances {
+  id: "cactusC"
+  prototype: "/levels/pieces/cacti/cactusC.go"
+  position {
+    x: 1477.0
+    y: 542.0
+  }
+}
+instances {
+  id: "rockA"
+  prototype: "/levels/pieces/rocks/rockA.go"
+  position {
+    x: 503.0
+    y: 302.0
+  }
+}
+instances {
+  id: "rockB"
+  prototype: "/levels/pieces/rocks/rockB.go"
+  position {
+    x: 893.0
+    y: 173.0
+  }
+}
+instances {
+  id: "rockC"
+  prototype: "/levels/pieces/rocks/rockC.go"
+  position {
+    x: 279.0
+    y: 349.0
+  }
+}
+instances {
+  id: "rockD"
+  prototype: "/levels/pieces/rocks/rockD.go"
+  position {
+    x: 1233.0
+    y: 408.0
+  }
+}
+instances {
+  id: "cactusA1"
+  prototype: "/levels/pieces/cacti/cactusA.go"
+  position {
+    x: 778.0
+    y: 547.0
+  }
+}
+instances {
+  id: "cactusB1"
+  prototype: "/levels/pieces/cacti/cactusB.go"
+  position {
+    x: 368.0
+    y: 555.0
+  }
+}
 scale_along_z: 0
 embedded_instances {
   id: "level"
   children: "buildings"
+  children: "cacti"
+  children: "rocks"
   data: "components {\n"
   "  id: \"tilemap\"\n"
   "  component: \"/levels/tilemaps/townA.tilemap\"\n"
@@ -301,8 +439,6 @@ embedded_instances {
   "restitution: 0.0\\n"
   "group: \\\"default\\\"\\n"
   "mask: \\\"player\\\"\\n"
-  "mask: \\\"bullets\\\"\\n"
-  "mask: \\\"pellets\\\"\\n"
   "\"\n"
   "}\n"
   ""
@@ -325,6 +461,14 @@ embedded_instances {
 }
 embedded_instances {
   id: "buildings"
+  children: "building"
+  children: "building1"
+  children: "building2"
+  children: "building3"
+  children: "building4"
+  children: "building5"
+  children: "building6"
+  children: "building7"
   children: "saloon"
   data: ""
 }
@@ -347,5 +491,22 @@ embedded_instances {
   children: "node7"
   children: "node8"
   children: "node9"
+  data: ""
+}
+embedded_instances {
+  id: "cacti"
+  children: "cactusA"
+  children: "cactusA1"
+  children: "cactusB"
+  children: "cactusB1"
+  children: "cactusC"
+  data: ""
+}
+embedded_instances {
+  id: "rocks"
+  children: "rockA"
+  children: "rockB"
+  children: "rockC"
+  children: "rockD"
   data: ""
 }

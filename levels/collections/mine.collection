@@ -104,14 +104,6 @@ instances {
   }
 }
 instances {
-  id: "building"
-  prototype: "/levels/pieces/building.go"
-  position {
-    x: 161.0
-    y: 479.0
-  }
-}
-instances {
   id: "building1"
   prototype: "/levels/pieces/building.go"
   position {
@@ -259,16 +251,16 @@ instances {
   id: "rockC1"
   prototype: "/levels/pieces/rocks/rockC.go"
   position {
-    x: 208.0
-    y: 238.0
+    x: 187.0
+    y: 445.0
   }
 }
 instances {
   id: "cactusC1"
   prototype: "/levels/pieces/cacti/cactusC.go"
   position {
-    x: 174.0
-    y: 275.0
+    x: 249.0
+    y: 489.0
   }
 }
 instances {
@@ -294,7 +286,6 @@ embedded_instances {
   children: "barrel1"
   children: "barrel2"
   children: "barrier"
-  children: "building"
   children: "building1"
   children: "building2"
   children: "cactusA"

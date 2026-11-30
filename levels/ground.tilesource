@@ -5,7 +5,7 @@ collision: "/assets/placeholders/tilemap_collision.png"
 convex_hulls {
   index: 0
   count: 0
-  collision_group: ""
+  collision_group: "level"
 }
 convex_hulls {
   index: 0
@@ -15,12 +15,12 @@ convex_hulls {
 convex_hulls {
   index: 4
   count: 0
-  collision_group: ""
+  collision_group: "level"
 }
 convex_hulls {
   index: 4
   count: 0
-  collision_group: ""
+  collision_group: "level"
 }
 collision_groups: "level"
 animations {

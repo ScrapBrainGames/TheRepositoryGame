@@ -23,22 +23,6 @@ instances {
   }
 }
 instances {
-  id: "player_start"
-  prototype: "/levels/pieces/enter.go"
-  position {
-    x: 377.0
-    y: 137.0
-  }
-  component_properties {
-    id: "script"
-    properties {
-      id: "index"
-      value: "2.0"
-      type: PROPERTY_TYPE_NUMBER
-    }
-  }
-}
-instances {
   id: "enter2"
   prototype: "/levels/pieces/enter.go"
   position {
@@ -260,7 +244,6 @@ embedded_instances {
   children: "exit1"
   children: "exit2"
   children: "monologue"
-  children: "player_start"
   data: ""
 }
 embedded_instances {

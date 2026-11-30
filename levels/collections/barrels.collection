@@ -48,7 +48,7 @@ instances {
 }
 instances {
   id: "barrel"
-  prototype: "/levels/pieces/barrel.go"
+  prototype: "/levels/pieces/destructibles/barrel.go"
   position {
     x: 165.0
     y: 99.0
@@ -56,7 +56,7 @@ instances {
 }
 instances {
   id: "barrel1"
-  prototype: "/levels/pieces/barrel.go"
+  prototype: "/levels/pieces/destructibles/barrel.go"
   position {
     x: 579.0
     y: 437.0
@@ -64,7 +64,7 @@ instances {
 }
 instances {
   id: "barrel2"
-  prototype: "/levels/pieces/barrel.go"
+  prototype: "/levels/pieces/destructibles/barrel.go"
   position {
     x: 564.0
     y: 134.0
@@ -72,7 +72,7 @@ instances {
 }
 instances {
   id: "pot"
-  prototype: "/levels/pieces/pot.go"
+  prototype: "/levels/pieces/destructibles/pot.go"
   position {
     x: 39.0
     y: 492.0
@@ -80,7 +80,7 @@ instances {
 }
 instances {
   id: "pot1"
-  prototype: "/levels/pieces/pot.go"
+  prototype: "/levels/pieces/destructibles/pot.go"
   position {
     x: 685.0
     y: 231.0

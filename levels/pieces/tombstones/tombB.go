@@ -1,29 +1,39 @@
 components {
-  id: "barrier"
-  component: "/levels/pieces/barrier.script"
+  id: "script"
+  component: "/levels/pieces/destructibles/destructible.script"
+  properties {
+    id: "threshold"
+    value: "10.0"
+    type: PROPERTY_TYPE_NUMBER
+  }
 }
 embedded_components {
   id: "sprite"
   type: "sprite"
-  data: "default_animation: \"circle_32\"\n"
+  data: "default_animation: \"idle\"\n"
   "material: \"/builtins/materials/sprite.material\"\n"
   "textures {\n"
   "  sampler: \"texture_sampler\"\n"
-  "  texture: \"/assets/placeholders/placeholders.atlas\"\n"
+  "  texture: \"/assets/objects/tomb2.tilesource\"\n"
   "}\n"
   ""
+  position {
+    x: 6.0
+    y: 32.0
+  }
 }
 embedded_components {
   id: "collisionobject"
   type: "collisionobject"
   data: "type: COLLISION_OBJECT_TYPE_STATIC\n"
   "mass: 0.0\n"
-  "friction: 0.1\n"
+  "friction: 0.0\n"
   "restitution: 0.0\n"
   "group: \"level\"\n"
   "mask: \"bullets\"\n"
   "mask: \"player\"\n"
   "mask: \"pellets\"\n"
+  "mask: \"trigger\"\n"
   "embedded_collision_shape {\n"
   "  shapes {\n"
   "    shape_type: TYPE_SPHERE\n"
@@ -35,7 +45,14 @@ embedded_components {
   "    count: 1\n"
   "    id: \"outline\"\n"
   "  }\n"
-  "  data: 16.0\n"
+  "  data: 28.0\n"
   "}\n"
+  "locked_rotation: true\n"
+  ""
+}
+embedded_components {
+  id: "popper"
+  type: "factory"
+  data: "prototype: \"/effects/pop.go\"\n"
   ""
 }

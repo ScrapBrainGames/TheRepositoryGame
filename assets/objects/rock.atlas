@@ -1,0 +1,13 @@
+images {
+  image: "/assets/objects/rock1.png"
+}
+images {
+  image: "/assets/objects/rock2.png"
+}
+images {
+  image: "/assets/objects/rock3.png"
+}
+images {
+  image: "/assets/objects/rock4.png"
+}
+extrude_borders: 2

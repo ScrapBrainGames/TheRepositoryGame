@@ -13,9 +13,9 @@ M.empty = {
 M.sixgun = {
     -- Interludes
     tutorialA = [[Six shots, should be enough for this job.]],
+    guitar = [[...]],
+    oasis = [[There's nothing here yet...]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
-    barrels = [[There's nothing here yet...]],
-    tomb = [[...]],
     ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[What a waste...]],
@@ -30,9 +30,9 @@ M.sixgun = {
 M.default = {
     -- Interludes
     tutorialA = [[Hmph.]],
+    guitar = [[guitar?]],
+    oasis = [[oasis?]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
-    barrels = [[There's nothing here yet...]],
-    tomb = [[...]],
     ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[I'm gettin' awful tired of you lot.]],
@@ -47,9 +47,9 @@ M.default = {
 M.shotgun = {
     -- Interludes
     tutorialA = [[Wooo-eee, I'mma itchin' for that gold!]],
+    guitar = [[guitar?]],
+    oasis = [[oasis?]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
-    barrels = [[There's nothing here yet...]],
-    tomb = [[...]],
     ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[Tough luck, gettin' between me and my gold!]],
@@ -64,9 +64,9 @@ M.shotgun = {
 M.singlegun = {
     -- Interludes
     tutorialA = [[...]],
+    guitar = [[guitar?]],
+    oasis = [[oasis?]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
-    barrels = [[There's nothing here yet...]],
-    tomb = [[...]],
     ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[What a waste.]],
@@ -81,7 +81,9 @@ M.singlegun = {
 M.dynamite = {
     -- Interludes
     tutorialA = [[Howdy y'all!]],
-    tomb = [[...]],
+    guitar = [[guitar?]],
+    oasis = [[oasis?]],
+    pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[Sorry buddy, but there's gold on the line!]],
@@ -96,8 +98,10 @@ M.dynamite = {
 M.mook = {
     -- Interludes
     tutorialA = [[Nothin' this way, boss!]],
+    guitar = [[guitar?]],
+    oasis = [[oasis?]],
     pots = [[I forget, was the gold in a pot?]],
-    barrels = [[Actually I think the gold was in a barrel. I think?]],
+    --barrels = [[Actually I think the gold was in a barrel. I think?]],
     ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[Finally killed that deserter, boss!]],

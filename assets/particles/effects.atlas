@@ -1,0 +1,7 @@
+images {
+  image: "/assets/particles/bam!.png"
+}
+images {
+  image: "/assets/particles/smoke.png"
+}
+extrude_borders: 2

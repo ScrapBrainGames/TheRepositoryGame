@@ -32,3 +32,24 @@ embedded_components {
   "}\n"
   ""
 }
+embedded_components {
+  id: "sound"
+  type: "sound"
+  data: "sound: \"/assets/sfx/explosion1.wav\"\n"
+  ""
+}
+embedded_components {
+  id: "sprite"
+  type: "sprite"
+  data: "default_animation: \"bam!\"\n"
+  "material: \"/builtins/materials/sprite.material\"\n"
+  "textures {\n"
+  "  sampler: \"texture_sampler\"\n"
+  "  texture: \"/assets/particles/effects.atlas\"\n"
+  "}\n"
+  ""
+  scale {
+    x: 2.0
+    y: 2.0
+  }
+}

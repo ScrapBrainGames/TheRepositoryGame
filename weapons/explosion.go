@@ -28,7 +28,49 @@ embedded_components {
   "    count: 1\n"
   "    id: \"outline\"\n"
   "  }\n"
-  "  data: 100.0\n"
+  "  data: 120.0\n"
   "}\n"
+  ""
+}
+embedded_components {
+  id: "sound4"
+  type: "sound"
+  data: "sound: \"/assets/sfx/explosion4.wav\"\n"
+  ""
+}
+embedded_components {
+  id: "sprite"
+  type: "sprite"
+  data: "default_animation: \"bam!\"\n"
+  "material: \"/builtins/materials/sprite.material\"\n"
+  "textures {\n"
+  "  sampler: \"texture_sampler\"\n"
+  "  texture: \"/assets/particles/effects.atlas\"\n"
+  "}\n"
+  ""
+  position {
+    z: 10.0
+  }
+  scale {
+    x: 2.0
+    y: 2.0
+  }
+}
+embedded_components {
+  id: "sound1"
+  type: "sound"
+  data: "sound: \"/assets/sfx/explosion1.wav\"\n"
+  ""
+}
+embedded_components {
+  id: "sound2"
+  type: "sound"
+  data: "sound: \"/assets/sfx/explosion2.wav\"\n"
+  ""
+}
+embedded_components {
+  id: "sound3"
+  type: "sound"
+  data: "sound: \"/assets/sfx/explosion3.wav\"\n"
   ""
 }

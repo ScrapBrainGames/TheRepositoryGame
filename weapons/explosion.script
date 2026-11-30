@@ -1,18 +1,38 @@
 local camera = require "main.camera"
 local state = require "main.state"
+local random = require "utilities.random"
 
 function init(self)
+	-- Particles
 	particlefx.play("#particles")
+	-- Random rotation
+	local q = vmath.quat_rotation_z(math.rad(math.random(-15, 15)))
+	go.set_rotation(q)
+	-- Timer
 	timer.delay(0.125, false, function()
 		go.delete()
 	end)
+	-- Distance to player
+	local v = go.get_position() - state.player.position
+	local d = vmath.length_sqr(v)
 	-- Shake the camera
-	local shake = 1000000 / (vmath.length_sqr(go.get_position() - state.player.position) + 100000)
+	local shake = 1000000 / (d + 100000)
 	camera.add_shake(shake, 1)
+	-- Boom
+	local gain = 100000 / (d + 100000)
+	local pan = v.x / (math.abs(v.x) + math.abs(v.y) + 1)
+	local sfx = random.choose("#sound1", "#sound2", "#sound3", "#sound4")
+	sound.play(sfx, { gain = gain, pan = pan })
+	-- Don't resend damage messages
+	self.sent = {}
 end
 
 function on_message(self, message_id, message, sender)
 	if message_id == hash("trigger_response") then
-		msg.post(message.other_id, "damage", { damage = 100 })
+		if (self.sent[message.other_id]) then return end
+		self.sent[message.other_id] = true
+		local d = vmath.length_sqr(go.get_position(message.other_id) - go.get_position())
+		local dmg = 100000 / d
+		msg.post(message.other_id, "damage", { damage = dmg })
 	end
 end

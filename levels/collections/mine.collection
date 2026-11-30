@@ -179,7 +179,7 @@ instances {
 }
 instances {
   id: "boulder"
-  prototype: "/levels/pieces/boulder.go"
+  prototype: "/levels/pieces/rocks/rockA.go"
   position {
     x: 166.0
     y: 353.0
@@ -187,7 +187,7 @@ instances {
 }
 instances {
   id: "boulder1"
-  prototype: "/levels/pieces/boulder.go"
+  prototype: "/levels/pieces/rocks/rockA.go"
   position {
     x: 442.0
     y: 757.0
@@ -195,7 +195,7 @@ instances {
 }
 instances {
   id: "boulder2"
-  prototype: "/levels/pieces/boulder.go"
+  prototype: "/levels/pieces/rocks/rockA.go"
   position {
     x: 1469.0
     y: 785.0
@@ -203,7 +203,7 @@ instances {
 }
 instances {
   id: "boulder3"
-  prototype: "/levels/pieces/boulder.go"
+  prototype: "/levels/pieces/rocks/rockA.go"
   position {
     x: 1247.0
     y: 88.0
@@ -211,7 +211,7 @@ instances {
 }
 instances {
   id: "boulder4"
-  prototype: "/levels/pieces/boulder.go"
+  prototype: "/levels/pieces/rocks/rockA.go"
   position {
     x: 652.0
     y: 82.0
@@ -219,7 +219,7 @@ instances {
 }
 instances {
   id: "barrel"
-  prototype: "/levels/pieces/barrel.go"
+  prototype: "/levels/pieces/destructibles/barrel.go"
   position {
     x: 288.0
     y: 82.0
@@ -227,7 +227,7 @@ instances {
 }
 instances {
   id: "barrel1"
-  prototype: "/levels/pieces/barrel.go"
+  prototype: "/levels/pieces/destructibles/barrel.go"
   position {
     x: 1934.0
     y: 47.0
@@ -235,7 +235,7 @@ instances {
 }
 instances {
   id: "barrel2"
-  prototype: "/levels/pieces/barrel.go"
+  prototype: "/levels/pieces/destructibles/barrel.go"
   position {
     x: 744.0
     y: 813.0

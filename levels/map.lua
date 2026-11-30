@@ -7,10 +7,18 @@ local map = {
     },
     tutorialB = {
         [1] = "tutorialA",
+        [2] = "tutorialC",
+    },
+    tutorialC = {
+        [1] = "tutorialB",
+        [2] = "tutorialD",
+    },
+    tutorialD = {
+        [1] = "tutorialC",
         [2] = "title",
     },
     title = {
-        [1] = "tutorialB",
+        [1] = "tutorialD",
         [2] = "graveyardA",
     },
     graveyardA = {

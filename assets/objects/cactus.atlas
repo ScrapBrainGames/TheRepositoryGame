@@ -1,0 +1,10 @@
+images {
+  image: "/assets/objects/cactus1.png"
+}
+images {
+  image: "/assets/objects/cactus2.png"
+}
+images {
+  image: "/assets/objects/cactus3.png"
+}
+extrude_borders: 2

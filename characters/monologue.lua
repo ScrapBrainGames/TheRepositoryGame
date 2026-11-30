@@ -2,7 +2,9 @@ local M = {}
 
 M.empty = {
     -- Interludes
-    intro = [[I'm first! I'm first! Nobody else knows where the gold is!]],
+    tutorialA = [[I'm first! I'm first! Nobody else knows where the gold is!]],
+    tutorialB = [[I'm first! I'm first! Nobody else knows where the gold is!]],
+    tutorialC = [[I'm first! I'm first! Nobody else knows where the gold is!]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     -- Kills
@@ -10,10 +12,11 @@ M.empty = {
 
 M.sixgun = {
     -- Interludes
-    intro = [[Six shots, should be enough for this job.]],
+    tutorialA = [[Six shots, should be enough for this job.]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
+    ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[What a waste...]],
     empty = [[Sorry shorty, I'm not one for going halvsies.]],
@@ -26,10 +29,11 @@ M.sixgun = {
 
 M.default = {
     -- Interludes
-    intro = [[Hmph.]],
+    tutorialA = [[Hmph.]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
+    ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[I'm gettin' awful tired of you lot.]],
     empty = [[What a waste of a bullet.]],
@@ -42,10 +46,11 @@ M.default = {
 
 M.shotgun = {
     -- Interludes
-    intro = [[Wooo-eee, I'mma itchin' for that gold!]],
+    tutorialA = [[Wooo-eee, I'mma itchin' for that gold!]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
+    ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[Tough luck, gettin' between me and my gold!]],
     empty = [[I just shot an unarmed man! Wooo-eee!]],
@@ -58,10 +63,11 @@ M.shotgun = {
 
 M.singlegun = {
     -- Interludes
-    intro = [[]],
+    tutorialA = [[...]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
+    ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[What a waste.]],
     empty = [[Singlegun killed Empty]],
@@ -74,8 +80,9 @@ M.singlegun = {
 
 M.dynamite = {
     -- Interludes
-    intro = [[Howdy y'all!]],
+    tutorialA = [[Howdy y'all!]],
     tomb = [[...]],
+    ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[Sorry buddy, but there's gold on the line!]],
     empty = [[lolol git gud]],
@@ -88,9 +95,10 @@ M.dynamite = {
 
 M.mook = {
     -- Interludes
-    intro = [[Nothin' this way, boss!]],
+    tutorialA = [[Nothin' this way, boss!]],
     pots = [[I forget, was the gold in a pot?]],
     barrels = [[Actually I think the gold was in a barrel. I think?]],
+    ending = [[im in ur base killing ur doods]],
     -- Kills
     mook = [[Finally killed that deserter, boss!]],
     empty = [[Gottem boss! Oh man, he wasn't even armed. I feel a bit bad about that.]],

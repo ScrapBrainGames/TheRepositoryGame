@@ -32,7 +32,7 @@ instances {
 }
 instances {
   id: "pot"
-  prototype: "/levels/pieces/pot.go"
+  prototype: "/levels/pieces/destructibles/pot.go"
   position {
     x: 100.0
     y: 39.0
@@ -40,7 +40,7 @@ instances {
 }
 instances {
   id: "pot1"
-  prototype: "/levels/pieces/pot.go"
+  prototype: "/levels/pieces/destructibles/pot.go"
   position {
     x: 44.0
     y: 87.0

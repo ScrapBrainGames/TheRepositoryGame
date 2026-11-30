@@ -1,6 +1,6 @@
 components {
   id: "script"
-  component: "/levels/pieces/destructible.script"
+  component: "/levels/pieces/destructibles/destructible.script"
   properties {
     id: "threshold"
     value: "10.0"

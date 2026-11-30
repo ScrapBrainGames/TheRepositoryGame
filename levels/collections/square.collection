@@ -9,7 +9,7 @@ instances {
 }
 instances {
   id: "boulder"
-  prototype: "/levels/pieces/boulder.go"
+  prototype: "/levels/pieces/rocks/rockA.go"
   position {
     x: 399.0
     y: 335.0
@@ -80,7 +80,7 @@ instances {
 }
 instances {
   id: "boulder1"
-  prototype: "/levels/pieces/boulder.go"
+  prototype: "/levels/pieces/rocks/rockA.go"
   position {
     x: 326.0
     y: 179.0

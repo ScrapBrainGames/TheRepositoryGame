@@ -269,8 +269,8 @@ instances {
   id: "rockB"
   prototype: "/levels/pieces/rocks/rockB.go"
   position {
-    x: 469.0
-    y: 323.0
+    x: 474.0
+    y: 347.0
   }
 }
 scale_along_z: 0

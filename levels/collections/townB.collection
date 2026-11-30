@@ -125,136 +125,56 @@ instances {
   id: "node"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 105.0
-    y: 68.0
+    x: 56.0
+    y: 284.0
   }
 }
 instances {
   id: "node1"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 100.0
-    y: 703.0
+    x: 413.0
+    y: 285.0
   }
 }
 instances {
   id: "node2"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 349.0
-    y: 706.0
+    x: 423.0
+    y: 68.0
   }
 }
 instances {
   id: "node3"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 364.0
-    y: 579.0
+    x: 48.0
+    y: 527.0
   }
 }
 instances {
   id: "node4"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 475.0
-    y: 575.0
+    x: 781.0
+    y: 530.0
   }
 }
 instances {
   id: "node5"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 473.0
-    y: 294.0
+    x: 52.0
+    y: 49.0
   }
 }
 instances {
   id: "node6"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 743.0
-    y: 190.0
-  }
-}
-instances {
-  id: "node7"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 734.0
-    y: 449.0
-  }
-}
-instances {
-  id: "node8"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 738.0
-    y: 706.0
-  }
-}
-instances {
-  id: "node9"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 986.0
-    y: 702.0
-  }
-}
-instances {
-  id: "node10"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 1119.0
-    y: 569.0
-  }
-}
-instances {
-  id: "node11"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 1367.0
-    y: 706.0
-  }
-}
-instances {
-  id: "node12"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 1502.0
-    y: 695.0
-  }
-}
-instances {
-  id: "node13"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 1504.0
-    y: 189.0
-  }
-}
-instances {
-  id: "node14"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 1000.0
-    y: 319.0
-  }
-}
-instances {
-  id: "node15"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 900.0
-    y: 140.0
-  }
-}
-instances {
-  id: "node16"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 1372.0
-    y: 64.0
+    x: 664.0
+    y: 66.0
   }
 }
 instances {
@@ -415,21 +335,11 @@ embedded_instances {
   id: "nodes"
   children: "node"
   children: "node1"
-  children: "node10"
-  children: "node11"
-  children: "node12"
-  children: "node13"
-  children: "node14"
-  children: "node15"
-  children: "node16"
   children: "node2"
   children: "node3"
   children: "node4"
   children: "node5"
   children: "node6"
-  children: "node7"
-  children: "node8"
-  children: "node9"
   data: ""
 }
 embedded_instances {

@@ -35,8 +35,8 @@ instances {
   id: "enter2"
   prototype: "/levels/pieces/enter.go"
   position {
-    x: 1541.0
-    y: 370.0
+    x: 1535.0
+    y: 192.0
   }
   component_properties {
     id: "script"
@@ -51,8 +51,8 @@ instances {
   id: "exit2"
   prototype: "/levels/pieces/gate.go"
   position {
-    x: 1637.0
-    y: 366.0
+    x: 1634.0
+    y: 191.0
   }
   component_properties {
     id: "gate"

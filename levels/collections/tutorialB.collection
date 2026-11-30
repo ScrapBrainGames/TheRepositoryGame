@@ -65,7 +65,7 @@ instances {
     id: "monologue"
     properties {
       id: "context"
-      value: "intro"
+      value: "tutorialB"
       type: PROPERTY_TYPE_TEXT
     }
   }

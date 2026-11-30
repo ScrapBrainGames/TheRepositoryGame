@@ -2,7 +2,9 @@ local M = {}
 
 M.empty = {
     -- Interludes
-    intro = [[I'm first! I'm first! Nobody else knows where the gold is!]],
+    tutorialA = [[I'm first! I'm first! Nobody else knows where the gold is!]],
+    tutorialB = [[I'm first! I'm first! Nobody else knows where the gold is!]],
+    tutorialC = [[I'm first! I'm first! Nobody else knows where the gold is!]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     -- Kills
@@ -10,7 +12,7 @@ M.empty = {
 
 M.sixgun = {
     -- Interludes
-    intro = [[Six shots, should be enough for this job.]],
+    tutorialA = [[Six shots, should be enough for this job.]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
@@ -26,7 +28,7 @@ M.sixgun = {
 
 M.default = {
     -- Interludes
-    intro = [[Hmph.]],
+    tutorialA = [[Hmph.]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
@@ -42,7 +44,7 @@ M.default = {
 
 M.shotgun = {
     -- Interludes
-    intro = [[Wooo-eee, I'mma itchin' for that gold!]],
+    tutorialA = [[Wooo-eee, I'mma itchin' for that gold!]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
@@ -58,7 +60,7 @@ M.shotgun = {
 
 M.singlegun = {
     -- Interludes
-    intro = [[]],
+    tutorialA = [[...]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
     tomb = [[...]],
@@ -74,7 +76,7 @@ M.singlegun = {
 
 M.dynamite = {
     -- Interludes
-    intro = [[Howdy y'all!]],
+    tutorialA = [[Howdy y'all!]],
     tomb = [[...]],
     -- Kills
     mook = [[Sorry buddy, but there's gold on the line!]],
@@ -88,7 +90,7 @@ M.dynamite = {
 
 M.mook = {
     -- Interludes
-    intro = [[Nothin' this way, boss!]],
+    tutorialA = [[Nothin' this way, boss!]],
     pots = [[I forget, was the gold in a pot?]],
     barrels = [[Actually I think the gold was in a barrel. I think?]],
     -- Kills

@@ -27,8 +27,8 @@ instances {
   id: "enter1"
   prototype: "/levels/pieces/enter.go"
   position {
-    x: 62.0
-    y: 367.0
+    x: 63.0
+    y: 255.0
   }
 }
 instances {
@@ -67,8 +67,8 @@ instances {
   id: "enemy1"
   prototype: "/levels/pieces/enemy.go"
   position {
-    x: 363.0
-    y: 580.0
+    x: 531.0
+    y: 461.0
   }
   component_properties {
     id: "script"
@@ -83,8 +83,8 @@ instances {
   id: "enemy2"
   prototype: "/levels/pieces/enemy.go"
   position {
-    x: 868.0
-    y: 698.0
+    x: 976.0
+    y: 325.0
   }
   component_properties {
     id: "script"
@@ -108,135 +108,71 @@ instances {
   prototype: "/levels/pieces/node.go"
   position {
     x: 100.0
-    y: 703.0
+    y: 190.0
   }
 }
 instances {
   id: "node2"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 349.0
-    y: 706.0
+    x: 448.0
+    y: 195.0
   }
 }
 instances {
   id: "node3"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 364.0
-    y: 579.0
+    x: 453.0
+    y: 254.0
   }
 }
 instances {
   id: "node4"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 475.0
-    y: 575.0
+    x: 702.0
+    y: 257.0
   }
 }
 instances {
   id: "node5"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 473.0
-    y: 294.0
+    x: 713.0
+    y: 197.0
   }
 }
 instances {
   id: "node6"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 743.0
-    y: 190.0
+    x: 1370.0
+    y: 196.0
   }
 }
 instances {
   id: "node7"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 734.0
-    y: 449.0
+    x: 1204.0
+    y: 68.0
   }
 }
 instances {
   id: "node8"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 738.0
-    y: 706.0
-  }
-}
-instances {
-  id: "node9"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 986.0
-    y: 702.0
-  }
-}
-instances {
-  id: "node10"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 1119.0
-    y: 569.0
-  }
-}
-instances {
-  id: "node11"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 1367.0
-    y: 706.0
-  }
-}
-instances {
-  id: "node12"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 1502.0
-    y: 695.0
-  }
-}
-instances {
-  id: "node13"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 1504.0
-    y: 189.0
-  }
-}
-instances {
-  id: "node14"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 1000.0
-    y: 319.0
-  }
-}
-instances {
-  id: "node15"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 900.0
-    y: 140.0
-  }
-}
-instances {
-  id: "node16"
-  prototype: "/levels/pieces/node.go"
-  position {
-    x: 1372.0
-    y: 64.0
+    x: 1417.0
+    y: 371.0
   }
 }
 instances {
   id: "enemy3"
   prototype: "/levels/pieces/enemy.go"
   position {
-    x: 1096.0
-    y: 65.0
+    x: 804.0
+    y: 82.0
   }
   component_properties {
     id: "script"
@@ -251,8 +187,8 @@ instances {
   id: "enemy4"
   prototype: "/levels/pieces/enemy.go"
   position {
-    x: 739.0
-    y: 194.0
+    x: 979.0
+    y: 315.0
   }
   component_properties {
     id: "script"
@@ -267,8 +203,8 @@ instances {
   id: "enemy5"
   prototype: "/levels/pieces/enemy.go"
   position {
-    x: 1448.0
-    y: 256.0
+    x: 414.0
+    y: 54.0
   }
   component_properties {
     id: "script"
@@ -279,9 +215,230 @@ instances {
     }
   }
 }
+instances {
+  id: "building"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 221.0
+    y: 65.0
+  }
+}
+instances {
+  id: "building1"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 319.0
+    y: 320.0
+  }
+}
+instances {
+  id: "building2"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 570.0
+    y: 127.0
+  }
+}
+instances {
+  id: "building3"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 829.0
+    y: 320.0
+  }
+}
+instances {
+  id: "building4"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 1119.0
+    y: 450.0
+  }
+}
+instances {
+  id: "building5"
+  prototype: "/levels/pieces/building.go"
+  position {
+    x: 1055.0
+    y: 68.0
+  }
+}
+instances {
+  id: "cactusA"
+  prototype: "/levels/pieces/cacti/cactusA.go"
+  position {
+    x: 272.0
+    y: 469.0
+  }
+}
+instances {
+  id: "cactusB"
+  prototype: "/levels/pieces/cacti/cactusB.go"
+  position {
+    x: 622.0
+    y: 422.0
+  }
+}
+instances {
+  id: "cactusC"
+  prototype: "/levels/pieces/cacti/cactusC.go"
+  position {
+    x: 1375.0
+    y: 18.0
+  }
+}
+instances {
+  id: "rockA"
+  prototype: "/levels/pieces/rocks/rockA.go"
+  position {
+    x: 1041.0
+    y: 244.0
+  }
+}
+instances {
+  id: "rockB"
+  prototype: "/levels/pieces/rocks/rockB.go"
+  position {
+    x: 223.0
+    y: 249.0
+  }
+}
+instances {
+  id: "rockC"
+  prototype: "/levels/pieces/rocks/rockC.go"
+  position {
+    x: 480.0
+    y: 129.0
+  }
+}
+instances {
+  id: "rockD"
+  prototype: "/levels/pieces/rocks/rockD.go"
+  position {
+    x: 734.0
+    y: 319.0
+  }
+}
+instances {
+  id: "barrel"
+  prototype: "/levels/pieces/destructibles/barrel.go"
+  position {
+    x: 829.0
+    y: 468.0
+  }
+}
+instances {
+  id: "barrel1"
+  prototype: "/levels/pieces/destructibles/barrel.go"
+  position {
+    x: 1176.0
+    y: 258.0
+  }
+}
+instances {
+  id: "barrel2"
+  prototype: "/levels/pieces/destructibles/barrel.go"
+  position {
+    x: 946.0
+    y: 34.0
+  }
+}
+instances {
+  id: "barrel3"
+  prototype: "/levels/pieces/destructibles/barrel.go"
+  position {
+    x: 487.0
+    y: 341.0
+  }
+}
+instances {
+  id: "pot"
+  prototype: "/levels/pieces/destructibles/pot.go"
+  position {
+    x: 317.0
+    y: 32.0
+  }
+}
+instances {
+  id: "pot1"
+  prototype: "/levels/pieces/destructibles/pot.go"
+  position {
+    x: 876.0
+    y: 422.0
+  }
+}
+instances {
+  id: "pot2"
+  prototype: "/levels/pieces/destructibles/pot.go"
+  position {
+    x: 796.0
+    y: 412.0
+  }
+}
+instances {
+  id: "pot3"
+  prototype: "/levels/pieces/destructibles/pot.go"
+  position {
+    x: 1218.0
+    y: 326.0
+  }
+}
+instances {
+  id: "pot4"
+  prototype: "/levels/pieces/destructibles/pot.go"
+  position {
+    x: 1122.0
+    y: 309.0
+  }
+}
+instances {
+  id: "pot5"
+  prototype: "/levels/pieces/destructibles/pot.go"
+  position {
+    x: 924.0
+    y: 106.0
+  }
+}
+instances {
+  id: "pot6"
+  prototype: "/levels/pieces/destructibles/pot.go"
+  position {
+    x: 551.0
+    y: 321.0
+  }
+}
+instances {
+  id: "cactusA1"
+  prototype: "/levels/pieces/cacti/cactusA.go"
+  position {
+    x: 1529.0
+    y: 461.0
+  }
+}
+instances {
+  id: "cactusB1"
+  prototype: "/levels/pieces/cacti/cactusB.go"
+  position {
+    x: 1458.0
+    y: 102.0
+  }
+}
+instances {
+  id: "cactusC1"
+  prototype: "/levels/pieces/cacti/cactusC.go"
+  position {
+    x: 61.0
+    y: 485.0
+  }
+}
 scale_along_z: 0
 embedded_instances {
   id: "level"
+  children: "barrels"
+  children: "buildings"
+  children: "cacti"
+  children: "pots"
+  children: "rocks"
   data: "components {\n"
   "  id: \"tilemap\"\n"
   "  component: \"/levels/tilemaps/townC.tilemap\"\n"
@@ -303,8 +460,6 @@ embedded_instances {
   "restitution: 0.0\\n"
   "group: \\\"default\\\"\\n"
   "mask: \\\"player\\\"\\n"
-  "mask: \\\"bullets\\\"\\n"
-  "mask: \\\"pellets\\\"\\n"
   "\"\n"
   "}\n"
   ""
@@ -330,13 +485,6 @@ embedded_instances {
   id: "nodes"
   children: "node"
   children: "node1"
-  children: "node10"
-  children: "node11"
-  children: "node12"
-  children: "node13"
-  children: "node14"
-  children: "node15"
-  children: "node16"
   children: "node2"
   children: "node3"
   children: "node4"
@@ -344,6 +492,52 @@ embedded_instances {
   children: "node6"
   children: "node7"
   children: "node8"
-  children: "node9"
+  data: ""
+}
+embedded_instances {
+  id: "buildings"
+  children: "building"
+  children: "building1"
+  children: "building2"
+  children: "building3"
+  children: "building4"
+  children: "building5"
+  data: ""
+}
+embedded_instances {
+  id: "cacti"
+  children: "cactusA"
+  children: "cactusA1"
+  children: "cactusB"
+  children: "cactusB1"
+  children: "cactusC"
+  children: "cactusC1"
+  data: ""
+}
+embedded_instances {
+  id: "rocks"
+  children: "rockA"
+  children: "rockB"
+  children: "rockC"
+  children: "rockD"
+  data: ""
+}
+embedded_instances {
+  id: "barrels"
+  children: "barrel"
+  children: "barrel1"
+  children: "barrel2"
+  children: "barrel3"
+  data: ""
+}
+embedded_instances {
+  id: "pots"
+  children: "pot"
+  children: "pot1"
+  children: "pot2"
+  children: "pot3"
+  children: "pot4"
+  children: "pot5"
+  children: "pot6"
   data: ""
 }

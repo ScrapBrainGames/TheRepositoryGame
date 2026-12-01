@@ -2482,12 +2482,17 @@ layers {
     tile: 1
   }
   cell {
+    x: 24
+    y: -1
+    tile: 1
+  }
+  cell {
     x: -1
     y: -1
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 0
     tile: 1
   }
@@ -2497,7 +2502,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 1
     tile: 1
   }
@@ -2507,7 +2512,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 2
     tile: 1
   }
@@ -2517,7 +2522,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 3
     tile: 1
   }
@@ -2527,7 +2532,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 4
     tile: 1
   }
@@ -2537,7 +2542,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 5
     tile: 1
   }
@@ -2547,7 +2552,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 6
     tile: 1
   }
@@ -2557,7 +2562,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 7
     tile: 1
   }
@@ -2567,7 +2572,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 8
     tile: 1
   }
@@ -2577,7 +2582,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 9
     tile: 1
   }
@@ -2587,7 +2592,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 10
     tile: 1
   }
@@ -2597,7 +2602,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 11
     tile: 1
   }
@@ -2607,7 +2612,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 12
     tile: 1
   }
@@ -2617,7 +2622,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 13
     tile: 1
   }
@@ -2627,7 +2632,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 14
     tile: 1
   }
@@ -2637,7 +2642,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 15
     tile: 1
   }
@@ -2647,7 +2652,7 @@ layers {
     tile: 1
   }
   cell {
-    x: 23
+    x: 24
     y: 16
     tile: 1
   }
@@ -2753,6 +2758,11 @@ layers {
   }
   cell {
     x: 23
+    y: 17
+    tile: 1
+  }
+  cell {
+    x: 24
     y: 17
     tile: 1
   }

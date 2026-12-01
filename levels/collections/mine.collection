@@ -1,13 +1,5 @@
 name: "mine"
 instances {
-  id: "barrier"
-  prototype: "/levels/pieces/barrier.go"
-  position {
-    x: 1800.0
-    y: 476.0
-  }
-}
-instances {
   id: "camera"
   prototype: "/main/camera.go"
   position {
@@ -55,8 +47,8 @@ instances {
   id: "cart"
   prototype: "/levels/pieces/cart.go"
   position {
-    x: 400.0
-    y: 304.0
+    x: 379.0
+    y: 317.0
   }
   component_properties {
     id: "cart"
@@ -67,12 +59,12 @@ instances {
     }
     properties {
       id: "left_limit"
-      value: "56.0"
+      value: "0.0"
       type: PROPERTY_TYPE_NUMBER
     }
     properties {
       id: "right_limit"
-      value: "471.0"
+      value: "455.0"
       type: PROPERTY_TYPE_NUMBER
     }
   }
@@ -81,8 +73,8 @@ instances {
   id: "cart2"
   prototype: "/levels/pieces/cart.go"
   position {
-    x: 1300.0
-    y: 335.0
+    x: 1307.0
+    y: 381.0
   }
   component_properties {
     id: "cart"
@@ -93,12 +85,12 @@ instances {
     }
     properties {
       id: "left_limit"
-      value: "92.0"
+      value: "0.0"
       type: PROPERTY_TYPE_NUMBER
     }
     properties {
       id: "right_limit"
-      value: "596.0"
+      value: "327.0"
       type: PROPERTY_TYPE_NUMBER
     }
   }
@@ -107,8 +99,8 @@ instances {
   id: "building1"
   prototype: "/levels/pieces/big_rock.go"
   position {
-    x: 1088.0
-    y: 478.0
+    x: 1115.0
+    y: 470.0
   }
 }
 instances {
@@ -285,7 +277,6 @@ embedded_instances {
   children: "barrel"
   children: "barrel1"
   children: "barrel2"
-  children: "barrier"
   children: "building1"
   children: "building2"
   children: "cactusA"

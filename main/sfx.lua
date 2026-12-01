@@ -74,6 +74,11 @@ sounds.sixgun = {
     "pistol_reloadclose",
     "pistol_reloadchambering"
 }
+sounds.singlegun = {
+    "rifle_reloadopenclose",
+    "rifle_reloadopenclose",
+    "pistol_reloadchambering",
+}
 
 function M.register(id)
     local base = msg.url(".")

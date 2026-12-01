@@ -64,14 +64,6 @@ instances {
   }
 }
 instances {
-  id: "saloon"
-  prototype: "/levels/pieces/saloon.go"
-  position {
-    x: 1406.0
-    y: 160.0
-  }
-}
-instances {
   id: "shotgun"
   prototype: "/levels/pieces/enemy.go"
   position {
@@ -277,14 +269,6 @@ instances {
   }
 }
 instances {
-  id: "building4"
-  prototype: "/levels/pieces/big_rock.go"
-  position {
-    x: 544.0
-    y: 67.0
-  }
-}
-instances {
   id: "building5"
   prototype: "/levels/pieces/big_rock.go"
   position {
@@ -380,11 +364,46 @@ instances {
     y: 555.0
   }
 }
+instances {
+  id: "building8"
+  prototype: "/levels/pieces/big_rock.go"
+  position {
+    x: 1390.0
+    y: 165.0
+  }
+}
+instances {
+  id: "pot"
+  prototype: "/levels/pieces/destructibles/pot.go"
+  position {
+    x: 530.0
+    y: 35.0
+  }
+}
+instances {
+  id: "pot1"
+  prototype: "/levels/pieces/destructibles/pot.go"
+  position {
+    x: 573.0
+    y: 84.0
+  }
+}
+instances {
+  id: "pot2"
+  prototype: "/levels/pieces/destructibles/pot.go"
+  position {
+    x: 625.0
+    y: 33.0
+  }
+}
 scale_along_z: 0
 embedded_instances {
   id: "level"
   children: "buildings"
   children: "cacti"
+  children: "pot"
+  children: "pot1"
+  children: "pot2"
   children: "rocks"
   data: "components {\n"
   "  id: \"tilemap\"\n"
@@ -433,11 +452,10 @@ embedded_instances {
   children: "building1"
   children: "building2"
   children: "building3"
-  children: "building4"
   children: "building5"
   children: "building6"
   children: "building7"
-  children: "saloon"
+  children: "building8"
   data: ""
 }
 embedded_instances {

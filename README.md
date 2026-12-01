@@ -1,8 +1,8 @@
-# High Plains Grifter
+# We All Got It Comin'
 
 WASD or arrow keys to move.
 
-Hold RMB to aim. Scroll mouse wheel down to cock hammer, press LMB to fire. Shooting is more accurate while aiming; shooting and cocking can be done with or without aiming.
+Scroll mouse wheel down (or HIFT or SPACE key) to cock hammer, press LMB to fire. Hold RMB to aim for more accurate shots.
 
 R to reload.
 

@@ -828,6 +828,12 @@ embedded_instances {
   "gain: 0.25\\n"
   "\"\n"
   "}\n"
+  "embedded_components {\n"
+  "  id: \"rifle_reloadopenclose\"\n"
+  "  type: \"sound\"\n"
+  "  data: \"sound: \\\"/assets/sfx/rifle_reloadopenclose.wav\\\"\\n"
+  "\"\n"
+  "}\n"
   ""
 }
 embedded_instances {

@@ -303,7 +303,7 @@ function dynamite:update(dt)
         self.reloading = self.reloading - dt
         if self.reloading <= 0 then
             self.reloading = nil
-            self.stick = factory.create("#dynamite", vmath.vector3(0, 7, 3))
+            self.stick = factory.create("#dynamite", vmath.vector3(43, 7, 3))
             go.set_parent(self.stick, self.fx.path)
             self.cocked = true
         end

@@ -217,7 +217,9 @@ local function animation(self)
 			last = current
 		end
 		-- Point arm/gun
-		local q = vmath.quat_rotation_z(math.atan2(direction.y, direction.x))
+		local angle = math.atan2(direction.y, direction.x)
+		if self.character == "dynamite" then angle = flip and math.pi or 0 end
+		local q = vmath.quat_rotation_z(angle)
 		go.set_rotation(q, self.arm)
 	end
 end

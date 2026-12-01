@@ -126,6 +126,30 @@ instances {
     y: 41.0
   }
 }
+instances {
+  id: "cactusB"
+  prototype: "/levels/pieces/cacti/cactusB.go"
+  position {
+    x: 263.0
+    y: 456.0
+  }
+}
+instances {
+  id: "rockA"
+  prototype: "/levels/pieces/rocks/rockA.go"
+  position {
+    x: 332.0
+    y: 20.0
+  }
+}
+instances {
+  id: "rockC"
+  prototype: "/levels/pieces/rocks/rockC.go"
+  position {
+    x: 94.0
+    y: 113.0
+  }
+}
 scale_along_z: 0
 embedded_instances {
   id: "level"
@@ -168,12 +192,15 @@ embedded_instances {
   children: "barrel"
   children: "barrel1"
   children: "cactusA"
+  children: "cactusB"
   children: "cactusC"
   children: "pot"
   children: "pot1"
   children: "pot2"
   children: "pot3"
   children: "pot4"
+  children: "rockA"
+  children: "rockC"
   data: ""
 }
 embedded_instances {

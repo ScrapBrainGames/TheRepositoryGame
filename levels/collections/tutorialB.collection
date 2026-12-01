@@ -58,24 +58,24 @@ instances {
   id: "barrel"
   prototype: "/levels/pieces/destructibles/barrel.go"
   position {
-    x: 256.0
-    y: 138.0
+    x: 636.0
+    y: 473.0
   }
 }
 instances {
   id: "barrel1"
   prototype: "/levels/pieces/destructibles/barrel.go"
   position {
-    x: 32.0
-    y: 474.0
+    x: 364.0
+    y: 261.0
   }
 }
 instances {
   id: "cart"
   prototype: "/levels/pieces/cart.go"
   position {
-    x: 220.0
-    y: 337.0
+    x: 436.0
+    y: 412.0
   }
   component_properties {
     id: "cart"
@@ -86,12 +86,12 @@ instances {
     }
     properties {
       id: "left_limit"
-      value: "4.0"
+      value: "185.0"
       type: PROPERTY_TYPE_NUMBER
     }
     properties {
       id: "right_limit"
-      value: "300.0"
+      value: "15.0"
       type: PROPERTY_TYPE_NUMBER
     }
   }
@@ -100,40 +100,40 @@ instances {
   id: "pot"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 261.0
-    y: 394.0
+    x: 107.0
+    y: 469.0
   }
 }
 instances {
   id: "pot1"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 219.0
-    y: 466.0
+    x: 412.0
+    y: 198.0
   }
 }
 instances {
   id: "pot2"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 211.0
-    y: 202.0
+    x: 274.0
+    y: 185.0
   }
 }
 instances {
   id: "pot3"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 206.0
-    y: 85.0
+    x: 349.0
+    y: 324.0
   }
 }
 instances {
   id: "pot4"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 339.0
-    y: 199.0
+    x: 406.0
+    y: 340.0
   }
 }
 instances {
@@ -156,8 +156,8 @@ instances {
   id: "pot5"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 255.0
-    y: 32.0
+    x: 299.0
+    y: 58.0
   }
 }
 instances {
@@ -180,32 +180,74 @@ instances {
   id: "rockA"
   prototype: "/levels/pieces/rocks/rockA.go"
   position {
-    x: 418.0
-    y: 262.0
+    x: 585.0
+    y: 367.0
   }
 }
 instances {
   id: "rockB"
   prototype: "/levels/pieces/rocks/rockB.go"
   position {
-    x: 433.0
-    y: 59.0
+    x: 244.0
+    y: 20.0
   }
 }
 instances {
   id: "rockC"
   prototype: "/levels/pieces/rocks/rockC.go"
   position {
-    x: 534.0
-    y: 151.0
+    x: 332.0
+    y: 216.0
   }
 }
 instances {
   id: "rockD"
   prototype: "/levels/pieces/rocks/rockD.go"
   position {
-    x: 561.0
-    y: 410.0
+    x: 273.0
+    y: 460.0
+  }
+}
+instances {
+  id: "cart1"
+  prototype: "/levels/pieces/cart.go"
+  position {
+    x: 276.0
+    y: 126.0
+  }
+  component_properties {
+    id: "cart"
+    properties {
+      id: "anchor"
+      value: "/level#collisionobject"
+      type: PROPERTY_TYPE_URL
+    }
+    properties {
+      id: "left_limit"
+      value: "25.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
+    properties {
+      id: "right_limit"
+      value: "184.0"
+      type: PROPERTY_TYPE_NUMBER
+    }
+  }
+}
+instances {
+  id: "cactusB"
+  prototype: "/levels/pieces/cacti/cactusB.go"
+  position {
+    x: 672.0
+    y: 50.0
+  }
+}
+instances {
+  id: "cactusC"
+  prototype: "/levels/pieces/cacti/cactusC.go"
+  position {
+    x: 239.0
+    y: 489.0
   }
 }
 scale_along_z: 0
@@ -250,7 +292,10 @@ embedded_instances {
   id: "objects"
   children: "barrel"
   children: "barrel1"
+  children: "cactusB"
+  children: "cactusC"
   children: "cart"
+  children: "cart1"
   children: "pot"
   children: "pot1"
   children: "pot2"

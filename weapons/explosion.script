@@ -20,11 +20,6 @@ function init(self)
 	-- Shake the camera
 	local shake = 1000000 / (d + 100000)
 	camera.add_shake(shake, 1)
-	-- Boom
-	--local gain = 100000 / (d + 100000)
-	--local pan = v.x / (math.abs(v.x) + math.abs(v.y) + 1)
-	--local sfx = random.choose("#sound1", "#sound2", "#sound3", "#sound4")
-	--sound.play(sfx, { gain = gain, pan = pan })
 	-- Don't resend damage messages
 	self.sent = {}
 	-- Call SFX

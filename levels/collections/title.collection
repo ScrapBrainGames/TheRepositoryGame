@@ -10,7 +10,7 @@ instances {
   id: "exit2"
   prototype: "/levels/pieces/gate.go"
   position {
-    x: 897.0
+    x: 1087.0
     y: -64.0
   }
   component_properties {
@@ -26,7 +26,7 @@ instances {
   id: "enter2"
   prototype: "/levels/pieces/enter.go"
   position {
-    x: 897.0
+    x: 1088.0
     y: 32.0
   }
   component_properties {
@@ -43,7 +43,7 @@ instances {
   prototype: "/levels/pieces/enter.go"
   position {
     x: 64.0
-    y: 512.0
+    y: 448.0
   }
 }
 instances {
@@ -51,7 +51,7 @@ instances {
   prototype: "/levels/pieces/gate.go"
   position {
     x: 63.0
-    y: 608.0
+    y: 544.0
   }
 }
 instances {
@@ -110,19 +110,117 @@ embedded_instances {
 embedded_instances {
   id: "title"
   data: "embedded_components {\n"
-  "  id: \"sprite\"\n"
-  "  type: \"sprite\"\n"
-  "  data: \"default_animation: \\\"cleefHandSheet\\\"\\n"
-  "material: \\\"/builtins/materials/sprite.material\\\"\\n"
-  "textures {\\n"
-  "  sampler: \\\"texture_sampler\\\"\\n"
-  "  texture: \\\"/assets/characters/cleef/hand.atlas\\\"\\n"
+  "  id: \"label\"\n"
+  "  type: \"label\"\n"
+  "  data: \"size {\\n"
+  "  x: 128.0\\n"
+  "  y: 32.0\\n"
   "}\\n"
+  "color {\\n"
+  "  x: 0.8117647\\n"
+  "  y: 0.34509805\\n"
+  "  z: 0.15294118\\n"
+  "}\\n"
+  "text: \\\"we\\\"\\n"
+  "font: \\\"/assets/roman.font\\\"\\n"
+  "material: \\\"/builtins/fonts/label-vector.material\\\"\\n"
+  "font_size: 200.0\\n"
   "\"\n"
   "  position {\n"
-  "    x: 458.0\n"
-  "    y: 299.0\n"
+  "    x: 147.0\n"
+  "    y: 269.0\n"
+  "  }\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"label1\"\n"
+  "  type: \"label\"\n"
+  "  data: \"size {\\n"
+  "  x: 128.0\\n"
+  "  y: 32.0\\n"
+  "}\\n"
+  "color {\\n"
+  "  x: 0.8117647\\n"
+  "  y: 0.34509805\\n"
+  "  z: 0.15294118\\n"
+  "}\\n"
+  "text: \\\"all\\\"\\n"
+  "font: \\\"/assets/roman.font\\\"\\n"
+  "material: \\\"/builtins/fonts/label-vector.material\\\"\\n"
+  "font_size: 200.0\\n"
+  "\"\n"
+  "  position {\n"
+  "    x: 367.0\n"
+  "    y: 312.0\n"
+  "  }\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"label2\"\n"
+  "  type: \"label\"\n"
+  "  data: \"size {\\n"
+  "  x: 128.0\\n"
+  "  y: 32.0\\n"
+  "}\\n"
+  "color {\\n"
+  "  x: 0.8117647\\n"
+  "  y: 0.34509805\\n"
+  "  z: 0.15294118\\n"
+  "}\\n"
+  "text: \\\"got\\\"\\n"
+  "font: \\\"/assets/roman.font\\\"\\n"
+  "material: \\\"/builtins/fonts/label-vector.material\\\"\\n"
+  "font_size: 200.0\\n"
+  "\"\n"
+  "  position {\n"
+  "    x: 620.0\n"
+  "    y: 339.0\n"
+  "  }\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"label3\"\n"
+  "  type: \"label\"\n"
+  "  data: \"size {\\n"
+  "  x: 128.0\\n"
+  "  y: 32.0\\n"
+  "}\\n"
+  "color {\\n"
+  "  x: 0.8117647\\n"
+  "  y: 0.34509805\\n"
+  "  z: 0.15294118\\n"
+  "}\\n"
+  "text: \\\"it\\\"\\n"
+  "font: \\\"/assets/roman.font\\\"\\n"
+  "material: \\\"/builtins/fonts/label-vector.material\\\"\\n"
+  "font_size: 200.0\\n"
+  "\"\n"
+  "  position {\n"
+  "    x: 521.0\n"
+  "    y: 81.0\n"
+  "  }\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"label4\"\n"
+  "  type: \"label\"\n"
+  "  data: \"size {\\n"
+  "  x: 128.0\\n"
+  "  y: 32.0\\n"
+  "}\\n"
+  "color {\\n"
+  "  x: 0.8117647\\n"
+  "  y: 0.34509805\\n"
+  "  z: 0.15294118\\n"
+  "}\\n"
+  "text: \\\"comin\\\\\\\'\\\"\\n"
+  "font: \\\"/assets/roman.font\\\"\\n"
+  "material: \\\"/builtins/fonts/label-vector.material\\\"\\n"
+  "font_size: 200.0\\n"
+  "\"\n"
+  "  position {\n"
+  "    x: 857.0\n"
+  "    y: 119.0\n"
   "  }\n"
   "}\n"
   ""
+  position {
+    z: -11.0
+  }
 }

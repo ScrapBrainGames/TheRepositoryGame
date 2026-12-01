@@ -2,6 +2,10 @@ components {
   id: "cart"
   component: "/levels/pieces/cart.script"
 }
+components {
+  id: "z_static"
+  component: "/utilities/z_static.script"
+}
 embedded_components {
   id: "sprite"
   type: "sprite"

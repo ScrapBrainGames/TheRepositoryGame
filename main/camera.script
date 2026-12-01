@@ -3,7 +3,9 @@ local camera = require "main.camera"
 
 local function start(self)
 	-- Move to entry gate
-	go.set_position(state.start)
+	local position = state.start
+	position.z = 80
+	go.set_position(position)
 	-- Set bounds from tilemap
 	local tilesize = 32
 	local x, y, w, h = tilemap.get_bounds(state.tilemap)
@@ -59,7 +61,7 @@ function init(self)
 	msg.post(".", "start")
 
 	local position = go.get_position()
-	position.z = 100
+	position.z = 80
 	go.set_position(position)
 end
 
@@ -113,7 +115,7 @@ function late_update(self, dt)
 			target = (player + player + enemy) / 3
 		end
 	end
-	target.z = 50
+	target.z = 80
 	-- Smooth camera a bit
 	target = vmath.lerp(0.25, go.get_position(), target)
 

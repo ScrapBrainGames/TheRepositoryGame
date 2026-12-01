@@ -2,6 +2,10 @@ components {
   id: "character"
   component: "/characters/character.script"
 }
+components {
+  id: "z_dynamic"
+  component: "/utilities/z_dynamic.script"
+}
 embedded_components {
   id: "body"
   type: "sprite"
@@ -12,9 +16,6 @@ embedded_components {
   "  texture: \"/characters/clint/body.tilesource\"\n"
   "}\n"
   ""
-  position {
-    z: 1.0
-  }
 }
 embedded_components {
   id: "factory"
@@ -63,7 +64,7 @@ embedded_components {
   "}\n"
   ""
   position {
-    z: 2.0
+    z: 0.1
   }
 }
 embedded_components {
@@ -78,7 +79,6 @@ embedded_components {
   ""
   position {
     y: 48.0
-    z: 20.0
   }
   scale {
     y: 0.25

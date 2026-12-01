@@ -384,7 +384,7 @@ function on_message(self, message_id, message, sender)
 				state.pass(message.sender)
 			end
 		else
-			msg.post("#health", "enable")
+			if not self.dead then msg.post("#health", "enable") end
 			go.set("#health", "scale.x", self.state.health / self.state.max_health)
 			if not self.hit then
 				self.hit = true

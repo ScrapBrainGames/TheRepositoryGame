@@ -25,4 +25,10 @@ images {
 images {
   image: "/assets/placeholders/pointer.png"
 }
+images {
+  image: "/assets/placeholders/key_shift_32.png"
+}
+images {
+  image: "/assets/placeholders/key_space_32.png"
+}
 extrude_borders: 2

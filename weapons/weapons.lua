@@ -95,6 +95,7 @@ function gun:fire(position, direction)
         sfx.play("gunshot", position)
     else
         -- Click!
+        sfx.play("empty", position)
         position = position + direction * 18
         position.z = 10
         factory.create("#popper", position, nil, { text = "CLICK" })
@@ -221,6 +222,7 @@ function shotgun:fire(position, direction)
         self.chambers[2] = false
     else
         -- Click!
+        sfx.play("empty", position)
         position = position + direction * 18
         position.z = 10
         factory.create("#popper", position, nil, { text = "CLICK" })

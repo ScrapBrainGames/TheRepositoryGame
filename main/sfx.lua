@@ -26,6 +26,31 @@ sounds.cycle = {
     "pistol_cock3",
 }
 
+sounds.empty = {
+    "pistol_nobullets"
+}
+
+sounds.step = {
+    "step1",
+    "step2",
+    "step3",
+    "step4",
+    "step5",
+    "step6",
+    "step7",
+    "step8",
+    "step9",
+    "step10",
+    "step11",
+    "step12",
+    "step13",
+    "step14",
+    "step15",
+    "step16",
+    "step17",
+    "step18",
+}
+
 function M.register(id)
     local base = msg.url(".")
     for name, ids in pairs(sounds) do

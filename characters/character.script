@@ -3,6 +3,7 @@ local ai = require "characters.ai"
 local state = require "main.state"
 local random = require "utilities.random"
 local camera = require "main.camera"
+local sfx = require "main.sfx"
 
 -- Which character is this?
 go.property("character", "default")
@@ -263,7 +264,11 @@ function init(self)
 	state.register(self.id, nil, self.character)
 	-- Set animations
 	self.animation = animation(self)
+	-- Steps
+	self.step = 10
 end
+
+local step_distance = 75;
 
 function update(self, dt)
 	-- The dead don't talk
@@ -281,6 +286,12 @@ function update(self, dt)
 	-- Get current position and velocity
 	self.position = go.get_position()
 	local velocity = go.get("#collisionobject", "linear_velocity")
+	-- Step
+	self.step = self.step - dt * math.sqrt(velocity.x ^ 2 + velocity.y ^ 2)
+	if self.step <= 0 then
+		self.step = self.step + step_distance
+		sfx.play("step", self.position)
+	end
 	-- Player has a HUD and sends info to AI, enemy listens to AI
 	if self.player then
 		msg.post(self.hud, "chambers", { chambers = self.weapon.chambers })

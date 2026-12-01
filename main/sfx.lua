@@ -51,6 +51,13 @@ sounds.step = {
     "step18",
 }
 
+sounds.hit_person = {
+    "bodyhit1",
+    "bodyhit2",
+    "bodyhit3",
+    "bodyhit4",
+}
+
 function M.register(id)
     local base = msg.url(".")
     for name, ids in pairs(sounds) do

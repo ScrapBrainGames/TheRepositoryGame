@@ -1,4 +1,5 @@
 local random = require "utilities.random"
+local sfx = require "main.sfx"
 
 go.property("direction", vmath.vector3())
 go.property("speed", 1)
@@ -23,10 +24,12 @@ end
 function on_message(self, message_id, message, sender)
 	if self.disabled then return end
 	if message_id == hash("contact_point_response") then
+		local position = go.get_position()
 		-- Hit a character?
 		if message.other_group == hash("player") then
 			self.disabled = true
 			msg.post(message.other_id, "damage", { damage = self.damage, sender = self.sender })
+			sfx.play("hit_person", position)
 			go.delete()
 		elseif message.other_id ~= self.last then
 			-- Send damage message for destructibles
@@ -46,7 +49,7 @@ function on_message(self, message_id, message, sender)
 				)
 				self.last = message.other_id
 				-- Ping
-				factory.create("#popper", go.get_position(), nil, { text = random.choose("PING", "ZING", "DING") })
+				factory.create("#popper", position, nil, { text = random.choose("PING", "ZING", "DING") })
 			else
 				self.disabled = true
 				go.delete()

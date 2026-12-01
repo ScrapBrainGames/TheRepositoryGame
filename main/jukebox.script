@@ -141,7 +141,7 @@ function queue:sting(context)
 
 	local sting
 	local choices = {}
-	if context == "title" then
+	if context == "title" or context == "ending" then
 		for _, url in ipairs(music.title) do
 			if not fading[url] then table.insert(choices, url) end
 		end

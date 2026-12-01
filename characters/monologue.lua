@@ -7,6 +7,7 @@ M.empty = {
     tutorialC = [[And then I'll... buy some more gold! And send useless telegrams! The future is mine for the making!]],
     pots = [[Sure are some nice lookin' pots. Be a shame if something were to happen to 'em.]],
     barrels = [[There's nothing here yet...]],
+    ending = [[A happy ending!]],
     -- Kills
 }
 
@@ -14,7 +15,8 @@ M.sixgun = {
     -- Interludes
     tutorialA = [[Six shots, should be enough for this job.]],
     guitar = [[Open air burial, economical. Left with a perfectly good guitar, not so econmical.]],
-    oasis = [[Free water, just sitting there. Charge a dollar a drink out here and you'd make a fortune. Maybe on my way back...]],
+    oasis =
+    [[Free water, just sitting there. Charge a dollar a drink out here and you'd make a fortune. Maybe on my way back...]],
     pots = [[Nobody would mind if a few cheap pots got broken.]],
     ending = [[It's... really all mine? And completely non-taxable!]],
     -- Kills
@@ -116,7 +118,9 @@ M.mook = {
 function M.get(speaker, context)
     if M[speaker][context] then
         local text = M[speaker][context]
-        M[speaker][context] = nil
+        if context ~= "ending" then
+            M[speaker][context] = nil
+        end
         return text
     end
 end

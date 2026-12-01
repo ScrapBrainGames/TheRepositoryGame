@@ -292,12 +292,12 @@ function update(self, dt)
 		self.step = self.step + step_distance
 		sfx.play("step", self.position)
 		local position = self.position
-		position.y = position.y - 32
+		position.y = position.y - 28
 		position.z = 0
 		factory.create("#feet", position)
 		timer.delay(0.15, false, function()
 			local position = self.position
-			position.y = position.y - 32
+			position.y = position.y - 24
 			position.z = 0
 			factory.create("#feet", position)
 		end)

@@ -99,6 +99,7 @@ function M.reload(weapon, position, count)
     local list = url[weapon]
     if not list then
         print(weapon, "reload sounds missing")
+        return
     end
     local v = (position - state.player.position)
     local d = vmath.length_sqr(v)

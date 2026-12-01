@@ -31,4 +31,10 @@ images {
 images {
   image: "/assets/placeholders/key_space_32.png"
 }
+images {
+  image: "/assets/placeholders/key_r_32.png"
+}
+images {
+  image: "/assets/placeholders/mouse.png"
+}
 extrude_borders: 2

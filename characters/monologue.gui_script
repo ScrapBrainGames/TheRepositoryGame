@@ -14,6 +14,10 @@ local function start(self, speaker, context)
 	self.active = true
 	self.ready = false
 
+	if context == "ending" then
+		self.ending = true
+	end
+
 	local index = 0
 	self.time = 0
 	self.draw = function(finish)
@@ -36,6 +40,10 @@ local function stop(self)
 	msg.post(state.level_url, "set_time_step", { factor = 1, mode = 0 })
 	gui.set_enabled(self.node, false)
 	self.active = false
+
+	if self.ending then
+		msg.post("main:/main#main", "ending")
+	end
 end
 
 function init(self)
@@ -43,6 +51,7 @@ function init(self)
 	self.portrait = gui.get_node("portrait")
 	self.text = gui.get_node("text")
 	gui.set_enabled(self.node, false)
+	self.ending = false
 end
 
 function update(self, dt)

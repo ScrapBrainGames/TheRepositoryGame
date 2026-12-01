@@ -20,7 +20,11 @@ embedded_instances {
 }
 embedded_instances {
   id: "card"
-  data: "embedded_components {\n"
+  data: "components {\n"
+  "  id: \"endcard\"\n"
+  "  component: \"/main/endcard.script\"\n"
+  "}\n"
+  "embedded_components {\n"
   "  id: \"label\"\n"
   "  type: \"label\"\n"
   "  data: \"size {\\n"

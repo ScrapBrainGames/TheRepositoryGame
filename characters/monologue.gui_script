@@ -42,6 +42,7 @@ local function stop(self)
 	self.active = false
 
 	if self.ending then
+		self.ending = false
 		msg.post("main:/main#main", "ending")
 	end
 end

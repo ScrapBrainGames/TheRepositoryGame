@@ -35,6 +35,14 @@ function on_message(self, message_id, message, sender)
 		msg.post(self.current, "disable")
 		msg.post(self.current, "final")
 		msg.post(self.current, "unload")
+	elseif message_id == hash("restart") then
+		if self.next then return end
+		self.next = hash("tutorialA")
+		state.previous = hash("tutorialA")
+		state.reset()
+		msg.post(self.current, "disable")
+		msg.post(self.current, "final")
+		msg.post(self.current, "unload")
 	end
 end
 

@@ -51,8 +51,7 @@ local characters = {
     {
         health = 1,
         handicap = 1,
-        --weapon = weapons.empty(),
-        weapon = weapons.sixgun(),
+        weapon = weapons.empty(),
         lesser = true
     },
     default = {
@@ -120,6 +119,11 @@ end
 
 function M.died(name)
     obituaries[name] = true
+end
+
+function M.reset()
+    M.loadout = nil
+    obituaries = {}
 end
 
 return M

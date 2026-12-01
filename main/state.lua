@@ -33,6 +33,7 @@ function M.reset()
         position = vmath.vector3()
     }
     M.heir = nil
+    M.combat = false
 end
 
 function M.count()

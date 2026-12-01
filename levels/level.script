@@ -37,8 +37,7 @@ function update(self, dt)
 				if self.major then
 					--
 				else
-					-- Play music sting
-					msg.post("main:/jukebox#jukebox", "sting")
+					--
 				end
 			end
 		end)

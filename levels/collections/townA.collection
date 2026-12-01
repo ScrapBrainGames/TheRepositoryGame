@@ -246,7 +246,7 @@ instances {
 }
 instances {
   id: "building"
-  prototype: "/levels/pieces/building.go"
+  prototype: "/levels/pieces/big_rock.go"
   position {
     x: 1181.0
     y: 315.0
@@ -254,7 +254,7 @@ instances {
 }
 instances {
   id: "building1"
-  prototype: "/levels/pieces/building.go"
+  prototype: "/levels/pieces/big_rock.go"
   position {
     x: 990.0
     y: 512.0
@@ -262,7 +262,7 @@ instances {
 }
 instances {
   id: "building2"
-  prototype: "/levels/pieces/building.go"
+  prototype: "/levels/pieces/big_rock.go"
   position {
     x: 304.0
     y: 161.0
@@ -270,7 +270,7 @@ instances {
 }
 instances {
   id: "building3"
-  prototype: "/levels/pieces/building.go"
+  prototype: "/levels/pieces/big_rock.go"
   position {
     x: 191.0
     y: 415.0
@@ -278,7 +278,7 @@ instances {
 }
 instances {
   id: "building4"
-  prototype: "/levels/pieces/building.go"
+  prototype: "/levels/pieces/big_rock.go"
   position {
     x: 544.0
     y: 67.0
@@ -286,7 +286,7 @@ instances {
 }
 instances {
   id: "building5"
-  prototype: "/levels/pieces/building.go"
+  prototype: "/levels/pieces/big_rock.go"
   position {
     x: 732.0
     y: 385.0
@@ -294,7 +294,7 @@ instances {
 }
 instances {
   id: "building6"
-  prototype: "/levels/pieces/building.go"
+  prototype: "/levels/pieces/big_rock.go"
   position {
     x: 958.0
     y: 255.0
@@ -302,7 +302,7 @@ instances {
 }
 instances {
   id: "building7"
-  prototype: "/levels/pieces/building.go"
+  prototype: "/levels/pieces/big_rock.go"
   position {
     x: 460.0
     y: 510.0

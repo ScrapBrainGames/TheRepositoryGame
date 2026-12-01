@@ -179,7 +179,7 @@ instances {
 }
 instances {
   id: "building"
-  prototype: "/levels/pieces/building.go"
+  prototype: "/levels/pieces/big_rock.go"
   position {
     x: 159.0
     y: 160.0
@@ -187,7 +187,7 @@ instances {
 }
 instances {
   id: "building1"
-  prototype: "/levels/pieces/building.go"
+  prototype: "/levels/pieces/big_rock.go"
   position {
     x: 667.0
     y: 416.0
@@ -195,7 +195,7 @@ instances {
 }
 instances {
   id: "building2"
-  prototype: "/levels/pieces/building.go"
+  prototype: "/levels/pieces/big_rock.go"
   position {
     x: 159.0
     y: 415.0
@@ -203,7 +203,7 @@ instances {
 }
 instances {
   id: "building3"
-  prototype: "/levels/pieces/building.go"
+  prototype: "/levels/pieces/big_rock.go"
   position {
     x: 542.0
     y: 190.0

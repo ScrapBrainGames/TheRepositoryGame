@@ -9,17 +9,13 @@ components {
 embedded_components {
   id: "sprite"
   type: "sprite"
-  data: "default_animation: \"square_sharp_32\"\n"
+  data: "default_animation: \"monument\"\n"
   "material: \"/builtins/materials/sprite.material\"\n"
   "textures {\n"
   "  sampler: \"texture_sampler\"\n"
-  "  texture: \"/assets/placeholders/placeholders.atlas\"\n"
+  "  texture: \"/assets/objects/big.atlas\"\n"
   "}\n"
   ""
-  scale {
-    x: 4.0
-    y: 4.0
-  }
 }
 embedded_components {
   id: "collisionobject"

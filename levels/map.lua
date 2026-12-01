@@ -2,8 +2,7 @@ local M = {}
 
 local map = {
     tutorialA = {
-        --[1] = "tutorialB",
-        [1] = "ending",
+        [1] = "tutorialB",
         [2] = "tutorialA",
     },
     tutorialB = {
@@ -59,8 +58,7 @@ local map = {
         [2] = "ending",
     },
     ending = {
-        --[1] = "townC",
-        [1] = "tutorialA",
+        [1] = "townC",
     },
 
 }

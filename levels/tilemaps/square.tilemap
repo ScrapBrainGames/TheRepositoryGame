@@ -2380,7 +2380,7 @@ layers {
 }
 layers {
   id: "road"
-  z: -1.0
+  z: -0.9
   cell {
     x: 9
     y: 2

@@ -132,8 +132,8 @@ instances {
   id: "pot4"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 256.0
-    y: 267.0
+    x: 344.0
+    y: 252.0
   }
 }
 instances {

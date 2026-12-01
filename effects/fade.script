@@ -1,0 +1,9 @@
+go.property("duration", 3)
+go.property("sprite", msg.url())
+
+function init(self)
+	go.animate(self.sprite, "tint.w", go.PLAYBACK_ONCE_FORWARD, 0, go.EASING_INQUAD, self.duration)
+	timer.delay(self.duration, false, function()
+		go.delete()
+	end)
+end

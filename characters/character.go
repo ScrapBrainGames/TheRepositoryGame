@@ -126,3 +126,9 @@ embedded_components {
   data: "sound: \"/assets/sfx/meatyrifle2.wav\"\n"
   ""
 }
+embedded_components {
+  id: "feet"
+  type: "factory"
+  data: "prototype: \"/effects/footstep.go\"\n"
+  ""
+}

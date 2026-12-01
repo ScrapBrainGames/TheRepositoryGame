@@ -1,7 +1,7 @@
 tile_set: "/levels/ground.tilesource"
 layers {
   id: "ground"
-  z: 0.0
+  z: -1.0
   cell {
     x: 0
     y: -1
@@ -2144,6 +2144,130 @@ layers {
   }
 }
 layers {
+  id: "road"
+  z: -1.0
+  cell {
+    x: 3
+    y: 6
+    tile: 774
+  }
+  cell {
+    x: 4
+    y: 6
+    tile: 775
+  }
+  cell {
+    x: 5
+    y: 6
+    tile: 776
+  }
+  cell {
+    x: 6
+    y: 6
+    tile: 777
+  }
+  cell {
+    x: 7
+    y: 6
+    tile: 778
+  }
+  cell {
+    x: 8
+    y: 6
+    tile: 779
+  }
+  cell {
+    x: 3
+    y: 7
+    tile: 756
+  }
+  cell {
+    x: 4
+    y: 7
+    tile: 757
+  }
+  cell {
+    x: 5
+    y: 7
+    tile: 758
+  }
+  cell {
+    x: 6
+    y: 7
+    tile: 759
+  }
+  cell {
+    x: 7
+    y: 7
+    tile: 760
+  }
+  cell {
+    x: 8
+    y: 7
+    tile: 761
+  }
+  cell {
+    x: 3
+    y: 8
+    tile: 738
+  }
+  cell {
+    x: 4
+    y: 8
+    tile: 739
+  }
+  cell {
+    x: 5
+    y: 8
+    tile: 740
+  }
+  cell {
+    x: 6
+    y: 8
+    tile: 741
+  }
+  cell {
+    x: 7
+    y: 8
+    tile: 742
+  }
+  cell {
+    x: 8
+    y: 8
+    tile: 743
+  }
+  cell {
+    x: 3
+    y: 9
+    tile: 720
+  }
+  cell {
+    x: 4
+    y: 9
+    tile: 721
+  }
+  cell {
+    x: 5
+    y: 9
+    tile: 722
+  }
+  cell {
+    x: 6
+    y: 9
+    tile: 723
+  }
+  cell {
+    x: 7
+    y: 9
+    tile: 724
+  }
+  cell {
+    x: 8
+    y: 9
+    tile: 725
+  }
+}
+layers {
   id: "tracks "
   z: 0.0
   cell {
@@ -2640,130 +2764,6 @@ layers {
     x: 7
     y: 15
     tile: 266
-  }
-}
-layers {
-  id: "road"
-  z: 0.0
-  cell {
-    x: 3
-    y: 6
-    tile: 774
-  }
-  cell {
-    x: 4
-    y: 6
-    tile: 775
-  }
-  cell {
-    x: 5
-    y: 6
-    tile: 776
-  }
-  cell {
-    x: 6
-    y: 6
-    tile: 777
-  }
-  cell {
-    x: 7
-    y: 6
-    tile: 778
-  }
-  cell {
-    x: 8
-    y: 6
-    tile: 779
-  }
-  cell {
-    x: 3
-    y: 7
-    tile: 756
-  }
-  cell {
-    x: 4
-    y: 7
-    tile: 757
-  }
-  cell {
-    x: 5
-    y: 7
-    tile: 758
-  }
-  cell {
-    x: 6
-    y: 7
-    tile: 759
-  }
-  cell {
-    x: 7
-    y: 7
-    tile: 760
-  }
-  cell {
-    x: 8
-    y: 7
-    tile: 761
-  }
-  cell {
-    x: 3
-    y: 8
-    tile: 738
-  }
-  cell {
-    x: 4
-    y: 8
-    tile: 739
-  }
-  cell {
-    x: 5
-    y: 8
-    tile: 740
-  }
-  cell {
-    x: 6
-    y: 8
-    tile: 741
-  }
-  cell {
-    x: 7
-    y: 8
-    tile: 742
-  }
-  cell {
-    x: 8
-    y: 8
-    tile: 743
-  }
-  cell {
-    x: 3
-    y: 9
-    tile: 720
-  }
-  cell {
-    x: 4
-    y: 9
-    tile: 721
-  }
-  cell {
-    x: 5
-    y: 9
-    tile: 722
-  }
-  cell {
-    x: 6
-    y: 9
-    tile: 723
-  }
-  cell {
-    x: 7
-    y: 9
-    tile: 724
-  }
-  cell {
-    x: 8
-    y: 9
-    tile: 725
   }
 }
 layers {

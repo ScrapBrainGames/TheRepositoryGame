@@ -57,6 +57,10 @@ function init(self)
 	camera.register(go.get_id())
 	-- Start at first gate
 	msg.post(".", "start")
+
+	local position = go.get_position()
+	position.z = 100
+	go.set_position(position)
 end
 
 function final(self)

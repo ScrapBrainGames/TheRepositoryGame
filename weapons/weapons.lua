@@ -47,6 +47,7 @@ function gun:cycle()
     self.cycling = self.cycletime
     if go.exists(self.fx) then
         local position = go.get_world_position(self.fx) + vmath.vector3(0, 40, 10)
+        sfx.play("cycle", position)
         local t = self.cycletime * .2
         for i = 1, 5 do
             timer.delay(i * t, false, function()

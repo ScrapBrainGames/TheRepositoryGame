@@ -20,6 +20,12 @@ sounds.gunshot = {
     "meatyrifle3",
 }
 
+sounds.cycle = {
+    "pistol_cock1",
+    "pistol_cock2",
+    "pistol_cock3",
+}
+
 function M.register(id)
     local base = msg.url(".")
     for name, ids in pairs(sounds) do

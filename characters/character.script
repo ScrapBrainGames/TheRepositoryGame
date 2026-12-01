@@ -359,6 +359,8 @@ local function die(self)
 		sprite.play_flipbook("#body", "dead")
 		sprite.play_flipbook("#hat", "dead")
 	end)
+	-- Play death sting
+	msg.post("main:/jukebox#jukebox", "sting", { context = "death" })
 end
 
 function on_message(self, message_id, message, sender)

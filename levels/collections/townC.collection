@@ -12,7 +12,7 @@ instances {
   prototype: "/levels/pieces/gate.go"
   position {
     x: -31.0
-    y: 361.0
+    y: 60.0
   }
   component_properties {
     id: "gate"
@@ -27,8 +27,8 @@ instances {
   id: "enter1"
   prototype: "/levels/pieces/enter.go"
   position {
-    x: 63.0
-    y: 255.0
+    x: 75.0
+    y: 57.0
   }
 }
 instances {
@@ -431,6 +431,22 @@ instances {
     y: 485.0
   }
 }
+instances {
+  id: "monologue"
+  prototype: "/levels/pieces/monologue.go"
+  position {
+    x: 410.0
+    y: 263.0
+  }
+  component_properties {
+    id: "monologue"
+    properties {
+      id: "context"
+      value: "title"
+      type: PROPERTY_TYPE_TEXT
+    }
+  }
+}
 scale_along_z: 0
 embedded_instances {
   id: "level"
@@ -478,6 +494,7 @@ embedded_instances {
   children: "enter2"
   children: "exit1"
   children: "exit2"
+  children: "monologue"
   children: "nodes"
   data: ""
 }

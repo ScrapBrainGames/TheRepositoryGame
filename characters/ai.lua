@@ -78,6 +78,16 @@ local function enemy_spread(point, id)
     return true
 end
 
+local danger = {}
+local function danger_check(point)
+    for _, location in pairs(danger) do
+        if vmath.length_sqr(location - point) < 100000 then
+            return false
+        end
+    end
+    return true
+end
+
 local function get_destination(agent)
     -- Get all nodes, in random order
     local nodes = {}
@@ -96,7 +106,7 @@ local function get_destination(agent)
     local target
     for _, point in ipairs(nodes) do
         -- Skip any node we're already on or too close to the player or other enemies
-        if vmath.length_sqr(point - agent.state.position) > 1000 and (math.random() < agent.state.aggro or vmath.length_sqr(point - player.position) > 40000) and enemy_spread(point, agent.state.id) then
+        if danger_check(point) and vmath.length_sqr(point - agent.state.position) > 1000 and (math.random() < agent.state.aggro or vmath.length_sqr(point - player.position) > 40000) and enemy_spread(point, agent.state.id) then
             -- Check that agent can see the node
             if not physics.raycast(agent.state.position, point, { hash("level"), hash("player") }) then
                 -- Check that player can't see the node, or random aggro check
@@ -228,7 +238,13 @@ actions.combat = {
             vmath.vector3(math.random() * 2 - 1, math.random() * 2 - 1, 0) * vmath.length(target - position) *
             (1 - agent.state.accuracy)
         local direction = target - position
+        if agent.state.weapon.stick then
+            key = {}
+            danger[key] = target
+            timer.delay(5, false, function() danger[key] = nil end)
+        end
         agent.state.weapon:fire(position, direction)
+
         return function()
             if agent.state.weapon:ready() then
                 return math.random() < 0.5 and "aim" or "wait"

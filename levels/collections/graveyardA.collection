@@ -74,8 +74,8 @@ instances {
   id: "node"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 66.0
-    y: 167.0
+    x: 64.0
+    y: 244.0
   }
 }
 instances {
@@ -90,56 +90,56 @@ instances {
   id: "node2"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 572.0
-    y: 456.0
+    x: 256.0
+    y: 488.0
   }
 }
 instances {
   id: "node3"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 574.0
-    y: 1056.0
+    x: 672.0
+    y: 440.0
   }
 }
 instances {
   id: "node4"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 163.0
-    y: 1060.0
+    x: 681.0
+    y: 229.0
   }
 }
 instances {
   id: "node5"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 165.0
-    y: 1439.0
+    x: 268.0
+    y: 636.0
   }
 }
 instances {
   id: "node6"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 661.0
-    y: 1444.0
+    x: 510.0
+    y: 755.0
   }
 }
 instances {
   id: "node7"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 679.0
-    y: 63.0
+    x: 318.0
+    y: 873.0
   }
 }
 instances {
   id: "pot"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 81.0
-    y: 927.0
+    x: 125.0
+    y: 930.0
   }
 }
 instances {
@@ -170,16 +170,8 @@ instances {
   id: "pot4"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 118.0
-    y: 625.0
-  }
-}
-instances {
-  id: "pot5"
-  prototype: "/levels/pieces/destructibles/pot.go"
-  position {
-    x: 690.0
-    y: 1318.0
+    x: 119.0
+    y: 596.0
   }
 }
 instances {
@@ -202,16 +194,16 @@ instances {
   id: "barrel2"
   prototype: "/levels/pieces/destructibles/barrel.go"
   position {
-    x: 135.0
-    y: 863.0
+    x: 162.0
+    y: 883.0
   }
 }
 instances {
   id: "pot6"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
-    x: 617.0
-    y: 1358.0
+    x: 585.0
+    y: 1325.0
   }
 }
 instances {
@@ -242,8 +234,8 @@ instances {
   id: "tombA"
   prototype: "/levels/pieces/tombstones/tombA.go"
   position {
-    x: 77.0
-    y: 561.0
+    x: 88.0
+    y: 554.0
   }
 }
 instances {
@@ -402,8 +394,8 @@ instances {
   id: "tombA6"
   prototype: "/levels/pieces/tombstones/tombA.go"
   position {
-    x: 143.0
-    y: 720.0
+    x: 166.0
+    y: 719.0
   }
 }
 instances {
@@ -442,8 +434,8 @@ instances {
   id: "rockC1"
   prototype: "/levels/pieces/rocks/rockC.go"
   position {
-    x: 25.0
-    y: 528.0
+    x: 701.0
+    y: 310.0
   }
 }
 instances {
@@ -518,6 +510,30 @@ instances {
     y: 1106.0
   }
 }
+instances {
+  id: "node8"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 87.0
+    y: 1376.0
+  }
+}
+instances {
+  id: "node9"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 617.0
+    y: 1231.0
+  }
+}
+instances {
+  id: "node10"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 611.0
+    y: 1018.0
+  }
+}
 scale_along_z: 0
 embedded_instances {
   id: "level"
@@ -558,12 +574,15 @@ embedded_instances {
   children: "mook"
   children: "node"
   children: "node1"
+  children: "node10"
   children: "node2"
   children: "node3"
   children: "node4"
   children: "node5"
   children: "node6"
   children: "node7"
+  children: "node8"
+  children: "node9"
   data: ""
 }
 embedded_instances {
@@ -594,7 +613,6 @@ embedded_instances {
   children: "pot2"
   children: "pot3"
   children: "pot4"
-  children: "pot5"
   children: "pot6"
   children: "pot7"
   children: "pot8"

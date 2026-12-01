@@ -6,7 +6,30 @@ local saloon = {
 }
 
 local music = {
-	sting = { "#sting1", "#sting2", "#sting3", "#sting4", "#sting5", "#sting6", "#sting7", "#sting8", "#sting9", "#sting10" },
+	title = { "#sting1", "#sting2" },
+	sting = { "#sting3", "#sting4", "#sting5", "#sting6", "#sting7", "#sting8", "#sting9", "#sting10" },
+	death = {
+		"#deathsting1",
+		"#deathsting2",
+		"#deathsting3",
+		"#deathsting4",
+		"#deathsting5",
+		"#deathsting6",
+		"#deathsting7",
+		"#deathsting8",
+		"#deathsting9",
+		"#deathsting10",
+		"#deathsting11",
+		"#deathsting12",
+		"#deathsting13",
+		"#deathsting14",
+		"#deathsting15",
+		"#deathsting16",
+		"#deathsting17",
+		"#deathsting18",
+		"#deathsting19",
+		"#deathsting20",
+	},
 	ambient = { "#ambient1" },
 	combat = "#combat",
 	finale = { "#finale1", "#finale2", "#finale3", "#finale4", "#finale5", "#finale6", "#finale7", "#finale8",
@@ -104,7 +127,7 @@ end
 -- Don't replay fading stings
 local fading = {}
 
-function queue:sting()
+function queue:sting(context)
 	-- Don't overlap
 	if current.combat then return end
 	if current.sting then
@@ -116,13 +139,23 @@ function queue:sting()
 		end)
 	end
 
+	local sting
 	local choices = {}
-	for _, url in ipairs(music.sting) do
-		if not fading[url] then table.insert(choices, url) end
+	if context == "title" then
+		for _, url in ipairs(music.title) do
+			if not fading[url] then table.insert(choices, url) end
+		end
+	elseif context == "death" then
+		for _, url in ipairs(music.death) do
+			if not fading[url] then table.insert(choices, url) end
+		end
+	else
+		for _, url in ipairs(music.sting) do
+			if not fading[url] then table.insert(choices, url) end
+		end
 	end
 	if #choices == 0 then return end
-
-	local sting = choices[math.random(#choices)]
+	sting = choices[math.random(#choices)]
 	current.sting = sting
 	sound.set_gain(sting, 1)
 	sound.play(sting, nil, function(self, message_id)
@@ -188,6 +221,6 @@ function on_message(self, message_id, message, sender)
 			end)
 	elseif message_id == hash("sting") then
 		-- Play stings
-		queue:sting()
+		queue:sting(message.context)
 	end
 end

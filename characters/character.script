@@ -253,6 +253,9 @@ function init(self)
 	if self.state.health > 0 then self.state.health = self.state.max_health end
 	-- Hide the health bar until hit?
 	go.set("#health", "scale.x", self.state.health / self.state.max_health)
+	if self.state.health >= self.state.max_health then
+		msg.post("#health", "disable")
+	end
 	-- Health regen
 	timer.delay(3, true, function()
 		if self.state.health < self.state.max_health then
@@ -379,6 +382,7 @@ function on_message(self, message_id, message, sender)
 				state.pass(message.sender)
 			end
 		else
+			msg.post("#health", "enable")
 			go.set("#health", "scale.x", self.state.health / self.state.max_health)
 			if not self.hit then
 				self.hit = true

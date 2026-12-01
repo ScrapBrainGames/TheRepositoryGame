@@ -115,7 +115,7 @@ function gun:reload()
     if count <= 0 then return end
     self.reloading = delay
     self.cocked = false
-    sfx.reload("shotgun", go.get_position(), count)
+    sfx.reload(self.name, go.get_position(), count)
 end
 
 function gun:rounds()

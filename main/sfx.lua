@@ -69,6 +69,11 @@ sounds.shotgun = {
     "shotgun_reloadclose",
     "shotgun_reloadchambering"
 }
+sounds.sixgun = {
+    "pistol_reloadopen",
+    "pistol_reloadclose",
+    "pistol_reloadchambering"
+}
 
 function M.register(id)
     local base = msg.url(".")
@@ -92,6 +97,9 @@ end
 
 function M.reload(weapon, position, count)
     local list = url[weapon]
+    if not list then
+        print(weapon, "reload sounds missing")
+    end
     local v = (position - state.player.position)
     local d = vmath.length_sqr(v)
     local gain = 100000 / (d + 100000)

@@ -1,6 +1,7 @@
 local camera = require "main.camera"
 local state = require "main.state"
 local random = require "utilities.random"
+local sfx = require "main.sfx"
 
 function init(self)
 	-- Particles
@@ -13,18 +14,21 @@ function init(self)
 		go.delete()
 	end)
 	-- Distance to player
-	local v = go.get_position() - state.player.position
+	local position = go.get_position()
+	local v = position - state.player.position
 	local d = vmath.length_sqr(v)
 	-- Shake the camera
 	local shake = 1000000 / (d + 100000)
 	camera.add_shake(shake, 1)
 	-- Boom
-	local gain = 100000 / (d + 100000)
-	local pan = v.x / (math.abs(v.x) + math.abs(v.y) + 1)
-	local sfx = random.choose("#sound1", "#sound2", "#sound3", "#sound4")
-	sound.play(sfx, { gain = gain, pan = pan })
+	--local gain = 100000 / (d + 100000)
+	--local pan = v.x / (math.abs(v.x) + math.abs(v.y) + 1)
+	--local sfx = random.choose("#sound1", "#sound2", "#sound3", "#sound4")
+	--sound.play(sfx, { gain = gain, pan = pan })
 	-- Don't resend damage messages
 	self.sent = {}
+	-- Call SFX
+	sfx.play("explosion", position)
 end
 
 function on_message(self, message_id, message, sender)

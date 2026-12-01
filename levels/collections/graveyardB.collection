@@ -58,64 +58,64 @@ instances {
   id: "node"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 735.0
-    y: 159.0
+    x: 714.0
+    y: 119.0
   }
 }
 instances {
   id: "node1"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 163.0
-    y: 168.0
+    x: 367.0
+    y: 162.0
   }
 }
 instances {
   id: "node2"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 161.0
-    y: 412.0
+    x: 98.0
+    y: 81.0
   }
 }
 instances {
   id: "node3"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 639.0
-    y: 421.0
+    x: 217.0
+    y: 460.0
   }
 }
 instances {
   id: "node4"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 637.0
-    y: 642.0
+    x: 546.0
+    y: 366.0
   }
 }
 instances {
   id: "node5"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 68.0
-    y: 641.0
+    x: 155.0
+    y: 619.0
   }
 }
 instances {
   id: "node6"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 766.0
-    y: 771.0
+    x: 345.0
+    y: 689.0
   }
 }
 instances {
   id: "node7"
   prototype: "/levels/pieces/node.go"
   position {
-    x: 47.0
-    y: 45.0
+    x: 628.0
+    y: 648.0
   }
 }
 instances {
@@ -202,8 +202,8 @@ instances {
   id: "barrel3"
   prototype: "/levels/pieces/destructibles/barrel.go"
   position {
-    x: 98.0
-    y: 277.0
+    x: 39.0
+    y: 240.0
   }
 }
 instances {
@@ -250,8 +250,8 @@ instances {
   id: "rockD"
   prototype: "/levels/pieces/rocks/rockD.go"
   position {
-    x: 708.0
-    y: 237.0
+    x: 685.0
+    y: 252.0
   }
 }
 instances {
@@ -319,43 +319,11 @@ instances {
   }
 }
 instances {
-  id: "tombB4"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 474.0
-    y: 237.0
-  }
-}
-instances {
   id: "tombB5"
   prototype: "/levels/pieces/tombstones/tombB.go"
   position {
     x: 556.0
     y: 226.0
-  }
-}
-instances {
-  id: "tombA4"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 395.0
-    y: 347.0
-  }
-}
-instances {
-  id: "tombB6"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 232.0
-    y: 353.0
-  }
-}
-instances {
-  id: "tombB7"
-  prototype: "/levels/pieces/tombstones/tombB.go"
-  position {
-    x: 326.0
-    y: 352.0
   }
 }
 instances {
@@ -367,19 +335,51 @@ instances {
   }
 }
 instances {
-  id: "tombA5"
-  prototype: "/levels/pieces/tombstones/tombA.go"
-  position {
-    x: 276.0
-    y: 227.0
-  }
-}
-instances {
   id: "tombB9"
   prototype: "/levels/pieces/tombstones/tombB.go"
   position {
-    x: 368.0
-    y: 95.0
+    x: 304.0
+    y: 71.0
+  }
+}
+instances {
+  id: "mausoleum"
+  prototype: "/levels/pieces/mausoleum.go"
+  position {
+    x: 352.0
+    y: 304.0
+  }
+}
+instances {
+  id: "node8"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 202.0
+    y: 154.0
+  }
+}
+instances {
+  id: "barrel4"
+  prototype: "/levels/pieces/destructibles/barrel.go"
+  position {
+    x: 372.0
+    y: 29.0
+  }
+}
+instances {
+  id: "node9"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 176.0
+    y: 352.0
+  }
+}
+instances {
+  id: "node10"
+  prototype: "/levels/pieces/node.go"
+  position {
+    x: 685.0
+    y: 535.0
   }
 }
 scale_along_z: 0
@@ -422,18 +422,22 @@ embedded_instances {
   children: "mook1"
   children: "node"
   children: "node1"
+  children: "node10"
   children: "node2"
   children: "node3"
   children: "node4"
   children: "node5"
   children: "node6"
   children: "node7"
+  children: "node8"
+  children: "node9"
   data: ""
 }
 embedded_instances {
   id: "objects"
   children: "barrels"
   children: "boulders"
+  children: "mausoleum"
   children: "pots"
   children: "tombstones"
   data: ""
@@ -461,16 +465,11 @@ embedded_instances {
   children: "tombA1"
   children: "tombA2"
   children: "tombA3"
-  children: "tombA4"
-  children: "tombA5"
   children: "tombB"
   children: "tombB1"
   children: "tombB2"
   children: "tombB3"
-  children: "tombB4"
   children: "tombB5"
-  children: "tombB6"
-  children: "tombB7"
   children: "tombB8"
   children: "tombB9"
   data: ""
@@ -481,5 +480,6 @@ embedded_instances {
   children: "barrel1"
   children: "barrel2"
   children: "barrel3"
+  children: "barrel4"
   data: ""
 }

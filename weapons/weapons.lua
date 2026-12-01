@@ -1,6 +1,7 @@
 local camera = require "main.camera"
 local state = require "main.state"
 local random = require "utilities.random"
+local sfx = require "main.sfx"
 
 -- Parent gun with default methods and properties
 ---@class Gun
@@ -46,6 +47,7 @@ function gun:cycle()
     self.cycling = self.cycletime
     if go.exists(self.fx) then
         local position = go.get_world_position(self.fx) + vmath.vector3(0, 40, 10)
+        sfx.play("cycle", position)
         local t = self.cycletime * .2
         for i = 1, 5 do
             timer.delay(i * t, false, function()
@@ -90,15 +92,10 @@ function gun:fire(position, direction)
         -- Kick off music, if not already going
         msg.post("main:/jukebox#jukebox", "combat")
         -- Gunshot
-        local v = position - state.player.position
-        local d = math.abs(v.x) + math.abs(v.y)
-        sound.play(self.sfx, {
-            gain = 500 / (d + 500),
-            pan = v.x / (d + 500),
-            speed = random.range(0.9, 1.1)
-        })
+        sfx.play("gunshot", position)
     else
         -- Click!
+        sfx.play("empty", position)
         position = position + direction * 18
         position.z = 10
         factory.create("#popper", position, nil, { text = "CLICK" })
@@ -108,14 +105,17 @@ end
 function gun:reload()
     if self.reloading then return end
     local delay = 0.5
+    local count = 0
     for index, _ in ipairs(self.chambers) do
         if self.chambers[index] == false then
+            count = count + 1
             delay = delay + 0.25
         end
     end
-    if delay <= 0.5 then return end
+    if count <= 0 then return end
     self.reloading = delay
     self.cocked = false
+    sfx.reload(self.name, go.get_position(), count)
 end
 
 function gun:rounds()
@@ -225,6 +225,7 @@ function shotgun:fire(position, direction)
         self.chambers[2] = false
     else
         -- Click!
+        sfx.play("empty", position)
         position = position + direction * 18
         position.z = 10
         factory.create("#popper", position, nil, { text = "CLICK" })
@@ -253,13 +254,7 @@ function shotgun:fire(position, direction)
     -- Kick off music, if not already going
     msg.post("main:/jukebox#jukebox", "combat")
     -- Gunshot
-    local v = position - state.player.position
-    local d = math.abs(v.x) + math.abs(v.y)
-    sound.play(self.sfx, {
-        gain = 500 / (d + 500),
-        pan = v.x / (d + 500),
-        speed = random.range(0.9, 1.1)
-    })
+    sfx.play("gunshot", position)
 end
 
 -- Empty (no weapons)

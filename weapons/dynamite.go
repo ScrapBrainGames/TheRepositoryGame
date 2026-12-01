@@ -59,3 +59,11 @@ embedded_components {
   "}\n"
   ""
 }
+embedded_components {
+  id: "fuse_sfx"
+  type: "sound"
+  data: "sound: \"/assets/sfx/dynamite_fuselit.wav\"\n"
+  "group: \"sfx\"\n"
+  "gain: 0.5\n"
+  ""
+}

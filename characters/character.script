@@ -3,6 +3,7 @@ local ai = require "characters.ai"
 local state = require "main.state"
 local random = require "utilities.random"
 local camera = require "main.camera"
+local sfx = require "main.sfx"
 
 -- Which character is this?
 go.property("character", "default")
@@ -263,7 +264,11 @@ function init(self)
 	state.register(self.id, nil, self.character)
 	-- Set animations
 	self.animation = animation(self)
+	-- Steps
+	self.step = 10
 end
+
+local step_distance = 75;
 
 function update(self, dt)
 	-- The dead don't talk
@@ -303,6 +308,22 @@ function update(self, dt)
 		self.direction = vmath.normalize(self.direction)
 		msg.post("#collisionobject", "apply_force", { force = self.direction * speed, position = self.position })
 	end
+	-- Step
+	self.step = self.step - dt * speed * math.min(math.max(math.abs(self.direction.x), math.abs(self.direction.y)), 1)
+	if self.step <= 0 then
+		self.step = self.step + step_distance
+		sfx.play("step", self.position)
+		local position = self.position
+		position.y = position.y - 28
+		position.z = 0
+		factory.create("#feet", position)
+		timer.delay(0.15, false, function()
+			local position = self.position
+			position.y = position.y - 24
+			position.z = 0
+			factory.create("#feet", position)
+		end)
+	end
 	-- Animate
 	self.animation(velocity)
 	-- Reset move direction
@@ -338,6 +359,8 @@ local function die(self)
 		sprite.play_flipbook("#body", "dead")
 		sprite.play_flipbook("#hat", "dead")
 	end)
+	-- Play death sting
+	msg.post("main:/jukebox#jukebox", "sting", { context = "death" })
 end
 
 function on_message(self, message_id, message, sender)

@@ -1,3 +1,5 @@
+local state = require "main.state"
+
 local fuse = 5
 
 local g = 200
@@ -42,6 +44,13 @@ function update(self, dt)
 			factory.create("#factory")
 			particlefx.stop("#fuse")
 			go.delete()
+		else
+			local v = go.get_position() - state.player.position
+			local d = vmath.length_sqr(v)
+			local gain = 100000 / (d + 100000)
+			local pan = v.x / (math.abs(v.x) + math.abs(v.y) + 500)
+			sound.set_gain("#fuse_sfx", gain)
+			sound.set_pan("#fuse_sfx", pan)
 		end
 	end
 	if self.fly then
@@ -53,6 +62,7 @@ function on_message(self, message_id, message, sender)
 	if message_id == hash("light") and not self.fuse then
 		self.fuse = fuse
 		particlefx.play("#fuse")
+		sound.play("#fuse_sfx")
 	elseif message_id == hash("launch") then
 		self.fly = fly(self, message.direction, message.position)
 	elseif message_id == hash("damage") then

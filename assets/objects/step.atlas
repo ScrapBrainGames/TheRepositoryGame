@@ -1,0 +1,4 @@
+images {
+  image: "/assets/objects/footstep.png"
+}
+extrude_borders: 2

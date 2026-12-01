@@ -52,7 +52,7 @@ local characters = {
         health = 1,
         handicap = 1,
         --weapon = weapons.empty(),
-        weapon = weapons.sixgun(),
+        weapon = weapons.dynamite(),
         lesser = true
     },
     default = {

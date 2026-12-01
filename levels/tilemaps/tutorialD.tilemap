@@ -1,7 +1,7 @@
 tile_set: "/levels/ground.tilesource"
 layers {
   id: "ground"
-  z: 0.0
+  z: -1.0
   cell {
     x: 18
     y: -5
@@ -2370,7 +2370,7 @@ layers {
 }
 layers {
   id: "road"
-  z: 0.0
+  z: -1.0
   cell {
     x: 18
     y: -6

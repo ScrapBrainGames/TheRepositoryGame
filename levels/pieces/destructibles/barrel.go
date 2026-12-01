@@ -2,6 +2,10 @@ components {
   id: "script"
   component: "/levels/pieces/destructibles/explosive.script"
 }
+components {
+  id: "z_static"
+  component: "/utilities/z_static.script"
+}
 embedded_components {
   id: "sprite"
   type: "sprite"

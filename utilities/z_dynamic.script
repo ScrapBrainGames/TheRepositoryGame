@@ -1,0 +1,13 @@
+function init(self)
+	local world = go.get_world_position()
+	local position = go.get_position()
+	position.z = 50 - (world.y * 0.01)
+	go.set_position(position)
+end
+
+function update(self, dt)
+	local world = go.get_world_position()
+	local position = go.get_position()
+	position.z = 50 - (world.y * 0.01)
+	go.set_position(position)
+end

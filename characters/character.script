@@ -266,9 +266,10 @@ function init(self)
 	self.animation = animation(self)
 	-- Steps
 	self.step = 10
+	self.halfstep = 35
 end
 
-local step_distance = 75;
+local step_distance = 50;
 
 function update(self, dt)
 	-- The dead don't talk
@@ -309,20 +310,22 @@ function update(self, dt)
 		msg.post("#collisionobject", "apply_force", { force = self.direction * speed, position = self.position })
 	end
 	-- Step
-	self.step = self.step - dt * speed * math.min(math.max(math.abs(self.direction.x), math.abs(self.direction.y)), 1)
+	local diff = dt * speed * math.min(math.max(math.abs(self.direction.x), math.abs(self.direction.y)), 1)
+	self.step = self.step - diff
+	self.halfstep = self.halfstep - diff
 	if self.step <= 0 then
 		self.step = self.step + step_distance
 		sfx.play("step", self.position)
 		local position = self.position
 		position.y = position.y - 28
-		position.z = 0
+		position.z = -10
 		factory.create("#feet", position)
-		timer.delay(0.15, false, function()
-			local position = self.position
-			position.y = position.y - 24
-			position.z = 0
-			factory.create("#feet", position)
-		end)
+	elseif self.halfstep <= 0 then
+		self.halfstep = self.halfstep + step_distance
+		local position = self.position
+		position.y = position.y - 28
+		position.z = -10
+		factory.create("#feet", position)
 	end
 	-- Animate
 	self.animation(velocity)

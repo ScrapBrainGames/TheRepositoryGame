@@ -20,7 +20,7 @@ embedded_components {
   "}\n"
   ""
   position {
-    z: 4.0
+    z: 0.3
   }
 }
 embedded_components {
@@ -34,6 +34,6 @@ embedded_components {
   "}\n"
   ""
   position {
-    z: 3.0
+    z: 0.2
   }
 }

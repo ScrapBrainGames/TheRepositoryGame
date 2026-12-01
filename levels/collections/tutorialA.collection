@@ -3,7 +3,7 @@ instances {
   id: "camera"
   prototype: "/main/camera.go"
   position {
-    z: 10.0
+    z: 80.0
   }
 }
 instances {
@@ -140,8 +140,8 @@ instances {
   id: "cactusA"
   prototype: "/levels/pieces/cacti/cactusA.go"
   position {
-    x: 230.0
-    y: 455.0
+    x: 466.0
+    y: 92.0
   }
 }
 instances {

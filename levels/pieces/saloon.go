@@ -6,6 +6,10 @@ components {
   id: "saloon"
   component: "/levels/pieces/saloon.script"
 }
+components {
+  id: "z_static"
+  component: "/utilities/z_static.script"
+}
 embedded_components {
   id: "sprite"
   type: "sprite"

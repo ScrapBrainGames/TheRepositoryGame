@@ -58,8 +58,8 @@ instances {
   id: "monologue"
   prototype: "/levels/pieces/monologue.go"
   position {
-    x: 371.0
-    y: 281.0
+    x: 380.0
+    y: 248.0
   }
   component_properties {
     id: "monologue"

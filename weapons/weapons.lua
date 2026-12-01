@@ -1,6 +1,7 @@
 local camera = require "main.camera"
 local state = require "main.state"
 local random = require "utilities.random"
+local sfx = require "main.sfx"
 
 -- Parent gun with default methods and properties
 ---@class Gun
@@ -90,13 +91,7 @@ function gun:fire(position, direction)
         -- Kick off music, if not already going
         msg.post("main:/jukebox#jukebox", "combat")
         -- Gunshot
-        local v = position - state.player.position
-        local d = math.abs(v.x) + math.abs(v.y)
-        sound.play(self.sfx, {
-            gain = 500 / (d + 500),
-            pan = v.x / (d + 500),
-            speed = random.range(0.9, 1.1)
-        })
+        sfx.play("gunshot", position)
     else
         -- Click!
         position = position + direction * 18
@@ -253,13 +248,7 @@ function shotgun:fire(position, direction)
     -- Kick off music, if not already going
     msg.post("main:/jukebox#jukebox", "combat")
     -- Gunshot
-    local v = position - state.player.position
-    local d = math.abs(v.x) + math.abs(v.y)
-    sound.play(self.sfx, {
-        gain = 500 / (d + 500),
-        pan = v.x / (d + 500),
-        speed = random.range(0.9, 1.1)
-    })
+    sfx.play("gunshot", position)
 end
 
 -- Empty (no weapons)

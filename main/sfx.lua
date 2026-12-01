@@ -1,4 +1,5 @@
 local state = require "main.state"
+local random = require "utilities.random"
 
 local M = {}
 
@@ -11,6 +12,12 @@ sounds.explosion = {
     "explosion2",
     "explosion3",
     "explosion4",
+}
+
+sounds.gunshot = {
+    "meatyrifle1",
+    "meatyrifle2",
+    "meatyrifle3",
 }
 
 function M.register(id)
@@ -29,8 +36,8 @@ function M.play(name, position)
     local v = (position - state.player.position)
     local d = vmath.length_sqr(v)
     local gain = 100000 / (d + 100000)
-    local pan = v.x / (math.abs(v.x) + math.abs(v.y) + 1)
-    sound.play(url, { gain = gain, pan = pan })
+    local pan = v.x / (math.abs(v.x) + math.abs(v.y) + 100)
+    sound.play(url, { gain = gain, pan = pan, speed = random.range(0.95, 1.05) })
 end
 
 return M

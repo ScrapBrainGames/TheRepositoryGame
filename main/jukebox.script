@@ -156,9 +156,6 @@ function queue:saloon()
 end
 
 function init(self)
-	-- Silence for debugging
-	--sound.set_group_gain("master", 0)
-
 	queue:ambient()
 end
 

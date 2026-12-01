@@ -1,0 +1,22 @@
+fonts {
+  name: "roman"
+  font: "/assets/roman.font"
+}
+nodes {
+  position {
+    x: 400.0
+    y: 300.0
+  }
+  size {
+    x: 200.0
+    y: 100.0
+  }
+  type: TYPE_TEXT
+  text: "the end"
+  font: "roman"
+  id: "text1"
+  inherit_alpha: true
+  font_size: 64.0
+}
+material: "/builtins/materials/gui.material"
+adjust_reference: ADJUST_REFERENCE_PARENT

@@ -15,6 +15,8 @@ embedded_instances {
   "}\n"
   ""
   position {
+    x: 400.0
+    y: 300.0
     z: 50.0
   }
 }
@@ -24,22 +26,9 @@ embedded_instances {
   "  id: \"endcard\"\n"
   "  component: \"/main/endcard.script\"\n"
   "}\n"
-  "embedded_components {\n"
-  "  id: \"label\"\n"
-  "  type: \"label\"\n"
-  "  data: \"size {\\n"
-  "  x: 128.0\\n"
-  "  y: 32.0\\n"
-  "}\\n"
-  "text: \\\"The end?\\\"\\n"
-  "font: \\\"/builtins/fonts/default.font\\\"\\n"
-  "material: \\\"/builtins/fonts/label-df.material\\\"\\n"
-  "\"\n"
-  "  scale {\n"
-  "    x: 4.0\n"
-  "    y: 4.0\n"
-  "    z: 2.0\n"
-  "  }\n"
+  "components {\n"
+  "  id: \"endcard1\"\n"
+  "  component: \"/main/endcard.gui\"\n"
   "}\n"
   ""
 }

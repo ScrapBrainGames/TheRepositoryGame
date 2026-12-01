@@ -1,5 +1,6 @@
 local state = require "main.state"
 local map = require "levels.map"
+local characters = require "characters.characters"
 
 local function load_level(self, level)
 	local url = msg.url()
@@ -40,6 +41,7 @@ function on_message(self, message_id, message, sender)
 		self.next = hash("tutorialA")
 		state.previous = hash("tutorialA")
 		state.reset()
+		characters.reset()
 		msg.post(self.current, "disable")
 		msg.post(self.current, "final")
 		msg.post(self.current, "unload")

@@ -23,7 +23,7 @@ show_made_with_defold = 0
 show_console_banner = 0
 
 [project]
-title = High Plains Grifter
+title = We All Got It Comin'
 dependencies#0 = https://github.com/subsoap/defos/archive/refs/tags/v2.8.7.zip
 
 [graphics]

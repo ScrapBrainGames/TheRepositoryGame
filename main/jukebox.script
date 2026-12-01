@@ -110,7 +110,7 @@ function queue:sting()
 	if current.sting then
 		local old = current.sting or "" -- Lua diagnostics doesn't like this line
 		fading[old] = true
-		go.animate(old, "gain", go.PLAYBACK_ONCE_FORWARD, 0, go.EASING_LINEAR, 0.25, 0, function()
+		go.animate(old, "gain", go.PLAYBACK_ONCE_FORWARD, 0, go.EASING_LINEAR, 0.75, 0, function()
 			sound.stop(old)
 			fading[old] = nil
 		end)

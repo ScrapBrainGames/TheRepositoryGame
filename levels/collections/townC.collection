@@ -332,7 +332,7 @@ instances {
   prototype: "/levels/pieces/destructibles/barrel.go"
   position {
     x: 1176.0
-    y: 258.0
+    y: 216.0
   }
 }
 instances {

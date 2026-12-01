@@ -53,6 +53,14 @@ instances {
     x: 385.0
     y: 183.0
   }
+  component_properties {
+    id: "monologue"
+    properties {
+      id: "context"
+      value: "ending"
+      type: PROPERTY_TYPE_TEXT
+    }
+  }
 }
 instances {
   id: "coffin"

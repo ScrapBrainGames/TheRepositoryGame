@@ -115,14 +115,19 @@ M.mook = {
     dynamite = [[Boss! She was using dynamite as a weapon! You said I couldn't do that!]],
 }
 
+local said = {}
+
 function M.get(speaker, context)
-    if M[speaker][context] then
-        local text = M[speaker][context]
-        if context ~= "ending" then
-            M[speaker][context] = nil
-        end
-        return text
-    end
+    local text = M[speaker] and M[speaker][context]
+    if not text then return end
+    local key = speaker .. context
+    if said[key] then return end
+    said[key] = true
+    return text
+end
+
+function M.reset()
+    said = {}
 end
 
 return M

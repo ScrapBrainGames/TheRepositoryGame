@@ -105,14 +105,17 @@ end
 function gun:reload()
     if self.reloading then return end
     local delay = 0.5
+    local count = 0
     for index, _ in ipairs(self.chambers) do
         if self.chambers[index] == false then
+            count = count + 1
             delay = delay + 0.25
         end
     end
-    if delay <= 0.5 then return end
+    if count <= 0 then return end
     self.reloading = delay
     self.cocked = false
+    sfx.reload(self.name, go.get_position(), count)
 end
 
 function gun:rounds()

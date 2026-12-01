@@ -286,22 +286,6 @@ function update(self, dt)
 	-- Get current position and velocity
 	self.position = go.get_position()
 	local velocity = go.get("#collisionobject", "linear_velocity")
-	-- Step
-	self.step = self.step - dt * math.sqrt(velocity.x ^ 2 + velocity.y ^ 2)
-	if self.step <= 0 then
-		self.step = self.step + step_distance
-		sfx.play("step", self.position)
-		local position = self.position
-		position.y = position.y - 28
-		position.z = 0
-		factory.create("#feet", position)
-		timer.delay(0.15, false, function()
-			local position = self.position
-			position.y = position.y - 24
-			position.z = 0
-			factory.create("#feet", position)
-		end)
-	end
 	-- Player has a HUD and sends info to AI, enemy listens to AI
 	if self.player then
 		msg.post(self.hud, "chambers", { chambers = self.weapon.chambers })
@@ -323,6 +307,22 @@ function update(self, dt)
 	if self.direction.x ~= 0 or self.direction.y ~= 0 then
 		self.direction = vmath.normalize(self.direction)
 		msg.post("#collisionobject", "apply_force", { force = self.direction * speed, position = self.position })
+	end
+	-- Step
+	self.step = self.step - dt * speed * math.min(math.max(math.abs(self.direction.x), math.abs(self.direction.y)), 1)
+	if self.step <= 0 then
+		self.step = self.step + step_distance
+		sfx.play("step", self.position)
+		local position = self.position
+		position.y = position.y - 28
+		position.z = 0
+		factory.create("#feet", position)
+		timer.delay(0.15, false, function()
+			local position = self.position
+			position.y = position.y - 24
+			position.z = 0
+			factory.create("#feet", position)
+		end)
 	end
 	-- Animate
 	self.animation(velocity)

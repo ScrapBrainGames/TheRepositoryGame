@@ -58,6 +58,12 @@ sounds.hit_person = {
     "bodyhit4",
 }
 
+sounds.hit_wall = {
+    "wallhit1",
+    "wallhit2",
+    "wallhit3",
+}
+
 function M.register(id)
     local base = msg.url(".")
     for name, ids in pairs(sounds) do

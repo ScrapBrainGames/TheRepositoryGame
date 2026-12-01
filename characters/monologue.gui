@@ -4,10 +4,6 @@ fonts {
   font: "/builtins/fonts/default.font"
 }
 textures {
-  name: "portraits"
-  texture: "/characters/portraits.tilesource"
-}
-textures {
   name: "profiles"
   texture: "/assets/profiles/profiles.atlas"
 }

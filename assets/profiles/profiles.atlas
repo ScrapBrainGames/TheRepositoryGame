@@ -36,8 +36,15 @@ animations {
 animations {
   id: "empty"
   images {
-    image: "/assets/objects/cactus1.png"
+    image: "/assets/profiles/elvisPFP.png"
   }
   playback: PLAYBACK_LOOP_FORWARD
+}
+animations {
+  id: "sixgun"
+  images {
+    image: "/assets/profiles/pacerPFP.png"
+  }
+  playback: PLAYBACK_NONE
 }
 extrude_borders: 2

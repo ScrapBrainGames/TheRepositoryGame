@@ -1,0 +1,5 @@
+local sfx = require "main.sfx"
+
+function init(self)
+	sfx.register(go.get_id())
+end

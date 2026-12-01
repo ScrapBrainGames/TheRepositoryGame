@@ -118,7 +118,9 @@ M.mook = {
 function M.get(speaker, context)
     if M[speaker][context] then
         local text = M[speaker][context]
-        M[speaker][context] = nil
+        if context ~= "ending" then
+            M[speaker][context] = nil
+        end
         return text
     end
 end

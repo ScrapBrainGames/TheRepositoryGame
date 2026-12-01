@@ -9,16 +9,16 @@ components {
 embedded_components {
   id: "sprite"
   type: "sprite"
-  data: "default_animation: \"square_sharp_32\"\n"
+  data: "default_animation: \"idle\"\n"
   "material: \"/builtins/materials/sprite.material\"\n"
   "textures {\n"
   "  sampler: \"texture_sampler\"\n"
-  "  texture: \"/assets/placeholders/placeholders.atlas\"\n"
+  "  texture: \"/assets/objects/cart.tilesource\"\n"
   "}\n"
   ""
-  scale {
-    x: 1.5
-    y: 1.5
+  position {
+    x: 8.0
+    y: 8.0
   }
 }
 embedded_components {
@@ -43,8 +43,8 @@ embedded_components {
   "    count: 3\n"
   "    id: \"outline\"\n"
   "  }\n"
-  "  data: 24.0\n"
-  "  data: 24.0\n"
+  "  data: 26.0\n"
+  "  data: 26.0\n"
   "  data: 10.0\n"
   "}\n"
   "linear_damping: 0.1\n"

@@ -71,32 +71,6 @@ instances {
   }
 }
 instances {
-  id: "cart"
-  prototype: "/levels/pieces/cart.go"
-  position {
-    x: 400.0
-    y: 400.0
-  }
-  component_properties {
-    id: "cart"
-    properties {
-      id: "anchor"
-      value: "/level#collisionobject"
-      type: PROPERTY_TYPE_URL
-    }
-    properties {
-      id: "left_limit"
-      value: "60.0"
-      type: PROPERTY_TYPE_NUMBER
-    }
-    properties {
-      id: "right_limit"
-      value: "185.0"
-      type: PROPERTY_TYPE_NUMBER
-    }
-  }
-}
-instances {
   id: "pot"
   prototype: "/levels/pieces/destructibles/pot.go"
   position {
@@ -195,7 +169,6 @@ embedded_instances {
   children: "barrel1"
   children: "cactusA"
   children: "cactusC"
-  children: "cart"
   children: "pot"
   children: "pot1"
   children: "pot2"

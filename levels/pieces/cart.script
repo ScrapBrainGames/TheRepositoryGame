@@ -13,3 +13,8 @@ function init(self)
 		upper_translation = self.left_limit,
 	})
 end
+
+function update(self, dt)
+	local velocity = go.get("#collisionobject", "linear_velocity")
+	go.set("#sprite", "playback_rate", math.abs(velocity.x) * 0.01)
+end

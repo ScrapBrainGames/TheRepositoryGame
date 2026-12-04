@@ -66,7 +66,7 @@ M.singlegun = {
     -- Interludes
     tutorialA = [[...]],
     guitar = [[It's like I can still here their voices on the wind...]],
-    oasis = [[Always an oasis right when don't need one.]],
+    oasis = [[Always an oasis right when you don't need one.]],
     pots = [[Reminds me of that scam we used to run, bouncing bullets off pottery. Better days....]],
     ending = [[Now that's a handsome enough haul to justify keeping for yourself.]],
     -- Kills
